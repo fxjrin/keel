@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+@import 'shadcn/tailwind.css';
+@import '@radix-ui/colors/sand.css';
+@import '@radix-ui/colors/sand-alpha.css';
+@import '@radix-ui/colors/grass.css';
+@import '@radix-ui/colors/green.css';
+@import '@radix-ui/colors/red.css';
+@import '@radix-ui/colors/amber.css';
+@import '@radix-ui/colors/sand-dark.css';
+@import '@radix-ui/colors/sand-dark-alpha.css';
+@import '@radix-ui/colors/grass-dark.css';
+@import '@radix-ui/colors/green-dark.css';
+@import '@radix-ui/colors/red-dark.css';
+@import '@radix-ui/colors/amber-dark.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.375rem;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.3125rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 2.25rem;
+}
+
+@theme inline {
+  --color-gray-1: var(--sand-1);
+  --color-gray-2: var(--sand-2);
+  --color-gray-3: var(--sand-3);
+  --color-gray-4: var(--sand-4);
+  --color-gray-5: var(--sand-5);
+  --color-gray-6: var(--sand-6);
+  --color-gray-7: var(--sand-7);
+  --color-gray-8: var(--sand-8);
+  --color-gray-9: var(--sand-9);
+  --color-gray-10: var(--sand-10);
+  --color-gray-11: var(--sand-11);
+  --color-gray-12: var(--sand-12);
+  --color-gray-a3: var(--sand-a3);
+  --color-gray-a4: var(--sand-a4);
+
+  --color-good-3: var(--grass-3);
+  --color-good-4: var(--grass-4);
+  --color-good-6: var(--grass-6);
+  --color-good-7: var(--grass-7);
+  --color-good-9: var(--grass-9);
+  --color-good-11: var(--grass-11);
+  --color-bad-3: var(--red-3);
+  --color-bad-4: var(--red-4);
+  --color-bad-6: var(--red-6);
+  --color-bad-7: var(--red-7);
+  --color-bad-9: var(--red-9);
+  --color-bad-11: var(--red-11);
+  --color-positive: var(--grass-11);
+  --color-negative: var(--red-11);
+  --color-warning: var(--amber-11);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-well: var(--well);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: var(--sand-2);
+  --foreground: var(--sand-12);
+  --card: #fff;
+  --well: var(--sand-2);
+  --card-foreground: var(--sand-12);
+  --popover: #fff;
+  --popover-foreground: var(--sand-12);
+  --primary: var(--sand-12);
+  --primary-foreground: var(--sand-1);
+  --secondary: var(--sand-3);
+  --secondary-foreground: var(--sand-12);
+  --muted: var(--sand-3);
+  --muted-foreground: var(--sand-11);
+  --accent: var(--sand-3);
+  --accent-foreground: var(--sand-12);
+  --destructive: var(--red-9);
+  --border: var(--sand-6);
+  --input: var(--sand-7);
+  --ring: var(--sand-10);
+  color-scheme: light;
+}
+
+.dark {
+  --background: var(--sand-1);
+  --card: var(--sand-2);
+  --well: var(--sand-3);
+  --popover: var(--sand-2);
+  color-scheme: dark;
+}
+
+@utility tile {
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background-color: var(--card);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+
+  html {
+    @apply font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-background text-base text-foreground;
+    font-variant-numeric: tabular-nums;
+  }
+}
