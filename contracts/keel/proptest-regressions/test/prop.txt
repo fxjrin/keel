@@ -1,0 +1,11 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 6260b9a8775a3d250dac30610f562ab4b22038a4c8b9e761b1ab76501032e663 # shrinks to sell = false, venue = 0, band = 1, share_pct = 0, push = 20, pct = 1
+cc 646aabaa8b7adbdb35efb17e235120c53abd17cc6f36a1bca5d1791da6503caa # shrinks to sell = false, venue = 0, band = 1, share = 0, push = 20, pct = 1
+cc 77444c968545a1637dd82367935b1384b570e4faf694ac0150bcd8ccf83916c6 # shrinks to dev = -2, venue = 0, band = 1, share = 0, usdc_bps = 0, pct = 1
+cc df5b785cd53fa98d89a44bca783b0677a66fd467ea348d1f4c54ad8342e3a329 # shrinks to dev = 1, venue = 0, band = 1, share = 0, usdc_bps = 0, pct = 1
+cc 2140c1ed0bdf837a3945d05707d61a4f5c11613aaac46e415fa53d0d1caa6a12 # shrinks to dev = 262, venue = 1, band = 287, share = 0, usdc_bps = 25, pct = 1

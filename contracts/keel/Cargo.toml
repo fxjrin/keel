@@ -1,0 +1,20 @@
+[package]
+name = "keel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+keel-mock-aquarius = { path = "../mock-aquarius" }
+keel-mock-reflector = { path = "../mock-reflector" }
+keel-mock-soroswap = { path = "../mock-soroswap" }
+proptest = { version = "=1.11.0", default-features = false, features = ["std"] }
