@@ -1,0 +1,629 @@
+{
+  "network": "testnet",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "accounts": {
+    "deployer": "GAIG5BFQ7SDV42PZ6ZOHJ24VULVD7TMEK3EMARK4VH4GP65MPD74Y6VC",
+    "treasury": "GAKYM4OTHE2H6CEYSTPTWGAAAFFGLVRADBR6QYU4UM5IGLGTXRHT5O4A",
+    "noise": "GC2N4TWWJAYBJFOOYM55ZJRQNXY4MQ6GX7XFYULAME6F3YPPNRVKTLBI",
+    "keeperHosted": "GDU4LTQOV6KZWOOTUDHV6PIRM5T7QZ6W2QDXGRGCYVKN4JVC6BOBGQJN",
+    "tbrlIssuer": "GDJMFSMFAREYJS3NETJVBW7BOOWQD65CEZ7ELVNWFFDNK5DFNV4QV35G",
+    "eurcFaucet": "GCGOPX7JSH3OGPAN6WF6JT3TZCJND7QV4WZGRUPDZJAKBECQPY4OA3WY",
+    "rogue": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL"
+  },
+  "txs": {
+    "fund.deployer": "92a55e75ef12179a7eb9f11cb8f864394d42a9305be83d69b2e9b6f079ca748b",
+    "fund.treasury": "7d8fbbc504eda11ea199aee18ddc2c8ed72f05403eb54b8b9c69dffc5e129457",
+    "fund.noise": "236d3fc93c0e4b838beb66ab51b44c48bb85e8217ba1fc6b1dd5735655bc2385",
+    "fund.keeperHosted": "0e911bb9f0a9a5d370c3658756117dc3e369ed3b97a70f4961ba3659aadd006c",
+    "fund.tbrlIssuer": "ce07941f04f869ccbbc342645826e31362122bee2b8b18c4a8b61cac260f379f",
+    "trust.deployer": "b95cf4c4f7cdbe48f2934fe5b19ca4483da87ca4708387dcc57cf923894d0c17",
+    "trust.treasury": "662457b7d422024c7b1c8a65392e8c952df1feff52ac008328e08c630d5f8739",
+    "trust.noise": "d5bbb45435a48d6adfe70c9996b7eacc4397eb6aab7020649c723cd025383553",
+    "trust.keeperHosted": "b60f293d1e88279228031ee05b1477ec350cbecebd7fa2dfa1e245f0af2da2fe",
+    "usdc.noise": "2fceeb6098f26ee46674085d027b0f3fbd8c2b09a0e9eac512d1eb5fe6f0aafd",
+    "laneB.tbrlAssetContract": "bd82aa7be769dde9ae4715c540669b661a1c068b1ea9483b8d9aa5bd6f10b74e",
+    "aquarius.buyAqua": "7f3e8994463e1a0565c4309fa6da8f421756065cb4aba0140b1ea35eaf77b27b",
+    "laneB.aquarius.create": "414ffc613bd4ca1139c1c43d3d1781c1e8aa3bb26edae28c5172e5678ca8b5e3",
+    "laneB.usdcForLiquidity": "5db0e72ea7ad81d52d49a5e3774a4a13a6c038e5f023041d89e5016fc7d293ea",
+    "laneB.tbrlMint": "ca9c5ed1d766861d0120e408080fb464e6dfe89715bf49c0022caadf04f988ec",
+    "laneB.aquarius.seed": "7c11dfed6c3f5627019600d5bda70837b6fc6c008eaa5be2f82d070aa396171d",
+    "laneB.soroswap.seed": "69e085712f6add6620416b7ffe7195e5842c8a934b3007489104aa21f8ddffed",
+    "laneA.aquarius.create": "2863c684635be22ab01233b6854e02e54d4eceeba9c8c4d0a0b22d6d49e2097b",
+    "usdc.treasury": "050cb00a35cc3955a79383aa1ef62b1685be339f43822d30155e2dca1e97343f",
+    "fund.eurcFaucet": "52ebc492e00dba580c98ac55649be94e3d5cff2be0070ac9a02e6e8b62c487e5",
+    "trust.eurcFaucet": "3281abe3e357a2cfc57d66eb7074dcafbb8e541ccee52060e16c852db667b10c",
+    "eurcFaucet.firstTopUp": "0f55fc6100cc9726e84c50bb3c6ccb0806419767dfcbb2efc23b7c4cd280a3fe",
+    "eurcFaucet.firstSend": "7430adbe8a4e598ca0a18e2d03a1dcaf2b5cfdef767a3a564c77d395376d94d7",
+    "laneA.aquarius.seed": "5228a5246534135f6bdf6889f2f23a7616d9a04b7c27aa78821621ee4c6b7f26",
+    "keel.upload": "35629e2019ea727bf74b22170dd17c14fbfba53415721705584fad1c2811f51b",
+    "keel.deploy": "eda7fe3d04f9a14c81a9ce3f3a8321fcb52482d5dd365e521631a88d6f7367c3",
+    "keel.approve.usdc": "a7051adec999a501193a0df139b31848063a194fe70914d05b319247b378874c",
+    "keel.approve.tbrl": "4dfa07a5db0e4ddbde97ced9d73596853e56188d6f2ad10969739816a32845be",
+    "keel.approve.eurc": "e5d595b3f4a8c25893082d9f6dcd622b32000fe836aaff2285137717bced9021",
+    "keel.mandate.laneB": "18b5834fd6fc5e790c8ac7122f3f52e5d420e89dce401b1033955def66342491",
+    "keel.mandate.laneA": "96bea36963b7a18f90e15589d93c71271c540cf85fa3aeb8757a29cfde833291",
+    "keel.mandate.staleDemo": "9784307c563c54b26ec17e6b88f908dfaf0ff98f1796746970f54063cafbae67",
+    "keel.ttl": "c29d0be16ad2c2d4e6f8ad647ca7ec244d87755ed9a6de804c368585391823b0",
+    "fund.rogue": "1f998691b068b694cbf990fabd115943749972eee47bd61276d819dd3bb8f244"
+  },
+  "updatedAtLedger": 6336041,
+  "tokens": {
+    "decimals": 7,
+    "xlm": {
+      "sac": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+    },
+    "usdc": {
+      "code": "USDC",
+      "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+      "sac": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA"
+    },
+    "eurc": {
+      "code": "EURC",
+      "issuer": "GB3Q6QDZYTHWT7E5PVS3W7FUT5GVAFC5KSZFFLPU25GO7VTC3NM2ZTVO",
+      "sac": "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ"
+    },
+    "aqua": {
+      "code": "AQUA",
+      "issuer": "GAHPYWLK6YRN7CVYZOO4H3VDRZ7PVF5UJGLZCSPAEIKJE2XSWF5LAGER",
+      "sac": "CDNVQW44C3HALYNVQ4SOBXY5EWYTGVYXX6JPESOLQDABJI5FC5LTRRUE"
+    },
+    "tbrl": {
+      "code": "tBRL",
+      "issuer": "GDJMFSMFAREYJS3NETJVBW7BOOWQD65CEZ7ELVNWFFDNK5DFNV4QV35G",
+      "sac": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5"
+    }
+  },
+  "reflector": {
+    "fx": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+    "cex": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+    "decimals": 14,
+    "resolutionSeconds": 300
+  },
+  "aquarius": {
+    "router": "CBCFTQSPDBAIZ6R6PJQKSQWKNKWH2QIV3I4J72SHWBIK3ADRRAM5A6GD",
+    "findPathApi": "https://amm-api-testnet.aqua.network/api/external/v1",
+    "poolPayment": {
+      "token": "CDNVQW44C3HALYNVQ4SOBXY5EWYTGVYXX6JPESOLQDABJI5FC5LTRRUE",
+      "amount": "10000000"
+    }
+  },
+  "soroswap": {
+    "router": "CCJUD55AG6W5HAI5LRVNKAE5WDP5XGZBUDS5WNTIVDU7O264UZZE7BRD",
+    "factory": "CDP3HMUH6SMS3S7NPGNDJLULCOXXEPSHY4JKUKMBNQMATHDHWXRRJTBY",
+    "feeBps": 30
+  },
+  "laneA": {
+    "label": "Circle EURC / Circle USDC",
+    "coin": "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ",
+    "quote": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+    "fair": {
+      "fx": {
+        "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+        "symbol": "EUR"
+      },
+      "quote": {
+        "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+        "symbol": "USDC"
+      },
+      "cross": {
+        "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+        "symbol": "EURC"
+      },
+      "atSetup": {
+        "fair": "1.07054800296776",
+        "cross": "1.06699878487779",
+        "eur": {
+          "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+          "symbol": "EUR",
+          "price": "107040000000000",
+          "timestamp": 1797703800
+        },
+        "usdc": {
+          "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+          "symbol": "USDC",
+          "price": "99986175027429",
+          "timestamp": 1797703800
+        },
+        "eurc": {
+          "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+          "symbol": "EURC",
+          "price": "106685127258845",
+          "timestamp": 1797703800
+        }
+      },
+      "crossGapBps": -33
+    },
+    "aquarius": {
+      "index": "b2e02fcfca6c96f8ad5cbd84e7784a777b36d9c96a2459402c4f458462aab7f0",
+      "address": "CCX7WC4S6KDBSRGVIFZN5VCZPPNIU5L5MMSHZPSAM3H6YQMRWOJCAI2P",
+      "feeBps": 10,
+      "tokens": [
+        "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+        "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ"
+      ],
+      "status": "seeded",
+      "reserves": ["21410960", "20000000"],
+      "seed": {
+        "ledger": 6336041,
+        "eurcIn": "20000000",
+        "usdcIn": "21410960",
+        "fair": "1.07054800296776",
+        "eur": {
+          "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+          "symbol": "EUR",
+          "price": "107040000000000",
+          "timestamp": 1797703800
+        },
+        "usdc": {
+          "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+          "symbol": "USDC",
+          "price": "99986175027429",
+          "timestamp": 1797703800
+        }
+      }
+    },
+    "soroswap": {
+      "pair": "CDA3ZNR4KV2PDF7L7H2XBEOSFGUXUAAAJ2IKLNUSSOGOF33Z4YWMJPXI",
+      "feeBps": 30,
+      "token0": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "token1": "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ",
+      "reserves": {
+        "usdc": "25977769337",
+        "eurc": "83796998"
+      },
+      "spot": "310.00835300806360",
+      "deviationBps": 2885791,
+      "repair": {
+        "readAtLedger": 6336039,
+        "fair": "1.07054800296776",
+        "side": "sell EURC into the pair",
+        "toFair": {
+          "eurcIn": "1344196294",
+          "usdcOut": "24449033971"
+        },
+        "toBandEdge": {
+          "bandBps": 50,
+          "eurcIn": "1340639328",
+          "usdcOut": "24445217236"
+        }
+      }
+    },
+    "eurcFunding": {
+      "faucet": "GCGOPX7JSH3OGPAN6WF6JT3TZCJND7QV4WZGRUPDZJAKBECQPY4OA3WY",
+      "faucetBalance": "129095",
+      "faucetNeeds": "0",
+      "targets": [
+        {
+          "role": "deployer",
+          "account": "GAIG5BFQ7SDV42PZ6ZOHJ24VULVD7TMEK3EMARK4VH4GP65MPD74Y6VC",
+          "target": "20000000",
+          "balance": "20000000",
+          "shortfall": "0"
+        },
+        {
+          "role": "noise",
+          "account": "GC2N4TWWJAYBJFOOYM55ZJRQNXY4MQ6GX7XFYULAME6F3YPPNRVKTLBI",
+          "target": "10000000",
+          "balance": "10000000",
+          "shortfall": "0"
+        },
+        {
+          "role": "treasury",
+          "account": "GAKYM4OTHE2H6CEYSTPTWGAAAFFGLVRADBR6QYU4UM5IGLGTXRHT5O4A",
+          "target": "10000000",
+          "balance": "10000000",
+          "shortfall": "0"
+        }
+      ]
+    }
+  },
+  "laneB": {
+    "label": "tBRL (labeled demo asset) / Circle USDC",
+    "coin": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5",
+    "quote": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+    "fair": {
+      "fx": {
+        "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+        "symbol": "BRL"
+      },
+      "quote": {
+        "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+        "symbol": "USDC"
+      }
+    },
+    "aquarius": {
+      "index": "9ac7a9cde23ac2ada11105eeaa42e43c2ea8332ca0aa8f41f58d7160274d718e",
+      "address": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN",
+      "feeBps": 30,
+      "tokens": [
+        "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+        "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5"
+      ],
+      "reserves": ["20000000000", "113409703575"],
+      "seed": {
+        "ledger": 6335775,
+        "brl": {
+          "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+          "symbol": "BRL",
+          "price": "17631994248855",
+          "timestamp": 1797702300
+        },
+        "usdc": {
+          "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+          "symbol": "USDC",
+          "price": "99981962060007",
+          "timestamp": 1797702300
+        },
+        "fair": "0.17635175271188",
+        "usdcIn": "20000000000",
+        "tbrlIn": "113409703575"
+      }
+    },
+    "soroswap": {
+      "pair": "CC4VRRUYO67NUV7SVGQHCKY7P4U3BKHKSSGPOZWHHFKKVZ4TG4XXVUCC",
+      "token0": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "token1": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5",
+      "reserve0": "20000000000",
+      "reserve1": "113409703575",
+      "feeBps": 30,
+      "seed": {
+        "ledger": 6335775,
+        "brl": {
+          "feed": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+          "symbol": "BRL",
+          "price": "17631994248855",
+          "timestamp": 1797702300
+        },
+        "usdc": {
+          "feed": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+          "symbol": "USDC",
+          "price": "99981962060007",
+          "timestamp": 1797702300
+        },
+        "fair": "0.17635175271188",
+        "usdcIn": "20000000000",
+        "tbrlIn": "113409703575"
+      }
+    }
+  },
+  "eurcFaucet": {
+    "account": "GCGOPX7JSH3OGPAN6WF6JT3TZCJND7QV4WZGRUPDZJAKBECQPY4OA3WY",
+    "maxPerCall": "2000000000",
+    "maxXlmPerEurc": 100,
+    "topUpRoute": "Aquarius find-path from XLM, never through Keel venues"
+  },
+  "keel": {
+    "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A",
+    "wasmHash": "144ad9faba9f1c4488f04926ed5722373644dfeccda4c8b040cba7bb1a5a7ac3",
+    "wasmBytes": 24036,
+    "deployedAtLedger": 6336344,
+    "build": "stellar contract build --package keel",
+    "ttl": {
+      "extendToLedgers": 2900000,
+      "liveUntilLedger": 9236351
+    },
+    "allowances": {
+      "usdc": {
+        "name": "usdc",
+        "token": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+        "amount": "10000000000",
+        "expirationLedger": 9446643,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A"
+      },
+      "tbrl": {
+        "name": "tbrl",
+        "token": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5",
+        "amount": "1000000000000",
+        "expirationLedger": 9446643,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A"
+      },
+      "eurc": {
+        "name": "eurc",
+        "token": "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ",
+        "amount": "10000000",
+        "expirationLedger": 9446643,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A"
+      }
+    },
+    "mandates": {
+      "laneA": {
+        "id": 2,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A",
+        "lane": "a",
+        "purpose": "Lane A peg keeping",
+        "terms": {
+          "maxAgeS": "900",
+          "maxSourceGapBps": 75,
+          "quoteDepegBps": 100,
+          "bandBps": 50,
+          "weekendBandBps": 100,
+          "maxTradeQuote": "5000000",
+          "dailyCapQuote": "20000000",
+          "keeperShareBps": 1000,
+          "keeperCapQuote": "100000",
+          "treasury": "GAKYM4OTHE2H6CEYSTPTWGAAAFFGLVRADBR6QYU4UM5IGLGTXRHT5O4A",
+          "coin": "CCUUDM434BMZMYWYDITHFXHDMIVTGGD6T2I5UKNX5BSLXLW7HVR4MCGZ",
+          "quote": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+          "fxFeed": {
+            "oracle": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+            "symbol": "EUR"
+          },
+          "quoteFeed": {
+            "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+            "symbol": "USDC"
+          },
+          "crossFeed": {
+            "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+            "symbol": "EURC"
+          },
+          "venues": [
+            {
+              "kind": "aquarius",
+              "address": "CCX7WC4S6KDBSRGVIFZN5VCZPPNIU5L5MMSHZPSAM3H6YQMRWOJCAI2P"
+            }
+          ]
+        },
+        "venues": [
+          {
+            "idx": 0,
+            "kind": "aquarius",
+            "address": "CCX7WC4S6KDBSRGVIFZN5VCZPPNIU5L5MMSHZPSAM3H6YQMRWOJCAI2P",
+            "feeBps": 10
+          }
+        ]
+      },
+      "laneB": {
+        "id": 1,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A",
+        "lane": "b",
+        "purpose": "Lane B peg keeping",
+        "terms": {
+          "maxAgeS": "900",
+          "maxSourceGapBps": 0,
+          "quoteDepegBps": 100,
+          "bandBps": 50,
+          "weekendBandBps": 100,
+          "maxTradeQuote": "500000000",
+          "dailyCapQuote": "5000000000",
+          "keeperShareBps": 2000,
+          "keeperCapQuote": "10000000",
+          "treasury": "GAKYM4OTHE2H6CEYSTPTWGAAAFFGLVRADBR6QYU4UM5IGLGTXRHT5O4A",
+          "coin": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5",
+          "quote": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+          "fxFeed": {
+            "oracle": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+            "symbol": "BRL"
+          },
+          "quoteFeed": {
+            "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+            "symbol": "USDC"
+          },
+          "crossFeed": null,
+          "venues": [
+            {
+              "kind": "aquarius",
+              "address": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN"
+            },
+            {
+              "kind": "soroswap",
+              "address": "CC4VRRUYO67NUV7SVGQHCKY7P4U3BKHKSSGPOZWHHFKKVZ4TG4XXVUCC"
+            }
+          ]
+        },
+        "venues": [
+          {
+            "idx": 0,
+            "kind": "aquarius",
+            "address": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN",
+            "feeBps": 30
+          },
+          {
+            "idx": 1,
+            "kind": "soroswap",
+            "address": "CC4VRRUYO67NUV7SVGQHCKY7P4U3BKHKSSGPOZWHHFKKVZ4TG4XXVUCC",
+            "feeBps": 30
+          }
+        ]
+      },
+      "staleDemo": {
+        "id": 3,
+        "contractId": "CCWGRVOAEYGWA6HBGSLHVNZY4WIYZ2GIBHFJG7Q4UHOPLT2OLTFIXU5A",
+        "lane": "b",
+        "purpose": "rogue demo: max_age_s 1, so every rebalance fails with StaleOracle",
+        "terms": {
+          "maxAgeS": "1",
+          "maxSourceGapBps": 0,
+          "quoteDepegBps": 100,
+          "bandBps": 50,
+          "weekendBandBps": 100,
+          "maxTradeQuote": "10000000",
+          "dailyCapQuote": "10000000",
+          "keeperShareBps": 2000,
+          "keeperCapQuote": "1000000",
+          "treasury": "GAKYM4OTHE2H6CEYSTPTWGAAAFFGLVRADBR6QYU4UM5IGLGTXRHT5O4A",
+          "coin": "CDMKH63IQLK3VHFDO455UON4CIEVMRDY6YGSVJTOXHH7F3AT35F7MEL5",
+          "quote": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+          "fxFeed": {
+            "oracle": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W",
+            "symbol": "BRL"
+          },
+          "quoteFeed": {
+            "oracle": "CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63",
+            "symbol": "USDC"
+          },
+          "crossFeed": null,
+          "venues": [
+            {
+              "kind": "aquarius",
+              "address": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN"
+            }
+          ]
+        },
+        "venues": [
+          {
+            "idx": 0,
+            "kind": "aquarius",
+            "address": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN",
+            "feeBps": 30
+          }
+        ]
+      }
+    },
+    "noise": {
+      "laneB": {
+        "lane": "b",
+        "venueIdx": 1,
+        "venue": "CC4VRRUYO67NUV7SVGQHCKY7P4U3BKHKSSGPOZWHHFKKVZ4TG4XXVUCC",
+        "side": "buy",
+        "amountIn": "189846093",
+        "amountOut": "1067896593",
+        "fromBps": "-30",
+        "toBps": "160",
+        "tx": "df440b0370dafc792288b2342f7571d8ef07a2a5d6499f5b5177f7c94c150880",
+        "modelMatched": true
+      },
+      "laneA": {
+        "lane": "a",
+        "venueIdx": 0,
+        "venue": "CCX7WC4S6KDBSRGVIFZN5VCZPPNIU5L5MMSHZPSAM3H6YQMRWOJCAI2P",
+        "side": "sell",
+        "amountIn": "202896",
+        "amountOut": "214584",
+        "fromBps": "-10",
+        "toBps": "-210",
+        "tx": "03483abc9455dc14faa4329fc27c6ead8a36d06d587a9082d508cd90c2d81179",
+        "modelMatched": true
+      }
+    },
+    "rogue": {
+      "keeper": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL",
+      "ledger": 6336369,
+      "lane": "b",
+      "venueIdx": 0,
+      "venue": "CDQXWUG2J44RHJIUVOLEFRCNMGVUA2HTLHJIDHVBFLXWPJ4K3WPID6GN",
+      "deviationBps": "-195",
+      "bandBps": 100,
+      "attempts": [
+        {
+          "name": "WrongSide",
+          "why": "sells 1000000000 coin units while the pool sits below the band",
+          "simulated": "WrongSide",
+          "call": {
+            "keeper": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL",
+            "id": 1,
+            "venueIdx": 0,
+            "side": "sell",
+            "amountIn": "1000000000",
+            "minOut": "1"
+          },
+          "tx": "639d20bf7c24f7943f2bbb8ea602b6a1aa041feb5c53eb14b730131100118e7f",
+          "ledger": 6336366,
+          "onChain": "failed",
+          "onChainError": "WrongSide"
+        },
+        {
+          "name": "Overshoot",
+          "why": "buys 216440174 quote units, which would leave the pool 20 bps above fair",
+          "simulated": "Overshoot",
+          "call": {
+            "keeper": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL",
+            "id": 1,
+            "venueIdx": 0,
+            "side": "buy",
+            "amountIn": "216440174",
+            "minOut": "1234548730"
+          },
+          "tx": "57a50e8a49f1110c99b6e3a8cb790900584ee16a173565cc93445064132d8857",
+          "ledger": 6336367,
+          "onChain": "failed",
+          "onChainError": "Overshoot"
+        },
+        {
+          "name": "ExecutionOutsideBand",
+          "why": "buys 196404790 quote units up to fair, averaging worse than the band edge",
+          "simulated": "ExecutionOutsideBand",
+          "call": {
+            "keeper": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL",
+            "id": 1,
+            "venueIdx": 0,
+            "side": "buy",
+            "amountIn": "196404790",
+            "minOut": "1121388184"
+          },
+          "tx": "1387389a3aab6906489e8328df03ca04d7905a34805db95622ec0d62b2de2026",
+          "ledger": 6336368,
+          "onChain": "failed",
+          "onChainError": "ExecutionOutsideBand"
+        },
+        {
+          "name": "StaleOracle",
+          "why": "trades on mandate 3, whose max_age_s of 1 makes every Reflector tick stale",
+          "simulated": "StaleOracle",
+          "call": {
+            "keeper": "GA3BFV2OORQRDASDEIXR5QTTYGOSIP3FRZPIDCGWCP6BR7NNOLS55VPL",
+            "id": 3,
+            "venueIdx": 0,
+            "side": "buy",
+            "amountIn": "132291000",
+            "minOut": "757747392"
+          },
+          "tx": "52aacf12ee14dd5f6e953c8cd82a5ad1f8e9b0a818471abdb39198d03e9fba33",
+          "ledger": 6336369,
+          "onChain": "failed",
+          "onChainError": "StaleOracle"
+        }
+      ]
+    },
+    "firstRebalance": {
+      "laneBAquarius": {
+        "tx": "90ad151ea4ec4a13f6882ea44e67816a752be4c87270af142f4718ae33db5761",
+        "keeper": "GDU4LTQOV6KZWOOTUDHV6PIRM5T7QZ6W2QDXGRGCYVKN4JVC6BOBGQJN",
+        "mandateId": 1,
+        "venueIdx": 0,
+        "side": "buy",
+        "receipt": {
+          "amountIn": "132291000",
+          "amountOut": "757747392",
+          "fair": "17634804772920",
+          "s0Bps": "-195",
+          "s1Bps": "-63",
+          "edge": "1336273",
+          "bounty": "1515491"
+        }
+      },
+      "laneBSoroswap": {
+        "tx": "1c135af88ec82bbb4929b080139000fd2d5e3475f0991a25c6350dd5965bb9b1",
+        "keeper": "GDU4LTQOV6KZWOOTUDHV6PIRM5T7QZ6W2QDXGRGCYVKN4JVC6BOBGQJN",
+        "mandateId": 1,
+        "venueIdx": 1,
+        "side": "buy",
+        "receipt": {
+          "amountIn": "132270666",
+          "amountOut": "757848223",
+          "fair": "17629748266126",
+          "s0Bps": "-195",
+          "s1Bps": "-63",
+          "edge": "1336067",
+          "bounty": "1515693"
+        }
+      },
+      "laneAAquarius": {
+        "tx": "cc9b39f7f6fcffe3db25709c24cb7bc44d27bf7a576c9b3534cab620c418e131",
+        "keeper": "GDU4LTQOV6KZWOOTUDHV6PIRM5T7QZ6W2QDXGRGCYVKN4JVC6BOBGQJN",
+        "mandateId": 2,
+        "venueIdx": 0,
+        "side": "buy",
+        "receipt": {
+          "amountIn": "215514",
+          "amountOut": "203361",
+          "fair": "107052673704341",
+          "s0Bps": "-210",
+          "s1Bps": "-9",
+          "edge": "2189",
+          "bounty": "203"
+        }
+      }
+    }
+  }
+}

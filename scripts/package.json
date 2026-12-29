@@ -1,0 +1,27 @@
+{
+  "name": "@keel/scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup:testnet": "tsx src/setup.ts",
+    "faucet:eurc": "tsx src/faucet-eurc.ts",
+    "deploy:keel": "tsx src/deploy-keel.ts",
+    "noise": "tsx src/noise.ts",
+    "rogue": "tsx src/rogue.ts",
+    "rebalance": "tsx src/rebalance.ts",
+    "mainnet": "tsx src/mainnet.ts",
+    "verify": "tsx src/verify.ts",
+    "build:site": "tsx src/build-site.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16"
+  }
+}

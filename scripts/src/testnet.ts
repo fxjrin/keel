@@ -1,0 +1,35 @@
+import { Asset, Networks } from '@stellar/stellar-sdk'
+
+export const RPC_URL = process.env.KEEL_RPC_URL ?? 'https://soroban-testnet.stellar.org'
+export const NETWORK_PASSPHRASE = Networks.TESTNET
+export const FRIENDBOT_URL = 'https://friendbot.stellar.org'
+export const HORIZON_URL = process.env.KEEL_HORIZON_URL ?? 'https://horizon-testnet.stellar.org'
+
+export const CIRCLE_USDC = new Asset(
+  'USDC',
+  'GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5',
+)
+export const CIRCLE_EURC = new Asset(
+  'EURC',
+  'GB3Q6QDZYTHWT7E5PVS3W7FUT5GVAFC5KSZFFLPU25GO7VTC3NM2ZTVO',
+)
+export const TBRL_CODE = 'tBRL'
+
+export const SAC = {
+  xlm: Asset.native().contractId(NETWORK_PASSPHRASE),
+  usdc: CIRCLE_USDC.contractId(NETWORK_PASSPHRASE),
+  eurc: CIRCLE_EURC.contractId(NETWORK_PASSPHRASE),
+} as const
+
+export const AQUARIUS_ROUTER = 'CBCFTQSPDBAIZ6R6PJQKSQWKNKWH2QIV3I4J72SHWBIK3ADRRAM5A6GD'
+export const AQUARIUS_API = 'https://amm-api-testnet.aqua.network/api/external/v1'
+export const SOROSWAP_ROUTER = 'CCJUD55AG6W5HAI5LRVNKAE5WDP5XGZBUDS5WNTIVDU7O264UZZE7BRD'
+export const SOROSWAP_FACTORY = 'CDP3HMUH6SMS3S7NPGNDJLULCOXXEPSHY4JKUKMBNQMATHDHWXRRJTBY'
+
+export const REFLECTOR_FX = 'CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W'
+export const REFLECTOR_CEX = 'CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63'
+export const REFLECTOR_RESOLUTION_SECONDS = 300
+
+export const LANE_A_AQUARIUS_FEE_BPS = 10
+export const LANE_B_AQUARIUS_FEE_BPS = 30
+export const BAND_BPS = 50n

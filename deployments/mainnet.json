@@ -1,0 +1,34 @@
+{
+  "network": "mainnet",
+  "account": "GBH3YTJ57D3FQ7OE5VFSYF56BEFKLCLWIFYPMMAGRS7VUXR4FYWGACUE",
+  "wasmHash": "144ad9faba9f1c4488f04926ed5722373644dfeccda4c8b040cba7bb1a5a7ac3",
+  "txs": {
+    "fund": "860ae0cfb14ba938749db10f824000e1aad4442b0ee1351134ea3905f83833be",
+    "upload": "3b5ad281648a188534b2da954d4b72450a1bf5a1f8f22107c5ca6f08ee4f14a6",
+    "deploy": "a45a17b7d831f8bc90a33309b9e35adcfc1140ebc50a11233f93f9d99f34e39c",
+    "mandate": "02fe3b53dafd1435394d6070cdee15fe45426da10bde73a39223977baa0ab83e",
+    "approve": "f43bcc431964437f37cc5e3cfa2fa1e079464b412afa7a0b87a5e95c48f4e2c4"
+  },
+  "repairs": [
+    {
+      "tx": "5525934768546652a94dc66b771125980a9ecb071ee9c38cfaed125cfb13ba27",
+      "pool": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+      "fromBps": -825,
+      "toBps": -9,
+      "paid": "3163559",
+      "received": "4598597536",
+      "bounty": "19176012"
+    },
+    {
+      "tx": "617d075d42c72c2cf45649a94c75cc974c5f9a6d2063c188e31ae06ad951ff1a",
+      "pool": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+      "fromBps": -781,
+      "toBps": -28,
+      "paid": "2161669",
+      "received": "3131459819",
+      "bounty": "12025753"
+    }
+  ],
+  "contractId": "CC4PZ3ESKLFWWVNMMIVA6XBYP6MWHNFDHXWGAN2MVRVYJMN4NJPKPQFS",
+  "mandateId": 1
+}
