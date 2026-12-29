@@ -1,0 +1,35 @@
+{
+  "name": "keel",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.5.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "setup:testnet": "pnpm --filter @keel/scripts setup:testnet",
+    "faucet:eurc": "pnpm --filter @keel/scripts faucet:eurc",
+    "demo": "pnpm --parallel --filter @keel/desk --filter @keel/web run demo",
+    "keeper": "pnpm --filter @keel/keeper keeper",
+    "verify": "pnpm --silent --filter @keel/scripts verify && pnpm --silent --filter @keel/desk replay:check",
+    "build:site": "pnpm --filter @keel/scripts build:site",
+    "deploy:keel": "pnpm --filter @keel/scripts deploy:keel",
+    "mainnet": "pnpm --silent --filter @keel/scripts mainnet",
+    "noise": "pnpm --filter @keel/scripts noise",
+    "rebalance": "pnpm --filter @keel/scripts rebalance",
+    "demo:rogue": "pnpm --filter @keel/scripts rogue",
+    "desk": "pnpm --filter @keel/desk start",
+    "web": "pnpm --filter @keel/web dev"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

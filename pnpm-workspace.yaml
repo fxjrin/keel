@@ -1,0 +1,14 @@
+packages:
+  - packages/*
+  - services/*
+  - web
+  - scripts
+allowBuilds:
+  esbuild: false
+  '@reown/appkit': false
+  bufferutil: false
+  secp256k1: false
+  utf-8-validate: false
+overrides:
+  # The kit still pins the deprecated name of the same wallet API.
+  '@creit.tech/stellar-wallets-kit>@stellar/freighter-api': npm:@stellar/varial-sdk@7.0.0
