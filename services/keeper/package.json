@@ -1,0 +1,21 @@
+{
+  "name": "@keel/keeper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./browser": "./src/browser.ts"
+  },
+  "scripts": {
+    "keeper": "tsx src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@keel/core": "workspace:*",
+    "@stellar/stellar-sdk": "17.4.0"
+  },
+  "devDependencies": {
+    "tsx": "4.23.16"
+  }
+}
