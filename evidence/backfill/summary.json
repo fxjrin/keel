@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-25T06:42:11.768Z",
+  "rpc": "https://soroban-rpc.mainnet.stellar.gateway.fm",
+  "retention_ledgers": 120960,
+  "first_ledger": 65961235,
+  "last_ledger": 66177898,
+  "notional_basis": "USD at the Reflector round in force when each trade closed",
+  "venues": [
+    {
+      "venue": "aqua-ngnc-usdc",
+      "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 208,
+      "events_by_topic": {
+        "trade": 104,
+        "update_reserves": 104
+      },
+      "swaps": 104,
+      "swaps_notional_usd": 4.91,
+      "trades": 104,
+      "buys": 51,
+      "sells": 53,
+      "trades_notional_usd": 4.72,
+      "first_trade_at": "2026-12-13T08:34:00Z",
+      "last_trade_at": "2026-12-25T04:31:20Z"
+    },
+    {
+      "venue": "aqua-xlm-ngnc",
+      "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 154,
+      "events_by_topic": {
+        "trade": 77,
+        "update_reserves": 77
+      },
+      "swaps": 77,
+      "swaps_notional_usd": 1.78,
+      "trades": 77,
+      "buys": 42,
+      "sells": 35,
+      "trades_notional_usd": 1.71,
+      "first_trade_at": "2026-12-13T04:27:44Z",
+      "last_trade_at": "2026-12-25T04:31:20Z"
+    },
+    {
+      "venue": "aqua-aqua-ngnc",
+      "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 114,
+      "events_by_topic": {
+        "trade": 57,
+        "update_reserves": 57
+      },
+      "swaps": 57,
+      "swaps_notional_usd": 0.77,
+      "trades": 57,
+      "buys": 33,
+      "sells": 24,
+      "trades_notional_usd": 0.77,
+      "first_trade_at": "2026-12-13T08:34:00Z",
+      "last_trade_at": "2026-12-24T19:15:15Z"
+    },
+    {
+      "venue": "aqua-usdc-eurc",
+      "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 464,
+      "events_by_topic": {
+        "trade": 209,
+        "update_reserves": 215,
+        "set_rewards_config": 25,
+        "claim_protocol_fee": 4,
+        "claim_reward": 5,
+        "withdraw_liquidity": 3,
+        "deposit_liquidity": 3
+      },
+      "swaps": 209,
+      "swaps_notional_usd": 12967.11,
+      "trades": 209,
+      "buys": 99,
+      "sells": 110,
+      "trades_notional_usd": 21181.44,
+      "first_trade_at": "2026-12-12T18:33:41Z",
+      "last_trade_at": "2026-12-25T03:48:00Z"
+    },
+    {
+      "venue": "aqua-usdc-eurc-conc",
+      "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 747,
+      "events_by_topic": {
+        "trade": 182,
+        "update_reserves": 220,
+        "pool_state": 213,
+        "claim_reward": 26,
+        "set_rewards_config": 25,
+        "deposit_liquidity": 16,
+        "position_update": 31,
+        "claim_fees": 15,
+        "withdraw_liquidity": 15,
+        "claim_protocol_fee": 4
+      },
+      "swaps": 182,
+      "swaps_notional_usd": 11286.14,
+      "trades": 182,
+      "buys": 68,
+      "sells": 114,
+      "trades_notional_usd": 11285.8,
+      "first_trade_at": "2026-12-12T18:33:41Z",
+      "last_trade_at": "2026-12-24T15:25:52Z"
+    },
+    {
+      "venue": "aqua-usdc-susd-eurc",
+      "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 8992,
+      "events_by_topic": {
+        "trade": 4494,
+        "update_reserves": 4494,
+        "claim_protocol_fee": 3,
+        "set_protocol_fee": 1
+      },
+      "swaps": 4494,
+      "swaps_notional_usd": 17303.13,
+      "trades": 597,
+      "buys": 288,
+      "sells": 309,
+      "trades_notional_usd": 300.34,
+      "first_trade_at": "2026-12-12T18:33:41Z",
+      "last_trade_at": "2026-12-25T06:00:31Z"
+    },
+    {
+      "venue": "aqua-mykobo-eurc-susd",
+      "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 532,
+      "events_by_topic": {
+        "trade": 266,
+        "update_reserves": 266
+      },
+      "swaps": 266,
+      "swaps_notional_usd": 217.07,
+      "trades": 266,
+      "buys": 131,
+      "sells": 135,
+      "trades_notional_usd": 158.04,
+      "first_trade_at": "2026-12-13T07:24:30Z",
+      "last_trade_at": "2026-12-25T02:14:19Z"
+    },
+    {
+      "venue": "aqua-gbpc-usdc",
+      "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 14,
+      "events_by_topic": {
+        "trade": 6,
+        "update_reserves": 7,
+        "withdraw_liquidity": 1
+      },
+      "swaps": 6,
+      "swaps_notional_usd": 3.54,
+      "trades": 6,
+      "buys": 3,
+      "sells": 3,
+      "trades_notional_usd": 3.63,
+      "first_trade_at": "2026-12-23T09:05:05Z",
+      "last_trade_at": "2026-12-25T02:01:54Z"
+    },
+    {
+      "venue": "soroswap-usdc-eurc",
+      "contract": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 422,
+      "events_by_topic": {
+        "SoroswapPair.sync": 207,
+        "SoroswapPair.swap": 203,
+        "transfer": 4,
+        "burn": 4,
+        "SoroswapPair.withdraw": 4
+      },
+      "swaps": 203,
+      "swaps_notional_usd": 4242.88,
+      "trades": 203,
+      "buys": 98,
+      "sells": 105,
+      "trades_notional_usd": 4212.8,
+      "first_trade_at": "2026-12-12T20:09:31Z",
+      "last_trade_at": "2026-12-25T05:06:41Z"
+    },
+    {
+      "venue": "soroswap-ngnc-usdc",
+      "contract": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+      "first_ledger": 65961184,
+      "last_ledger": 66177898,
+      "events": 46,
+      "events_by_topic": {
+        "SoroswapPair.sync": 23,
+        "SoroswapPair.swap": 23
+      },
+      "swaps": 23,
+      "swaps_notional_usd": 1.39,
+      "trades": 23,
+      "buys": 9,
+      "sells": 14,
+      "trades_notional_usd": 1.33,
+      "first_trade_at": "2026-12-13T08:32:15Z",
+      "last_trade_at": "2026-12-25T02:01:54Z"
+    },
+    {
+      "venue": "soroswap-ngnc-xlm",
+      "contract": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7",
+      "first_ledger": 65961235,
+      "last_ledger": 66177898,
+      "events": 2,
+      "events_by_topic": {
+        "SoroswapPair.sync": 1,
+        "SoroswapPair.swap": 1
+      },
+      "swaps": 1,
+      "swaps_notional_usd": 0.01,
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "trades_notional_usd": 0.01,
+      "first_trade_at": "2026-12-16T11:02:50Z",
+      "last_trade_at": "2026-12-16T11:02:50Z"
+    }
+  ],
+  "feeds": [
+    {
+      "feed": "reflector-fx",
+      "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+      "first_ledger": 65961235,
+      "last_ledger": 66177898,
+      "rounds": 3610,
+      "first_round_at": "2026-12-12T17:45:00.000Z",
+      "last_round_at": "2026-12-25T06:40:00.000Z",
+      "symbols": [
+        "EUR",
+        "GBP",
+        "CAD",
+        "BRL",
+        "JPY",
+        "CNY",
+        "MXN",
+        "KRW",
+        "TRY",
+        "ARS",
+        "PEN",
+        "VES",
+        "CLP",
+        "CRC",
+        "CDF",
+        "COP",
+        "HKD",
+        "INR",
+        "NGN",
+        "PHP",
+        "RUB",
+        "ZAR",
+        "XAU",
+        "KES"
+      ]
+    },
+    {
+      "feed": "reflector-cex",
+      "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+      "first_ledger": 65961235,
+      "last_ledger": 66177898,
+      "rounds": 3612,
+      "first_round_at": "2026-12-12T17:45:00.000Z",
+      "last_round_at": "2026-12-25T06:40:00.000Z",
+      "symbols": [
+        "BTC",
+        "ETH",
+        "USDT",
+        "XRP",
+        "SOL",
+        "USDC",
+        "ADA",
+        "AVAX",
+        "LINK",
+        "XLM",
+        "UNI",
+        "EURC"
+      ]
+    }
+  ]
+}

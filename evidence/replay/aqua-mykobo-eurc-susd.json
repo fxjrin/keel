@@ -1,0 +1,8079 @@
+{
+  "generated_at": "2026-12-25T06:42:16.368Z",
+  "venue": "aqua-mykobo-eurc-susd",
+  "label": "Aquarius Mykobo EURC/sUSD",
+  "kind": "aquarius-cp",
+  "pool": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+  "coin": "EURC",
+  "quote": "sUSD",
+  "fee_bps": 30,
+  "protocol_fee_share_bps": 5000,
+  "window": {
+    "start": "2026-12-12T17:45:26Z",
+    "end": "2026-12-25T06:40:22Z",
+    "hours": 300.9156,
+    "first_ledger": 65961249,
+    "last_ledger": 66177877
+  },
+  "mandate": {
+    "band_bps": 50,
+    "weekend_band_bps": 100,
+    "max_trade_quote": 480.7101706,
+    "daily_cap_quote": 1922.8406824,
+    "keeper_share_bps": 2000,
+    "keeper_cap_quote": 4.8071017,
+    "max_age_s": 900,
+    "quote_depeg_bps": null,
+    "max_source_gap_bps": null
+  },
+  "reconstruction": {
+    "swaps": 266,
+    "liquidity_steps": 0,
+    "exact_swaps": 266,
+    "start_reserves": [
+      6081.9677329,
+      3041.8559673
+    ],
+    "end_reserves_observed": [
+      6206.5605772,
+      2981.0287937
+    ],
+    "end_reserves_kept": [
+      4149.3937353,
+      4461.7247975
+    ]
+  },
+  "observed": {
+    "hours_outside_band": 300.9156,
+    "share_outside_band": 1,
+    "hours_actionable": 300.9156,
+    "worst_deviation_bps": -5573.79,
+    "mean_abs_deviation_bps": 5463.17,
+    "start_deviation_bps": -5371.74,
+    "end_deviation_bps": -5511.84
+  },
+  "kept": {
+    "hours_outside_band": 24.0969,
+    "share_outside_band": 0.0801,
+    "hours_actionable": 0,
+    "worst_deviation_bps": -79.87,
+    "mean_abs_deviation_bps": 30.33,
+    "start_deviation_bps": -30,
+    "end_deviation_bps": 47.82,
+    "worst_before_action_bps": -5371.74
+  },
+  "keel": {
+    "interventions": 25,
+    "buys": 25,
+    "sells": 0,
+    "notional_quote": 1612.9879082,
+    "notional_usd": 1612.987908,
+    "edge_quote": 668.1394487,
+    "edge_usd": 668.139449,
+    "bounty_usd": 14.62481,
+    "treasury_net_usd": 653.514639,
+    "bounties_at_cap": 3,
+    "limited_by": {
+      "fair": 4,
+      "band_price": 19,
+      "budget": 2
+    },
+    "blocked": {
+      "stale_oracle": 0,
+      "quote_depeg": 0,
+      "source_gap": 0,
+      "no_size": 606,
+      "daily_cap": 0
+    },
+    "inventory": {
+      "coin_change": 2098.8770614,
+      "quote_change": -1612.9879082,
+      "peak_coin_spent": 0,
+      "peak_quote_spent": 1612.9879082,
+      "mark_to_fair_end_usd": 633.134653
+    }
+  },
+  "exogenous": {
+    "trades": 266,
+    "notional_usd": 158.041605,
+    "output_change_usd": 70.739941
+  },
+  "series": [
+    {
+      "t": "2026-12-12T17:45:26Z",
+      "observed_bps": -5371.74,
+      "kept_bps": -30,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:00:26Z",
+      "observed_bps": -5371.74,
+      "kept_bps": -30,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:15:26Z",
+      "observed_bps": -5371.74,
+      "kept_bps": -30,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:30:26Z",
+      "observed_bps": -5371.74,
+      "kept_bps": -30,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:45:26Z",
+      "observed_bps": -5371.73,
+      "kept_bps": -30,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:00:26Z",
+      "observed_bps": -5371.78,
+      "kept_bps": -30.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:15:26Z",
+      "observed_bps": -5371.78,
+      "kept_bps": -30.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:30:26Z",
+      "observed_bps": -5371.78,
+      "kept_bps": -30.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:45:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:00:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:15:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:30:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:45:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:00:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:15:26Z",
+      "observed_bps": -5371.79,
+      "kept_bps": -30.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:30:26Z",
+      "observed_bps": -5372.13,
+      "kept_bps": -30.84,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:45:26Z",
+      "observed_bps": -5372.23,
+      "kept_bps": -31.07,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:00:26Z",
+      "observed_bps": -5372.26,
+      "kept_bps": -31.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:15:26Z",
+      "observed_bps": -5372.55,
+      "kept_bps": -31.75,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:30:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:45:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:00:26Z",
+      "observed_bps": -5371.97,
+      "kept_bps": -30.51,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:15:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:30:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:45:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:00:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:15:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:30:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:45:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:00:26Z",
+      "observed_bps": -5371.99,
+      "kept_bps": -30.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:15:26Z",
+      "observed_bps": -5371.99,
+      "kept_bps": -30.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:30:26Z",
+      "observed_bps": -5372,
+      "kept_bps": -30.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:45:26Z",
+      "observed_bps": -5372.05,
+      "kept_bps": -30.67,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:00:26Z",
+      "observed_bps": -5372.05,
+      "kept_bps": -30.67,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:15:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:30:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:45:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:00:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:15:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:30:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:45:26Z",
+      "observed_bps": -5372.04,
+      "kept_bps": -30.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:00:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:15:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:30:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:45:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:00:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:15:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:30:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:45:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:00:26Z",
+      "observed_bps": -5372.2,
+      "kept_bps": -31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:15:26Z",
+      "observed_bps": -5371.34,
+      "kept_bps": -29.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:30:26Z",
+      "observed_bps": -5371.34,
+      "kept_bps": -29.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:45:26Z",
+      "observed_bps": -5371.34,
+      "kept_bps": -29.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:00:26Z",
+      "observed_bps": -5371.51,
+      "kept_bps": -29.51,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:15:26Z",
+      "observed_bps": -5371.51,
+      "kept_bps": -29.51,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:30:26Z",
+      "observed_bps": -5368.45,
+      "kept_bps": -25.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:45:26Z",
+      "observed_bps": -5368.45,
+      "kept_bps": -25.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:00:26Z",
+      "observed_bps": -5374.55,
+      "kept_bps": -38.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:15:26Z",
+      "observed_bps": -5368.07,
+      "kept_bps": -24.46,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:30:26Z",
+      "observed_bps": -5366.26,
+      "kept_bps": -21.81,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:45:26Z",
+      "observed_bps": -5361.17,
+      "kept_bps": -14.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:00:26Z",
+      "observed_bps": -5361.17,
+      "kept_bps": -14.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:15:26Z",
+      "observed_bps": -5360.83,
+      "kept_bps": -13.87,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:30:26Z",
+      "observed_bps": -5360.83,
+      "kept_bps": -13.87,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:45:26Z",
+      "observed_bps": -5360.83,
+      "kept_bps": -13.87,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:00:26Z",
+      "observed_bps": -5360.91,
+      "kept_bps": -14.05,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:15:26Z",
+      "observed_bps": -5360.91,
+      "kept_bps": -14.05,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:30:26Z",
+      "observed_bps": -5360.91,
+      "kept_bps": -14.05,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:45:26Z",
+      "observed_bps": -5360.94,
+      "kept_bps": -14.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:00:26Z",
+      "observed_bps": -5360.94,
+      "kept_bps": -14.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:15:26Z",
+      "observed_bps": -5360.94,
+      "kept_bps": -14.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:30:26Z",
+      "observed_bps": -5360.94,
+      "kept_bps": -14.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:45:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -13.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:00:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -13.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:15:26Z",
+      "observed_bps": -5360.63,
+      "kept_bps": -13.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:30:26Z",
+      "observed_bps": -5360.63,
+      "kept_bps": -13.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:45:26Z",
+      "observed_bps": -5360.63,
+      "kept_bps": -13.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:00:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -13.59,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:15:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -13.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:30:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -13.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:45:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -13.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:00:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -13.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:15:26Z",
+      "observed_bps": -5360.56,
+      "kept_bps": -13.3,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:30:26Z",
+      "observed_bps": -5360.52,
+      "kept_bps": -13.2,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:45:26Z",
+      "observed_bps": -5360.51,
+      "kept_bps": -13.2,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:00:26Z",
+      "observed_bps": -5360.51,
+      "kept_bps": -13.2,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:15:26Z",
+      "observed_bps": -5360.55,
+      "kept_bps": -13.27,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:30:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:45:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:00:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:15:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:30:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:45:26Z",
+      "observed_bps": -5360.53,
+      "kept_bps": -13.62,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:00:26Z",
+      "observed_bps": -5360.53,
+      "kept_bps": -13.62,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:15:26Z",
+      "observed_bps": -5360.53,
+      "kept_bps": -13.62,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:30:26Z",
+      "observed_bps": -5360.52,
+      "kept_bps": -13.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:45:26Z",
+      "observed_bps": -5360.52,
+      "kept_bps": -13.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:00:26Z",
+      "observed_bps": -5360.52,
+      "kept_bps": -13.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:15:26Z",
+      "observed_bps": -5360.54,
+      "kept_bps": -13.65,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:30:26Z",
+      "observed_bps": -5360.54,
+      "kept_bps": -13.65,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:45:26Z",
+      "observed_bps": -5360.54,
+      "kept_bps": -13.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:00:26Z",
+      "observed_bps": -5360.92,
+      "kept_bps": -14.84,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:15:26Z",
+      "observed_bps": -5360.92,
+      "kept_bps": -14.84,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:30:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -14.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:45:26Z",
+      "observed_bps": -5360.68,
+      "kept_bps": -14.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:00:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -14.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:15:26Z",
+      "observed_bps": -5360.61,
+      "kept_bps": -14.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:30:26Z",
+      "observed_bps": -5360.7,
+      "kept_bps": -14.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:45:26Z",
+      "observed_bps": -5360.66,
+      "kept_bps": -14.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T21:00:26Z",
+      "observed_bps": -5360.69,
+      "kept_bps": -14.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:15:26Z",
+      "observed_bps": -5360.8,
+      "kept_bps": -14.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:30:26Z",
+      "observed_bps": -5360.87,
+      "kept_bps": -14.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:45:26Z",
+      "observed_bps": -5360.41,
+      "kept_bps": -13.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:00:26Z",
+      "observed_bps": -5360.6,
+      "kept_bps": -14.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:15:26Z",
+      "observed_bps": -5360.75,
+      "kept_bps": -14.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:30:26Z",
+      "observed_bps": -5361.26,
+      "kept_bps": -15.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:45:26Z",
+      "observed_bps": -5361.2,
+      "kept_bps": -15.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:00:26Z",
+      "observed_bps": -5361.32,
+      "kept_bps": -15.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:15:26Z",
+      "observed_bps": -5361.71,
+      "kept_bps": -16.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:30:26Z",
+      "observed_bps": -5361.67,
+      "kept_bps": -16.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:45:26Z",
+      "observed_bps": -5360.84,
+      "kept_bps": -14.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:00:26Z",
+      "observed_bps": -5360.9,
+      "kept_bps": -14.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:15:26Z",
+      "observed_bps": -5360.74,
+      "kept_bps": -14.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:30:26Z",
+      "observed_bps": -5360.71,
+      "kept_bps": -14.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:45:26Z",
+      "observed_bps": -5361.1,
+      "kept_bps": -15.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:00:26Z",
+      "observed_bps": -5360.75,
+      "kept_bps": -14.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:15:26Z",
+      "observed_bps": -5360.76,
+      "kept_bps": -14.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:30:26Z",
+      "observed_bps": -5360.92,
+      "kept_bps": -14.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:45:26Z",
+      "observed_bps": -5360.72,
+      "kept_bps": -14.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:00:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -14.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:15:26Z",
+      "observed_bps": -5360.87,
+      "kept_bps": -14.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:30:26Z",
+      "observed_bps": -5360.84,
+      "kept_bps": -14.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:45:26Z",
+      "observed_bps": -5361.05,
+      "kept_bps": -15.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:00:26Z",
+      "observed_bps": -5362.27,
+      "kept_bps": -17.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:15:26Z",
+      "observed_bps": -5360.79,
+      "kept_bps": -14.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:30:26Z",
+      "observed_bps": -5360.85,
+      "kept_bps": -14.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:45:26Z",
+      "observed_bps": -5360.83,
+      "kept_bps": -14.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:00:26Z",
+      "observed_bps": -5360.95,
+      "kept_bps": -14.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:15:26Z",
+      "observed_bps": -5361.16,
+      "kept_bps": -15.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:30:26Z",
+      "observed_bps": -5361.25,
+      "kept_bps": -15.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:45:26Z",
+      "observed_bps": -5361.46,
+      "kept_bps": -15.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:00:26Z",
+      "observed_bps": -5361.31,
+      "kept_bps": -15.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:15:26Z",
+      "observed_bps": -5361.2,
+      "kept_bps": -15.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:30:26Z",
+      "observed_bps": -5361.38,
+      "kept_bps": -15.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:45:26Z",
+      "observed_bps": -5361.31,
+      "kept_bps": -15.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:00:26Z",
+      "observed_bps": -5361.24,
+      "kept_bps": -15.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:15:26Z",
+      "observed_bps": -5360.93,
+      "kept_bps": -14.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:30:26Z",
+      "observed_bps": -5360.13,
+      "kept_bps": -13.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:45:26Z",
+      "observed_bps": -5360.19,
+      "kept_bps": -13.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:00:26Z",
+      "observed_bps": -5360.19,
+      "kept_bps": -13.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:15:26Z",
+      "observed_bps": -5360.46,
+      "kept_bps": -13.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:30:26Z",
+      "observed_bps": -5360.49,
+      "kept_bps": -13.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:45:26Z",
+      "observed_bps": -5360.12,
+      "kept_bps": -13.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:00:26Z",
+      "observed_bps": -5359.79,
+      "kept_bps": -12.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:15:26Z",
+      "observed_bps": -5359.25,
+      "kept_bps": -11.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:30:26Z",
+      "observed_bps": -5358.76,
+      "kept_bps": -10.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:45:26Z",
+      "observed_bps": -5358.27,
+      "kept_bps": -9.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:00:26Z",
+      "observed_bps": -5358.1,
+      "kept_bps": -8.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:15:26Z",
+      "observed_bps": -5357.66,
+      "kept_bps": -7.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:30:26Z",
+      "observed_bps": -5357.4,
+      "kept_bps": -7.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:45:26Z",
+      "observed_bps": -5357.57,
+      "kept_bps": -7.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:00:26Z",
+      "observed_bps": -5357.59,
+      "kept_bps": -7.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:15:26Z",
+      "observed_bps": -5357.46,
+      "kept_bps": -7.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:30:26Z",
+      "observed_bps": -5357.08,
+      "kept_bps": -6.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:45:26Z",
+      "observed_bps": -5356.8,
+      "kept_bps": -5.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:00:26Z",
+      "observed_bps": -5356.97,
+      "kept_bps": -6.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:15:26Z",
+      "observed_bps": -5344.51,
+      "kept_bps": 20.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:30:26Z",
+      "observed_bps": -5344.28,
+      "kept_bps": 20.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:45:26Z",
+      "observed_bps": -5344.68,
+      "kept_bps": 19.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:00:26Z",
+      "observed_bps": -5344.56,
+      "kept_bps": 19.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:15:26Z",
+      "observed_bps": -5347.09,
+      "kept_bps": 11.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:30:26Z",
+      "observed_bps": -5346.63,
+      "kept_bps": 12.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:45:26Z",
+      "observed_bps": -5346.71,
+      "kept_bps": 12.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:00:26Z",
+      "observed_bps": -5346.92,
+      "kept_bps": 11.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:15:26Z",
+      "observed_bps": -5346.97,
+      "kept_bps": 11.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:30:26Z",
+      "observed_bps": -5346.66,
+      "kept_bps": 12.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:45:26Z",
+      "observed_bps": -5347.53,
+      "kept_bps": 9.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:00:26Z",
+      "observed_bps": -5347.48,
+      "kept_bps": 9.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:15:26Z",
+      "observed_bps": -5347.64,
+      "kept_bps": 9.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:30:26Z",
+      "observed_bps": -5347.82,
+      "kept_bps": 9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:45:26Z",
+      "observed_bps": -5347.96,
+      "kept_bps": 8.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:00:26Z",
+      "observed_bps": -5347.34,
+      "kept_bps": 10.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:15:26Z",
+      "observed_bps": -5345.74,
+      "kept_bps": 13.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:30:26Z",
+      "observed_bps": -5345.23,
+      "kept_bps": 14.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:45:26Z",
+      "observed_bps": -5345.02,
+      "kept_bps": 14.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:00:26Z",
+      "observed_bps": -5345.01,
+      "kept_bps": 14.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:15:26Z",
+      "observed_bps": -5344.06,
+      "kept_bps": 16.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:30:26Z",
+      "observed_bps": -5344.22,
+      "kept_bps": 16.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:45:26Z",
+      "observed_bps": -5347.09,
+      "kept_bps": 7.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:00:26Z",
+      "observed_bps": -5347.14,
+      "kept_bps": 7.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:15:26Z",
+      "observed_bps": -5346.6,
+      "kept_bps": 8.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:30:26Z",
+      "observed_bps": -5346.77,
+      "kept_bps": 7.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:45:26Z",
+      "observed_bps": -5347.07,
+      "kept_bps": 7.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:00:26Z",
+      "observed_bps": -5347.07,
+      "kept_bps": 7.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:15:26Z",
+      "observed_bps": -5347.81,
+      "kept_bps": 4.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:30:26Z",
+      "observed_bps": -5347.77,
+      "kept_bps": 4.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:45:26Z",
+      "observed_bps": -5349.51,
+      "kept_bps": -0.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:00:26Z",
+      "observed_bps": -5349.54,
+      "kept_bps": -0.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:15:26Z",
+      "observed_bps": -5349.6,
+      "kept_bps": -0.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:30:26Z",
+      "observed_bps": -5349.65,
+      "kept_bps": -1.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:45:26Z",
+      "observed_bps": -5349.33,
+      "kept_bps": -0.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:00:26Z",
+      "observed_bps": -5349.2,
+      "kept_bps": -0.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:15:26Z",
+      "observed_bps": -5349.29,
+      "kept_bps": -0.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:30:26Z",
+      "observed_bps": -5349.29,
+      "kept_bps": -0.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:45:26Z",
+      "observed_bps": -5349.66,
+      "kept_bps": -1.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:00:26Z",
+      "observed_bps": -5349.63,
+      "kept_bps": -1.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:15:26Z",
+      "observed_bps": -5349.66,
+      "kept_bps": -1.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:30:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:45:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:00:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:15:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:30:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:45:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:00:26Z",
+      "observed_bps": -5350.42,
+      "kept_bps": -3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:15:26Z",
+      "observed_bps": -5351.95,
+      "kept_bps": -8.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:30:26Z",
+      "observed_bps": -5351.95,
+      "kept_bps": -8.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:45:26Z",
+      "observed_bps": -5351.83,
+      "kept_bps": -8.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:00:26Z",
+      "observed_bps": -5351.95,
+      "kept_bps": -8.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:15:26Z",
+      "observed_bps": -5351.92,
+      "kept_bps": -8.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:30:26Z",
+      "observed_bps": -5355.48,
+      "kept_bps": -19.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:45:26Z",
+      "observed_bps": -5355.4,
+      "kept_bps": -19.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:00:26Z",
+      "observed_bps": -5355.43,
+      "kept_bps": -19.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:15:26Z",
+      "observed_bps": -5354.93,
+      "kept_bps": -18.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:30:26Z",
+      "observed_bps": -5354.91,
+      "kept_bps": -18.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:45:26Z",
+      "observed_bps": -5359.07,
+      "kept_bps": -31.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:00:26Z",
+      "observed_bps": -5359.1,
+      "kept_bps": -31.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:15:26Z",
+      "observed_bps": -5360.5,
+      "kept_bps": -35.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:30:26Z",
+      "observed_bps": -5360.45,
+      "kept_bps": -35.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:45:26Z",
+      "observed_bps": -5360.48,
+      "kept_bps": -35.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:00:26Z",
+      "observed_bps": -5360.42,
+      "kept_bps": -35.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:15:26Z",
+      "observed_bps": -5360.06,
+      "kept_bps": -34.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:30:26Z",
+      "observed_bps": -5360.2,
+      "kept_bps": -35.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:45:26Z",
+      "observed_bps": -5360.34,
+      "kept_bps": -35.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:00:26Z",
+      "observed_bps": -5360.02,
+      "kept_bps": -34.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:15:26Z",
+      "observed_bps": -5360.07,
+      "kept_bps": -34.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:30:26Z",
+      "observed_bps": -5360.16,
+      "kept_bps": -35.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:45:26Z",
+      "observed_bps": -5360.15,
+      "kept_bps": -35.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:00:26Z",
+      "observed_bps": -5360.1,
+      "kept_bps": -34.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:15:26Z",
+      "observed_bps": -5359.98,
+      "kept_bps": -34.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:30:26Z",
+      "observed_bps": -5360.04,
+      "kept_bps": -34.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:45:26Z",
+      "observed_bps": -5359.92,
+      "kept_bps": -34.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:00:26Z",
+      "observed_bps": -5359.82,
+      "kept_bps": -34.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:15:26Z",
+      "observed_bps": -5359.59,
+      "kept_bps": -33.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:30:26Z",
+      "observed_bps": -5359.08,
+      "kept_bps": -32.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:45:26Z",
+      "observed_bps": -5359.04,
+      "kept_bps": -32.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:00:26Z",
+      "observed_bps": -5359.04,
+      "kept_bps": -32.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:15:26Z",
+      "observed_bps": -5358.63,
+      "kept_bps": -31.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:30:26Z",
+      "observed_bps": -5358.68,
+      "kept_bps": -31.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:45:26Z",
+      "observed_bps": -5358.71,
+      "kept_bps": -31.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:00:26Z",
+      "observed_bps": -5358.93,
+      "kept_bps": -32.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:15:26Z",
+      "observed_bps": -5359.15,
+      "kept_bps": -32.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:30:26Z",
+      "observed_bps": -5361.66,
+      "kept_bps": -40.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:45:26Z",
+      "observed_bps": -5363.36,
+      "kept_bps": -45.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:00:26Z",
+      "observed_bps": -5363.68,
+      "kept_bps": -46.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:15:26Z",
+      "observed_bps": -5363.82,
+      "kept_bps": -46.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:30:26Z",
+      "observed_bps": -5364.61,
+      "kept_bps": -48.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:45:26Z",
+      "observed_bps": -5364.07,
+      "kept_bps": -47.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:00:26Z",
+      "observed_bps": -5363.81,
+      "kept_bps": -46.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:15:26Z",
+      "observed_bps": -5364.18,
+      "kept_bps": -47.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:30:26Z",
+      "observed_bps": -5364.33,
+      "kept_bps": -47.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:45:26Z",
+      "observed_bps": -5364.35,
+      "kept_bps": -48.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:00:26Z",
+      "observed_bps": -5364.54,
+      "kept_bps": -48.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:15:26Z",
+      "observed_bps": -5361.79,
+      "kept_bps": -42.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:30:26Z",
+      "observed_bps": -5361.72,
+      "kept_bps": -42.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:45:26Z",
+      "observed_bps": -5361.52,
+      "kept_bps": -41.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:00:26Z",
+      "observed_bps": -5361.17,
+      "kept_bps": -41.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:15:26Z",
+      "observed_bps": -5360.88,
+      "kept_bps": -40.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:30:26Z",
+      "observed_bps": -5360.1,
+      "kept_bps": -38.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:45:26Z",
+      "observed_bps": -5360.27,
+      "kept_bps": -39.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:00:26Z",
+      "observed_bps": -5360.37,
+      "kept_bps": -39.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:15:26Z",
+      "observed_bps": -5360.22,
+      "kept_bps": -39.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:30:26Z",
+      "observed_bps": -5360.24,
+      "kept_bps": -39.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:45:26Z",
+      "observed_bps": -5360.3,
+      "kept_bps": -39.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:00:26Z",
+      "observed_bps": -5360.4,
+      "kept_bps": -39.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:15:26Z",
+      "observed_bps": -5360.51,
+      "kept_bps": -39.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:30:26Z",
+      "observed_bps": -5360.77,
+      "kept_bps": -40.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:45:26Z",
+      "observed_bps": -5363.82,
+      "kept_bps": -46.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:00:26Z",
+      "observed_bps": -5364.83,
+      "kept_bps": -49.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:15:26Z",
+      "observed_bps": -5362.99,
+      "kept_bps": -45.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:30:26Z",
+      "observed_bps": -5361.73,
+      "kept_bps": -42.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:45:26Z",
+      "observed_bps": -5361.69,
+      "kept_bps": -42.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:00:26Z",
+      "observed_bps": -5362.48,
+      "kept_bps": -43.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:15:26Z",
+      "observed_bps": -5361.23,
+      "kept_bps": -41.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:30:26Z",
+      "observed_bps": -5361.07,
+      "kept_bps": -40.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:45:26Z",
+      "observed_bps": -5362.29,
+      "kept_bps": -44.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:00:26Z",
+      "observed_bps": -5362.37,
+      "kept_bps": -44.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:15:26Z",
+      "observed_bps": -5362.66,
+      "kept_bps": -45.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:30:26Z",
+      "observed_bps": -5363.22,
+      "kept_bps": -46.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:45:26Z",
+      "observed_bps": -5363.25,
+      "kept_bps": -46.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:00:26Z",
+      "observed_bps": -5363.35,
+      "kept_bps": -46.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:15:26Z",
+      "observed_bps": -5363.71,
+      "kept_bps": -47.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:30:26Z",
+      "observed_bps": -5363.85,
+      "kept_bps": -48.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:45:26Z",
+      "observed_bps": -5364.02,
+      "kept_bps": -48.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:00:26Z",
+      "observed_bps": -5364.08,
+      "kept_bps": -48.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:15:26Z",
+      "observed_bps": -5363.76,
+      "kept_bps": -47.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:30:26Z",
+      "observed_bps": -5364.6,
+      "kept_bps": -49.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:45:26Z",
+      "observed_bps": -5364.83,
+      "kept_bps": -50.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:00:26Z",
+      "observed_bps": -5364.82,
+      "kept_bps": -50.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:15:26Z",
+      "observed_bps": -5364.8,
+      "kept_bps": -50.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:30:26Z",
+      "observed_bps": -5364.81,
+      "kept_bps": -50.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:45:26Z",
+      "observed_bps": -5365.03,
+      "kept_bps": -50.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:00:26Z",
+      "observed_bps": -5364.95,
+      "kept_bps": -50.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:15:26Z",
+      "observed_bps": -5364.84,
+      "kept_bps": -50.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:30:26Z",
+      "observed_bps": -5365.07,
+      "kept_bps": -50.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:45:26Z",
+      "observed_bps": -5364.95,
+      "kept_bps": -50.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:00:26Z",
+      "observed_bps": -5364.71,
+      "kept_bps": -49.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:15:26Z",
+      "observed_bps": -5364.59,
+      "kept_bps": -49.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:30:26Z",
+      "observed_bps": -5364.52,
+      "kept_bps": -49.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:45:26Z",
+      "observed_bps": -5364.55,
+      "kept_bps": -49.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:00:26Z",
+      "observed_bps": -5364.45,
+      "kept_bps": -49.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:15:26Z",
+      "observed_bps": -5364.18,
+      "kept_bps": -48.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:30:26Z",
+      "observed_bps": -5364.2,
+      "kept_bps": -48.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:45:26Z",
+      "observed_bps": -5364.18,
+      "kept_bps": -48.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:00:26Z",
+      "observed_bps": -5364.04,
+      "kept_bps": -48.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:15:26Z",
+      "observed_bps": -5364.11,
+      "kept_bps": -48.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:30:26Z",
+      "observed_bps": -5364.18,
+      "kept_bps": -48.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:45:26Z",
+      "observed_bps": -5364.18,
+      "kept_bps": -48.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:00:26Z",
+      "observed_bps": -5364.25,
+      "kept_bps": -49.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:15:26Z",
+      "observed_bps": -5364.57,
+      "kept_bps": -49.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:30:26Z",
+      "observed_bps": -5364.56,
+      "kept_bps": -49.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:45:26Z",
+      "observed_bps": -5364.47,
+      "kept_bps": -49.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:00:26Z",
+      "observed_bps": -5364.58,
+      "kept_bps": -49.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:15:26Z",
+      "observed_bps": -5362.46,
+      "kept_bps": -45.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:30:26Z",
+      "observed_bps": -5361.52,
+      "kept_bps": -43.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:45:26Z",
+      "observed_bps": -5361.73,
+      "kept_bps": -43.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:00:26Z",
+      "observed_bps": -5361.68,
+      "kept_bps": -43.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:15:26Z",
+      "observed_bps": -5361.48,
+      "kept_bps": -43.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:30:26Z",
+      "observed_bps": -5361.52,
+      "kept_bps": -43.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:45:26Z",
+      "observed_bps": -5360.59,
+      "kept_bps": -41.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:00:26Z",
+      "observed_bps": -5361.56,
+      "kept_bps": -43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:15:26Z",
+      "observed_bps": -5361.38,
+      "kept_bps": -42.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:30:26Z",
+      "observed_bps": -5361.09,
+      "kept_bps": -42.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:45:26Z",
+      "observed_bps": -5360.57,
+      "kept_bps": -41.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:00:26Z",
+      "observed_bps": -5360.96,
+      "kept_bps": -42.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:15:26Z",
+      "observed_bps": -5360.97,
+      "kept_bps": -42.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:30:26Z",
+      "observed_bps": -5360.06,
+      "kept_bps": -40.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:45:26Z",
+      "observed_bps": -5360.41,
+      "kept_bps": -40.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:00:26Z",
+      "observed_bps": -5360.61,
+      "kept_bps": -41.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:15:26Z",
+      "observed_bps": -5360.39,
+      "kept_bps": -40.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:30:26Z",
+      "observed_bps": -5372.02,
+      "kept_bps": -77.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:45:26Z",
+      "observed_bps": -5384.11,
+      "kept_bps": -41.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:00:26Z",
+      "observed_bps": -5384.61,
+      "kept_bps": -42.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:15:26Z",
+      "observed_bps": -5385.66,
+      "kept_bps": -44.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:30:26Z",
+      "observed_bps": -5385.97,
+      "kept_bps": -45.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:45:26Z",
+      "observed_bps": -5385.55,
+      "kept_bps": -44.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:00:26Z",
+      "observed_bps": -5384.46,
+      "kept_bps": -42.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:15:26Z",
+      "observed_bps": -5382.49,
+      "kept_bps": -37.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:30:26Z",
+      "observed_bps": -5382.21,
+      "kept_bps": -37.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:45:26Z",
+      "observed_bps": -5382.21,
+      "kept_bps": -37.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:00:26Z",
+      "observed_bps": -5382.21,
+      "kept_bps": -37.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:15:26Z",
+      "observed_bps": -5382.21,
+      "kept_bps": -37.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:30:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:45:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:00:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:15:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:30:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:45:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:00:26Z",
+      "observed_bps": -5413.41,
+      "kept_bps": -30,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:15:26Z",
+      "observed_bps": -5410.98,
+      "kept_bps": -24.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:30:26Z",
+      "observed_bps": -5410.98,
+      "kept_bps": -24.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:45:26Z",
+      "observed_bps": -5410.73,
+      "kept_bps": -24.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:00:26Z",
+      "observed_bps": -5410.7,
+      "kept_bps": -24.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:15:26Z",
+      "observed_bps": -5410.35,
+      "kept_bps": -23.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:30:26Z",
+      "observed_bps": -5409.94,
+      "kept_bps": -22.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:45:26Z",
+      "observed_bps": -5409.39,
+      "kept_bps": -21.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:00:26Z",
+      "observed_bps": -5409.81,
+      "kept_bps": -22.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:15:26Z",
+      "observed_bps": -5409.88,
+      "kept_bps": -22.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:30:26Z",
+      "observed_bps": -5410.17,
+      "kept_bps": -23.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:45:26Z",
+      "observed_bps": -5410.3,
+      "kept_bps": -24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:00:26Z",
+      "observed_bps": -5412.11,
+      "kept_bps": -29.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:15:26Z",
+      "observed_bps": -5420.46,
+      "kept_bps": -56.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:30:26Z",
+      "observed_bps": -5425.22,
+      "kept_bps": -72.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:45:26Z",
+      "observed_bps": -5451.3,
+      "kept_bps": -30.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:00:26Z",
+      "observed_bps": -5451.06,
+      "kept_bps": -30.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:15:26Z",
+      "observed_bps": -5446.35,
+      "kept_bps": -19.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:30:26Z",
+      "observed_bps": -5486.97,
+      "kept_bps": -28.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:45:26Z",
+      "observed_bps": -5486.88,
+      "kept_bps": -28.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:00:26Z",
+      "observed_bps": -5486.96,
+      "kept_bps": -28.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:15:26Z",
+      "observed_bps": -5486.25,
+      "kept_bps": -26.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:30:26Z",
+      "observed_bps": -5486.29,
+      "kept_bps": -26.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:45:26Z",
+      "observed_bps": -5485.57,
+      "kept_bps": -25.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:00:26Z",
+      "observed_bps": -5485.87,
+      "kept_bps": -26.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:15:26Z",
+      "observed_bps": -5485.76,
+      "kept_bps": -25.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:30:26Z",
+      "observed_bps": -5489.78,
+      "kept_bps": -39.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:45:26Z",
+      "observed_bps": -5489.24,
+      "kept_bps": -38.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:00:26Z",
+      "observed_bps": -5489.22,
+      "kept_bps": -38.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:15:26Z",
+      "observed_bps": -5488.95,
+      "kept_bps": -37.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:30:26Z",
+      "observed_bps": -5510.07,
+      "kept_bps": -51.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:45:26Z",
+      "observed_bps": -5509.87,
+      "kept_bps": -50.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:00:26Z",
+      "observed_bps": -5509.84,
+      "kept_bps": -50.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:15:26Z",
+      "observed_bps": -5509.61,
+      "kept_bps": -50.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:30:26Z",
+      "observed_bps": -5509.94,
+      "kept_bps": -51.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:45:26Z",
+      "observed_bps": -5509.71,
+      "kept_bps": -51.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:00:26Z",
+      "observed_bps": -5509.58,
+      "kept_bps": -50.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:15:26Z",
+      "observed_bps": -5509.45,
+      "kept_bps": -50.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:30:26Z",
+      "observed_bps": -5509.59,
+      "kept_bps": -50.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:45:26Z",
+      "observed_bps": -5509.62,
+      "kept_bps": -50.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:00:26Z",
+      "observed_bps": -5509.77,
+      "kept_bps": -51.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:15:26Z",
+      "observed_bps": -5508.48,
+      "kept_bps": -48.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:30:26Z",
+      "observed_bps": -5508.42,
+      "kept_bps": -48.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:45:26Z",
+      "observed_bps": -5508.4,
+      "kept_bps": -48.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:00:26Z",
+      "observed_bps": -5508.42,
+      "kept_bps": -48.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:15:26Z",
+      "observed_bps": -5508.32,
+      "kept_bps": -47.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:30:26Z",
+      "observed_bps": -5507.61,
+      "kept_bps": -46.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:45:26Z",
+      "observed_bps": -5507.62,
+      "kept_bps": -46.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:00:26Z",
+      "observed_bps": -5507.41,
+      "kept_bps": -46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:15:26Z",
+      "observed_bps": -5507.37,
+      "kept_bps": -45.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:30:26Z",
+      "observed_bps": -5507.41,
+      "kept_bps": -46.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:45:26Z",
+      "observed_bps": -5507.27,
+      "kept_bps": -45.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:00:26Z",
+      "observed_bps": -5507.29,
+      "kept_bps": -45.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:15:26Z",
+      "observed_bps": -5507.32,
+      "kept_bps": -45.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:30:26Z",
+      "observed_bps": -5507.4,
+      "kept_bps": -46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:45:26Z",
+      "observed_bps": -5507.26,
+      "kept_bps": -45.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:00:26Z",
+      "observed_bps": -5507.16,
+      "kept_bps": -45.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:15:26Z",
+      "observed_bps": -5507.33,
+      "kept_bps": -45.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:30:26Z",
+      "observed_bps": -5506.81,
+      "kept_bps": -44.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:45:26Z",
+      "observed_bps": -5506.95,
+      "kept_bps": -45.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:00:26Z",
+      "observed_bps": -5506.97,
+      "kept_bps": -45.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:15:26Z",
+      "observed_bps": -5506.89,
+      "kept_bps": -44.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:30:26Z",
+      "observed_bps": -5507.15,
+      "kept_bps": -45.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:45:26Z",
+      "observed_bps": -5507.08,
+      "kept_bps": -45.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:00:26Z",
+      "observed_bps": -5507.53,
+      "kept_bps": -46.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:15:26Z",
+      "observed_bps": -5507.44,
+      "kept_bps": -46.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:30:26Z",
+      "observed_bps": -5507.36,
+      "kept_bps": -45.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:45:26Z",
+      "observed_bps": -5507.29,
+      "kept_bps": -45.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:00:26Z",
+      "observed_bps": -5507.22,
+      "kept_bps": -45.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:15:26Z",
+      "observed_bps": -5507.25,
+      "kept_bps": -45.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:30:26Z",
+      "observed_bps": -5507.17,
+      "kept_bps": -45.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:45:26Z",
+      "observed_bps": -5506.77,
+      "kept_bps": -44.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:00:26Z",
+      "observed_bps": -5506.78,
+      "kept_bps": -44.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:15:26Z",
+      "observed_bps": -5506.52,
+      "kept_bps": -44.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:30:26Z",
+      "observed_bps": -5506.46,
+      "kept_bps": -44.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:45:26Z",
+      "observed_bps": -5506.49,
+      "kept_bps": -44.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:00:26Z",
+      "observed_bps": -5506.49,
+      "kept_bps": -44.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:15:26Z",
+      "observed_bps": -5506.39,
+      "kept_bps": -44.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:30:26Z",
+      "observed_bps": -5506.02,
+      "kept_bps": -43.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:45:26Z",
+      "observed_bps": -5500.01,
+      "kept_bps": -34.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:00:26Z",
+      "observed_bps": -5500.12,
+      "kept_bps": -34.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:15:26Z",
+      "observed_bps": -5499.83,
+      "kept_bps": -33.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:30:26Z",
+      "observed_bps": -5499.54,
+      "kept_bps": -33.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:45:26Z",
+      "observed_bps": -5493.43,
+      "kept_bps": -24.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:00:26Z",
+      "observed_bps": -5492.23,
+      "kept_bps": -22.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:15:26Z",
+      "observed_bps": -5492.2,
+      "kept_bps": -22.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:30:26Z",
+      "observed_bps": -5492.41,
+      "kept_bps": -22.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:45:26Z",
+      "observed_bps": -5494.72,
+      "kept_bps": -28.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:00:26Z",
+      "observed_bps": -5494.73,
+      "kept_bps": -28.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:15:26Z",
+      "observed_bps": -5494.56,
+      "kept_bps": -27.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:30:26Z",
+      "observed_bps": -5495.85,
+      "kept_bps": -30.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:45:26Z",
+      "observed_bps": -5495.72,
+      "kept_bps": -30.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:00:26Z",
+      "observed_bps": -5495.22,
+      "kept_bps": -29.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:15:26Z",
+      "observed_bps": -5495.16,
+      "kept_bps": -29.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:30:26Z",
+      "observed_bps": -5495.13,
+      "kept_bps": -28.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:45:26Z",
+      "observed_bps": -5495.85,
+      "kept_bps": -30.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:00:26Z",
+      "observed_bps": -5495.7,
+      "kept_bps": -30.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:15:26Z",
+      "observed_bps": -5494.91,
+      "kept_bps": -28.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:30:26Z",
+      "observed_bps": -5494.93,
+      "kept_bps": -28.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:45:26Z",
+      "observed_bps": -5494.81,
+      "kept_bps": -28.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:00:26Z",
+      "observed_bps": -5491.28,
+      "kept_bps": -23.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:15:26Z",
+      "observed_bps": -5482.67,
+      "kept_bps": -10.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:30:26Z",
+      "observed_bps": -5480.62,
+      "kept_bps": -6.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:45:26Z",
+      "observed_bps": -5481.3,
+      "kept_bps": -8.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:00:26Z",
+      "observed_bps": -5476.01,
+      "kept_bps": -0.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:15:26Z",
+      "observed_bps": -5474.29,
+      "kept_bps": 1.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:30:26Z",
+      "observed_bps": -5473.99,
+      "kept_bps": 1.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:45:26Z",
+      "observed_bps": -5473.99,
+      "kept_bps": 1.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:00:26Z",
+      "observed_bps": -5473.32,
+      "kept_bps": 3.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:15:26Z",
+      "observed_bps": -5473.07,
+      "kept_bps": 3.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:30:26Z",
+      "observed_bps": -5472.28,
+      "kept_bps": 5.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:45:26Z",
+      "observed_bps": -5472.62,
+      "kept_bps": 4.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:00:26Z",
+      "observed_bps": -5471.99,
+      "kept_bps": 6.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:15:26Z",
+      "observed_bps": -5471.88,
+      "kept_bps": 6.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:30:26Z",
+      "observed_bps": -5472.07,
+      "kept_bps": 5.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:45:26Z",
+      "observed_bps": -5472.55,
+      "kept_bps": 4.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:00:26Z",
+      "observed_bps": -5472.34,
+      "kept_bps": 5.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:15:26Z",
+      "observed_bps": -5472.85,
+      "kept_bps": 4.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:30:26Z",
+      "observed_bps": -5473.31,
+      "kept_bps": 3.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:45:26Z",
+      "observed_bps": -5473.09,
+      "kept_bps": 3.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:00:26Z",
+      "observed_bps": -5473.21,
+      "kept_bps": 3.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:15:26Z",
+      "observed_bps": -5473.45,
+      "kept_bps": 2.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:30:26Z",
+      "observed_bps": -5473.96,
+      "kept_bps": 1.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:45:26Z",
+      "observed_bps": -5468.59,
+      "kept_bps": 9.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:00:26Z",
+      "observed_bps": -5468.61,
+      "kept_bps": 9.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:15:26Z",
+      "observed_bps": -5468.65,
+      "kept_bps": 9.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:30:26Z",
+      "observed_bps": -5468.61,
+      "kept_bps": 9.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:45:26Z",
+      "observed_bps": -5468.24,
+      "kept_bps": 9.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:00:26Z",
+      "observed_bps": -5468.54,
+      "kept_bps": 9.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:15:26Z",
+      "observed_bps": -5469.79,
+      "kept_bps": 6.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:30:26Z",
+      "observed_bps": -5469.91,
+      "kept_bps": 6.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:45:26Z",
+      "observed_bps": -5470.18,
+      "kept_bps": 5.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:00:26Z",
+      "observed_bps": -5470.42,
+      "kept_bps": 5.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:15:26Z",
+      "observed_bps": -5470.45,
+      "kept_bps": 5.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:30:26Z",
+      "observed_bps": -5470.08,
+      "kept_bps": 5.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:45:26Z",
+      "observed_bps": -5470.08,
+      "kept_bps": 5.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:00:26Z",
+      "observed_bps": -5470.08,
+      "kept_bps": 5.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:15:26Z",
+      "observed_bps": -5470.08,
+      "kept_bps": 5.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:30:26Z",
+      "observed_bps": -5482.89,
+      "kept_bps": -37.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:45:26Z",
+      "observed_bps": -5482.89,
+      "kept_bps": -37.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:00:26Z",
+      "observed_bps": -5473.29,
+      "kept_bps": -23.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:15:26Z",
+      "observed_bps": -5473.29,
+      "kept_bps": -23.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:30:26Z",
+      "observed_bps": -5473.29,
+      "kept_bps": -23.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:45:26Z",
+      "observed_bps": -5470.7,
+      "kept_bps": -19.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:00:26Z",
+      "observed_bps": -5466.38,
+      "kept_bps": -13.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:15:26Z",
+      "observed_bps": -5466.38,
+      "kept_bps": -13.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:30:26Z",
+      "observed_bps": -5466.38,
+      "kept_bps": -13.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:45:26Z",
+      "observed_bps": -5466.38,
+      "kept_bps": -13.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:15:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:30:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:45:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:00:26Z",
+      "observed_bps": -5466.66,
+      "kept_bps": -14.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:15:26Z",
+      "observed_bps": -5467.35,
+      "kept_bps": -15.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:30:26Z",
+      "observed_bps": -5471.1,
+      "kept_bps": -25.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:45:26Z",
+      "observed_bps": -5472.81,
+      "kept_bps": -30.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:00:26Z",
+      "observed_bps": -5472.53,
+      "kept_bps": -29.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:15:26Z",
+      "observed_bps": -5473.59,
+      "kept_bps": -33.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:30:26Z",
+      "observed_bps": -5472.97,
+      "kept_bps": -31.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:45:26Z",
+      "observed_bps": -5471.97,
+      "kept_bps": -29.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:00:26Z",
+      "observed_bps": -5472.26,
+      "kept_bps": -30.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:15:26Z",
+      "observed_bps": -5471.66,
+      "kept_bps": -28.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:30:26Z",
+      "observed_bps": -5471.66,
+      "kept_bps": -28.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:45:26Z",
+      "observed_bps": -5471.61,
+      "kept_bps": -28.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:00:26Z",
+      "observed_bps": -5471.67,
+      "kept_bps": -29.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:15:26Z",
+      "observed_bps": -5471.33,
+      "kept_bps": -28.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:30:26Z",
+      "observed_bps": -5471.5,
+      "kept_bps": -28.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:45:26Z",
+      "observed_bps": -5471.86,
+      "kept_bps": -29.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:00:26Z",
+      "observed_bps": -5472.03,
+      "kept_bps": -30.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:15:26Z",
+      "observed_bps": -5472.03,
+      "kept_bps": -30.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:30:26Z",
+      "observed_bps": -5472.03,
+      "kept_bps": -30.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:45:26Z",
+      "observed_bps": -5472.19,
+      "kept_bps": -30.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:00:26Z",
+      "observed_bps": -5471.93,
+      "kept_bps": -29.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:15:26Z",
+      "observed_bps": -5473.08,
+      "kept_bps": -32.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:30:26Z",
+      "observed_bps": -5472.18,
+      "kept_bps": -30.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:45:26Z",
+      "observed_bps": -5472.54,
+      "kept_bps": -31.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:00:26Z",
+      "observed_bps": -5471.48,
+      "kept_bps": -28.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:15:26Z",
+      "observed_bps": -5475.76,
+      "kept_bps": -42.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:30:26Z",
+      "observed_bps": -5474.55,
+      "kept_bps": -39.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:45:26Z",
+      "observed_bps": -5474.55,
+      "kept_bps": -39.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:00:26Z",
+      "observed_bps": -5474.55,
+      "kept_bps": -39.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:15:26Z",
+      "observed_bps": -5475.98,
+      "kept_bps": -44.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:30:26Z",
+      "observed_bps": -5483.03,
+      "kept_bps": -67.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:45:26Z",
+      "observed_bps": -5483.04,
+      "kept_bps": -67.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:00:26Z",
+      "observed_bps": -5482.82,
+      "kept_bps": -67.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:15:26Z",
+      "observed_bps": -5482.32,
+      "kept_bps": -66.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:30:26Z",
+      "observed_bps": -5481.7,
+      "kept_bps": -64.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:45:26Z",
+      "observed_bps": -5481.44,
+      "kept_bps": -64.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:00:26Z",
+      "observed_bps": -5480.77,
+      "kept_bps": -62.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:15:26Z",
+      "observed_bps": -5479.11,
+      "kept_bps": -59.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:30:26Z",
+      "observed_bps": -5478.95,
+      "kept_bps": -58.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:45:26Z",
+      "observed_bps": -5478.96,
+      "kept_bps": -58.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:00:26Z",
+      "observed_bps": -5478.72,
+      "kept_bps": -58.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:15:26Z",
+      "observed_bps": -5479,
+      "kept_bps": -58.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:30:26Z",
+      "observed_bps": -5478.99,
+      "kept_bps": -58.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:45:26Z",
+      "observed_bps": -5478.82,
+      "kept_bps": -58.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:00:26Z",
+      "observed_bps": -5478.96,
+      "kept_bps": -59.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:15:26Z",
+      "observed_bps": -5479.19,
+      "kept_bps": -59.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:30:26Z",
+      "observed_bps": -5479.45,
+      "kept_bps": -60.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:45:26Z",
+      "observed_bps": -5479.15,
+      "kept_bps": -59.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:00:26Z",
+      "observed_bps": -5479.22,
+      "kept_bps": -59.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:15:26Z",
+      "observed_bps": -5479.36,
+      "kept_bps": -59.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:30:26Z",
+      "observed_bps": -5479.32,
+      "kept_bps": -59.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:45:26Z",
+      "observed_bps": -5479.34,
+      "kept_bps": -59.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:00:26Z",
+      "observed_bps": -5479.23,
+      "kept_bps": -59.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:15:26Z",
+      "observed_bps": -5479.11,
+      "kept_bps": -59.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:30:26Z",
+      "observed_bps": -5479.16,
+      "kept_bps": -59.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:45:26Z",
+      "observed_bps": -5479.18,
+      "kept_bps": -59.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:00:26Z",
+      "observed_bps": -5478.17,
+      "kept_bps": -57.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:15:26Z",
+      "observed_bps": -5478.1,
+      "kept_bps": -57.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:30:26Z",
+      "observed_bps": -5478.13,
+      "kept_bps": -57.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:45:26Z",
+      "observed_bps": -5477.92,
+      "kept_bps": -56.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T21:00:26Z",
+      "observed_bps": -5476.64,
+      "kept_bps": -54.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:15:26Z",
+      "observed_bps": -5477.2,
+      "kept_bps": -55.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:30:26Z",
+      "observed_bps": -5477.2,
+      "kept_bps": -55.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:45:26Z",
+      "observed_bps": -5477.07,
+      "kept_bps": -54.94,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:00:26Z",
+      "observed_bps": -5476.95,
+      "kept_bps": -54.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:15:26Z",
+      "observed_bps": -5476.4,
+      "kept_bps": -53.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:30:26Z",
+      "observed_bps": -5477.55,
+      "kept_bps": -56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:45:26Z",
+      "observed_bps": -5477.54,
+      "kept_bps": -56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:00:26Z",
+      "observed_bps": -5477.52,
+      "kept_bps": -55.95,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:15:26Z",
+      "observed_bps": -5477.5,
+      "kept_bps": -55.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:30:26Z",
+      "observed_bps": -5477.49,
+      "kept_bps": -55.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:45:26Z",
+      "observed_bps": -5477.43,
+      "kept_bps": -55.74,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:00:26Z",
+      "observed_bps": -5477.43,
+      "kept_bps": -55.74,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:15:26Z",
+      "observed_bps": -5477.36,
+      "kept_bps": -55.59,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:30:26Z",
+      "observed_bps": -5477.14,
+      "kept_bps": -55.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:45:26Z",
+      "observed_bps": -5477.11,
+      "kept_bps": -55.05,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:00:26Z",
+      "observed_bps": -5477.12,
+      "kept_bps": -55.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:15:26Z",
+      "observed_bps": -5477.17,
+      "kept_bps": -55.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:30:26Z",
+      "observed_bps": -5477.28,
+      "kept_bps": -55.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:45:26Z",
+      "observed_bps": -5477.01,
+      "kept_bps": -55.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:00:26Z",
+      "observed_bps": -5477.02,
+      "kept_bps": -55.03,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:15:26Z",
+      "observed_bps": -5477.02,
+      "kept_bps": -55.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:30:26Z",
+      "observed_bps": -5477.01,
+      "kept_bps": -55.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:45:26Z",
+      "observed_bps": -5477.01,
+      "kept_bps": -55.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:00:26Z",
+      "observed_bps": -5477.01,
+      "kept_bps": -55.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:15:26Z",
+      "observed_bps": -5476.97,
+      "kept_bps": -54.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:30:26Z",
+      "observed_bps": -5476.76,
+      "kept_bps": -54.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:45:26Z",
+      "observed_bps": -5476.73,
+      "kept_bps": -54.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:00:26Z",
+      "observed_bps": -5476.73,
+      "kept_bps": -54.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:15:26Z",
+      "observed_bps": -5476.91,
+      "kept_bps": -54.79,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:30:26Z",
+      "observed_bps": -5473.77,
+      "kept_bps": -50.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:45:26Z",
+      "observed_bps": -5473.77,
+      "kept_bps": -50.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:00:26Z",
+      "observed_bps": -5473.78,
+      "kept_bps": -50.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:15:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:30:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:45:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:00:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:15:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:30:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:45:26Z",
+      "observed_bps": -5474.03,
+      "kept_bps": -50.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:00:26Z",
+      "observed_bps": -5473.74,
+      "kept_bps": -50.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:15:26Z",
+      "observed_bps": -5473.98,
+      "kept_bps": -50.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:30:26Z",
+      "observed_bps": -5474,
+      "kept_bps": -50.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:45:26Z",
+      "observed_bps": -5474,
+      "kept_bps": -50.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:00:26Z",
+      "observed_bps": -5474.01,
+      "kept_bps": -50.72,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:15:26Z",
+      "observed_bps": -5474.21,
+      "kept_bps": -51.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:30:26Z",
+      "observed_bps": -5474.04,
+      "kept_bps": -50.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:45:26Z",
+      "observed_bps": -5474.04,
+      "kept_bps": -50.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:00:26Z",
+      "observed_bps": -5474.04,
+      "kept_bps": -50.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:15:26Z",
+      "observed_bps": -5466.65,
+      "kept_bps": -39.97,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:30:26Z",
+      "observed_bps": -5464.9,
+      "kept_bps": -37.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:45:26Z",
+      "observed_bps": -5464.88,
+      "kept_bps": -37.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:00:26Z",
+      "observed_bps": -5464.96,
+      "kept_bps": -37.52,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:15:26Z",
+      "observed_bps": -5465.01,
+      "kept_bps": -37.63,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:30:26Z",
+      "observed_bps": -5464.01,
+      "kept_bps": -36.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:45:26Z",
+      "observed_bps": -5464.01,
+      "kept_bps": -36.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:00:26Z",
+      "observed_bps": -5464.02,
+      "kept_bps": -36.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:15:26Z",
+      "observed_bps": -5464.23,
+      "kept_bps": -36.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:30:26Z",
+      "observed_bps": -5464.23,
+      "kept_bps": -36.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:45:26Z",
+      "observed_bps": -5464.02,
+      "kept_bps": -36.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:00:26Z",
+      "observed_bps": -5464.02,
+      "kept_bps": -36.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:15:26Z",
+      "observed_bps": -5463.94,
+      "kept_bps": -36.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:30:26Z",
+      "observed_bps": -5463.94,
+      "kept_bps": -36.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:45:26Z",
+      "observed_bps": -5463.94,
+      "kept_bps": -36.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:00:26Z",
+      "observed_bps": -5464.05,
+      "kept_bps": -36.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:15:26Z",
+      "observed_bps": -5464.05,
+      "kept_bps": -36.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:30:26Z",
+      "observed_bps": -5464.05,
+      "kept_bps": -36.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:45:26Z",
+      "observed_bps": -5464.05,
+      "kept_bps": -36.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:00:26Z",
+      "observed_bps": -5464.05,
+      "kept_bps": -36.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:15:26Z",
+      "observed_bps": -5464.12,
+      "kept_bps": -36.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:30:26Z",
+      "observed_bps": -5464.12,
+      "kept_bps": -36.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:45:26Z",
+      "observed_bps": -5464.12,
+      "kept_bps": -36.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:00:26Z",
+      "observed_bps": -5464.12,
+      "kept_bps": -36.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:15:26Z",
+      "observed_bps": -5463.96,
+      "kept_bps": -36.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:30:26Z",
+      "observed_bps": -5463.18,
+      "kept_bps": -34.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:45:26Z",
+      "observed_bps": -5462.72,
+      "kept_bps": -33.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:00:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:15:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:30:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:45:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:00:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:15:26Z",
+      "observed_bps": -5462.44,
+      "kept_bps": -33.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:30:26Z",
+      "observed_bps": -5462.42,
+      "kept_bps": -33.25,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:45:26Z",
+      "observed_bps": -5462.08,
+      "kept_bps": -32.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:00:26Z",
+      "observed_bps": -5462.08,
+      "kept_bps": -32.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:15:26Z",
+      "observed_bps": -5462.08,
+      "kept_bps": -32.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:30:26Z",
+      "observed_bps": -5462.08,
+      "kept_bps": -32.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:45:26Z",
+      "observed_bps": -5462.08,
+      "kept_bps": -32.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:00:26Z",
+      "observed_bps": -5462.15,
+      "kept_bps": -32.93,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:15:26Z",
+      "observed_bps": -5462.15,
+      "kept_bps": -32.93,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:30:26Z",
+      "observed_bps": -5462.15,
+      "kept_bps": -32.93,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:45:26Z",
+      "observed_bps": -5462.23,
+      "kept_bps": -33.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:00:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:15:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:30:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:45:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:00:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:15:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:30:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:45:26Z",
+      "observed_bps": -5462.22,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:00:26Z",
+      "observed_bps": -5462.23,
+      "kept_bps": -33.24,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:15:26Z",
+      "observed_bps": -5462.46,
+      "kept_bps": -33.75,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:30:26Z",
+      "observed_bps": -5461.71,
+      "kept_bps": -32.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:45:26Z",
+      "observed_bps": -5461.71,
+      "kept_bps": -32.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:00:26Z",
+      "observed_bps": -5461.7,
+      "kept_bps": -32.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:15:26Z",
+      "observed_bps": -5461.75,
+      "kept_bps": -32.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:30:26Z",
+      "observed_bps": -5461.75,
+      "kept_bps": -32.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:45:26Z",
+      "observed_bps": -5461.74,
+      "kept_bps": -32.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:00:26Z",
+      "observed_bps": -5461.74,
+      "kept_bps": -32.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:15:26Z",
+      "observed_bps": -5461.74,
+      "kept_bps": -32.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:30:26Z",
+      "observed_bps": -5461.73,
+      "kept_bps": -32.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:45:26Z",
+      "observed_bps": -5461.73,
+      "kept_bps": -32.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:00:26Z",
+      "observed_bps": -5461.73,
+      "kept_bps": -32.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:15:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.79,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:30:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.79,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:45:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:00:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:15:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:30:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:45:26Z",
+      "observed_bps": -5461.57,
+      "kept_bps": -31.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:00:26Z",
+      "observed_bps": -5461.56,
+      "kept_bps": -31.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:15:26Z",
+      "observed_bps": -5461.56,
+      "kept_bps": -31.77,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:30:26Z",
+      "observed_bps": -5461.92,
+      "kept_bps": -32.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:45:26Z",
+      "observed_bps": -5461.92,
+      "kept_bps": -32.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:00:26Z",
+      "observed_bps": -5461.92,
+      "kept_bps": -32.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:15:26Z",
+      "observed_bps": -5461.91,
+      "kept_bps": -32.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:30:26Z",
+      "observed_bps": -5461.91,
+      "kept_bps": -32.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:45:26Z",
+      "observed_bps": -5461.91,
+      "kept_bps": -32.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:00:26Z",
+      "observed_bps": -5462.12,
+      "kept_bps": -33.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:15:26Z",
+      "observed_bps": -5461.52,
+      "kept_bps": -31.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:30:26Z",
+      "observed_bps": -5461.52,
+      "kept_bps": -31.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:45:26Z",
+      "observed_bps": -5461.52,
+      "kept_bps": -31.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:00:26Z",
+      "observed_bps": -5461.52,
+      "kept_bps": -31.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:15:26Z",
+      "observed_bps": -5461.51,
+      "kept_bps": -31.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:30:26Z",
+      "observed_bps": -5461.76,
+      "kept_bps": -32.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:45:26Z",
+      "observed_bps": -5461.76,
+      "kept_bps": -32.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:00:26Z",
+      "observed_bps": -5461.89,
+      "kept_bps": -32.72,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:15:26Z",
+      "observed_bps": -5461.89,
+      "kept_bps": -32.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:30:26Z",
+      "observed_bps": -5461.89,
+      "kept_bps": -32.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:45:26Z",
+      "observed_bps": -5461.89,
+      "kept_bps": -32.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:00:26Z",
+      "observed_bps": -5461.89,
+      "kept_bps": -32.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:15:26Z",
+      "observed_bps": -5462.02,
+      "kept_bps": -33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:30:26Z",
+      "observed_bps": -5462.02,
+      "kept_bps": -33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:45:26Z",
+      "observed_bps": -5462.02,
+      "kept_bps": -33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:00:26Z",
+      "observed_bps": -5462.02,
+      "kept_bps": -32.99,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:15:26Z",
+      "observed_bps": -5462.02,
+      "kept_bps": -32.99,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:30:26Z",
+      "observed_bps": -5462.27,
+      "kept_bps": -33.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:45:26Z",
+      "observed_bps": -5462.24,
+      "kept_bps": -33.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:00:26Z",
+      "observed_bps": -5462.21,
+      "kept_bps": -33.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:15:26Z",
+      "observed_bps": -5462.11,
+      "kept_bps": -33.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:30:26Z",
+      "observed_bps": -5462.11,
+      "kept_bps": -33.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:45:26Z",
+      "observed_bps": -5462.1,
+      "kept_bps": -33.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:00:26Z",
+      "observed_bps": -5462.1,
+      "kept_bps": -33.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:15:26Z",
+      "observed_bps": -5462.23,
+      "kept_bps": -33.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:30:26Z",
+      "observed_bps": -5462.23,
+      "kept_bps": -33.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:45:26Z",
+      "observed_bps": -5462.03,
+      "kept_bps": -33.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:00:26Z",
+      "observed_bps": -5462.03,
+      "kept_bps": -33.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:15:26Z",
+      "observed_bps": -5461.95,
+      "kept_bps": -32.85,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:30:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:45:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:00:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:15:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:30:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:45:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:00:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:15:26Z",
+      "observed_bps": -5462.2,
+      "kept_bps": -33.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:30:26Z",
+      "observed_bps": -5462.19,
+      "kept_bps": -33.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:45:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:00:26Z",
+      "observed_bps": -5462.18,
+      "kept_bps": -33.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:15:26Z",
+      "observed_bps": -5461.5,
+      "kept_bps": -31.85,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:30:26Z",
+      "observed_bps": -5461.36,
+      "kept_bps": -31.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:45:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:00:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:15:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:30:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:45:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:00:26Z",
+      "observed_bps": -5461.26,
+      "kept_bps": -31.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:15:26Z",
+      "observed_bps": -5461.34,
+      "kept_bps": -31.5,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:30:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:45:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:00:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:15:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:30:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:45:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:00:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:15:26Z",
+      "observed_bps": -5461.29,
+      "kept_bps": -31.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:30:26Z",
+      "observed_bps": -5459.84,
+      "kept_bps": -28.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:45:26Z",
+      "observed_bps": -5459.47,
+      "kept_bps": -27.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:00:26Z",
+      "observed_bps": -5459.47,
+      "kept_bps": -27.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:15:26Z",
+      "observed_bps": -5459.47,
+      "kept_bps": -27.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:30:26Z",
+      "observed_bps": -5459.47,
+      "kept_bps": -27.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:45:26Z",
+      "observed_bps": -5459.47,
+      "kept_bps": -27.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T21:00:26Z",
+      "observed_bps": -5459.46,
+      "kept_bps": -27.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:15:26Z",
+      "observed_bps": -5459.31,
+      "kept_bps": -27.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:30:26Z",
+      "observed_bps": -5459.55,
+      "kept_bps": -27.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:45:26Z",
+      "observed_bps": -5459.55,
+      "kept_bps": -27.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:00:26Z",
+      "observed_bps": -5459.55,
+      "kept_bps": -27.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:15:26Z",
+      "observed_bps": -5460.17,
+      "kept_bps": -28.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:30:26Z",
+      "observed_bps": -5459.57,
+      "kept_bps": -27.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:45:26Z",
+      "observed_bps": -5459.51,
+      "kept_bps": -27.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:00:26Z",
+      "observed_bps": -5460.25,
+      "kept_bps": -29.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:15:26Z",
+      "observed_bps": -5460.25,
+      "kept_bps": -29.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:30:26Z",
+      "observed_bps": -5460.33,
+      "kept_bps": -29.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:45:26Z",
+      "observed_bps": -5460.25,
+      "kept_bps": -29.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "observed_bps": -5461.03,
+      "kept_bps": -31.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:15:26Z",
+      "observed_bps": -5461.19,
+      "kept_bps": -31.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:30:26Z",
+      "observed_bps": -5463.66,
+      "kept_bps": -39.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:45:26Z",
+      "observed_bps": -5464.37,
+      "kept_bps": -41.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:00:26Z",
+      "observed_bps": -5464.7,
+      "kept_bps": -41.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:15:26Z",
+      "observed_bps": -5464.55,
+      "kept_bps": -41.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:30:26Z",
+      "observed_bps": -5467.75,
+      "kept_bps": -51.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:45:26Z",
+      "observed_bps": -5468.01,
+      "kept_bps": -52.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:00:26Z",
+      "observed_bps": -5468.38,
+      "kept_bps": -53.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:15:26Z",
+      "observed_bps": -5468.6,
+      "kept_bps": -53.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:30:26Z",
+      "observed_bps": -5468.39,
+      "kept_bps": -53.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:45:26Z",
+      "observed_bps": -5468.24,
+      "kept_bps": -52.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:00:26Z",
+      "observed_bps": -5468.59,
+      "kept_bps": -53.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:15:26Z",
+      "observed_bps": -5467.47,
+      "kept_bps": -51.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:30:26Z",
+      "observed_bps": -5467.4,
+      "kept_bps": -51.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:45:26Z",
+      "observed_bps": -5467.63,
+      "kept_bps": -51.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:00:26Z",
+      "observed_bps": -5467.63,
+      "kept_bps": -51.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:15:26Z",
+      "observed_bps": -5467.52,
+      "kept_bps": -51.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:30:26Z",
+      "observed_bps": -5467.51,
+      "kept_bps": -51.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:45:26Z",
+      "observed_bps": -5467.91,
+      "kept_bps": -52.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:00:26Z",
+      "observed_bps": -5468.08,
+      "kept_bps": -52.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:15:26Z",
+      "observed_bps": -5467.68,
+      "kept_bps": -52.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:30:26Z",
+      "observed_bps": -5467.87,
+      "kept_bps": -52.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:45:26Z",
+      "observed_bps": -5467.89,
+      "kept_bps": -52.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:00:26Z",
+      "observed_bps": -5467.93,
+      "kept_bps": -52.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:15:26Z",
+      "observed_bps": -5467.96,
+      "kept_bps": -52.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:30:26Z",
+      "observed_bps": -5473.16,
+      "kept_bps": -69.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:45:26Z",
+      "observed_bps": -5473.17,
+      "kept_bps": -69.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:00:26Z",
+      "observed_bps": -5473.21,
+      "kept_bps": -69.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:15:26Z",
+      "observed_bps": -5473.47,
+      "kept_bps": -70.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:30:26Z",
+      "observed_bps": -5473.28,
+      "kept_bps": -70.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:45:26Z",
+      "observed_bps": -5474.39,
+      "kept_bps": -73.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:00:26Z",
+      "observed_bps": -5474.48,
+      "kept_bps": -74.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:15:26Z",
+      "observed_bps": -5474.08,
+      "kept_bps": -73.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:30:26Z",
+      "observed_bps": -5473.22,
+      "kept_bps": -71.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:45:26Z",
+      "observed_bps": -5473.44,
+      "kept_bps": -71.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:00:26Z",
+      "observed_bps": -5481.53,
+      "kept_bps": -79.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:15:26Z",
+      "observed_bps": -5502.93,
+      "kept_bps": -43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:30:26Z",
+      "observed_bps": -5503.04,
+      "kept_bps": -43.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:45:26Z",
+      "observed_bps": -5503.42,
+      "kept_bps": -44.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:00:26Z",
+      "observed_bps": -5508.29,
+      "kept_bps": -60.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:15:26Z",
+      "observed_bps": -5516.85,
+      "kept_bps": -76.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:30:26Z",
+      "observed_bps": -5517.29,
+      "kept_bps": -77.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:45:26Z",
+      "observed_bps": -5518.08,
+      "kept_bps": -79.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:00:26Z",
+      "observed_bps": -5518.81,
+      "kept_bps": -79.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:15:26Z",
+      "observed_bps": -5518.2,
+      "kept_bps": -77.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:30:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:45:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:00:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:15:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:30:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:45:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:00:26Z",
+      "observed_bps": -5537.99,
+      "kept_bps": -36.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:15:26Z",
+      "observed_bps": -5539.07,
+      "kept_bps": -39.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:30:26Z",
+      "observed_bps": -5540.26,
+      "kept_bps": -44.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:45:26Z",
+      "observed_bps": -5538.89,
+      "kept_bps": -41.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:00:26Z",
+      "observed_bps": -5547.91,
+      "kept_bps": -67.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:15:26Z",
+      "observed_bps": -5548.05,
+      "kept_bps": -68.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:30:26Z",
+      "observed_bps": -5549.46,
+      "kept_bps": -73.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:45:26Z",
+      "observed_bps": -5550.78,
+      "kept_bps": -76.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:00:26Z",
+      "observed_bps": -5571.96,
+      "kept_bps": -38.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:15:26Z",
+      "observed_bps": -5571.32,
+      "kept_bps": -38.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:30:26Z",
+      "observed_bps": -5570.59,
+      "kept_bps": -36.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:45:26Z",
+      "observed_bps": -5571.15,
+      "kept_bps": -37.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:00:26Z",
+      "observed_bps": -5572.23,
+      "kept_bps": -40.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:15:26Z",
+      "observed_bps": -5570.55,
+      "kept_bps": -36.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:30:26Z",
+      "observed_bps": -5570.34,
+      "kept_bps": -36.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:45:26Z",
+      "observed_bps": -5567.48,
+      "kept_bps": -29.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:00:26Z",
+      "observed_bps": -5566.62,
+      "kept_bps": -27.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:15:26Z",
+      "observed_bps": -5565.31,
+      "kept_bps": -24.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:30:26Z",
+      "observed_bps": -5565.21,
+      "kept_bps": -25.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:45:26Z",
+      "observed_bps": -5567.65,
+      "kept_bps": -30.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:00:26Z",
+      "observed_bps": -5568.08,
+      "kept_bps": -31.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:15:26Z",
+      "observed_bps": -5566.57,
+      "kept_bps": -28.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:30:26Z",
+      "observed_bps": -5567.06,
+      "kept_bps": -29.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:45:26Z",
+      "observed_bps": -5567.72,
+      "kept_bps": -31.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:00:26Z",
+      "observed_bps": -5567.27,
+      "kept_bps": -30.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:15:26Z",
+      "observed_bps": -5568.82,
+      "kept_bps": -33.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:30:26Z",
+      "observed_bps": -5566.82,
+      "kept_bps": -29.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:45:26Z",
+      "observed_bps": -5567.26,
+      "kept_bps": -30.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:00:26Z",
+      "observed_bps": -5568.69,
+      "kept_bps": -33.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:15:26Z",
+      "observed_bps": -5567.3,
+      "kept_bps": -30.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:30:26Z",
+      "observed_bps": -5566.45,
+      "kept_bps": -28.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:45:26Z",
+      "observed_bps": -5566.9,
+      "kept_bps": -29.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:00:26Z",
+      "observed_bps": -5567.26,
+      "kept_bps": -30.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:15:26Z",
+      "observed_bps": -5565.82,
+      "kept_bps": -26.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:30:26Z",
+      "observed_bps": -5566.87,
+      "kept_bps": -29.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:45:26Z",
+      "observed_bps": -5567.67,
+      "kept_bps": -30.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:00:26Z",
+      "observed_bps": -5567.43,
+      "kept_bps": -30.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:15:26Z",
+      "observed_bps": -5570.75,
+      "kept_bps": -39.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:30:26Z",
+      "observed_bps": -5570.27,
+      "kept_bps": -37.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:45:26Z",
+      "observed_bps": -5570.61,
+      "kept_bps": -38.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:00:26Z",
+      "observed_bps": -5570.01,
+      "kept_bps": -37.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:15:26Z",
+      "observed_bps": -5569.98,
+      "kept_bps": -37.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:30:26Z",
+      "observed_bps": -5570.86,
+      "kept_bps": -39.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:45:26Z",
+      "observed_bps": -5570.26,
+      "kept_bps": -37.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "observed_bps": -5570.59,
+      "kept_bps": -38.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:15:26Z",
+      "observed_bps": -5569.24,
+      "kept_bps": -35.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:30:26Z",
+      "observed_bps": -5568.18,
+      "kept_bps": -33.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:45:26Z",
+      "observed_bps": -5568,
+      "kept_bps": -32.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:00:26Z",
+      "observed_bps": -5569.41,
+      "kept_bps": -36.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:15:26Z",
+      "observed_bps": -5567.05,
+      "kept_bps": -30.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:30:26Z",
+      "observed_bps": -5566.35,
+      "kept_bps": -29.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:45:26Z",
+      "observed_bps": -5566.18,
+      "kept_bps": -28.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:00:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:15:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:30:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:45:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:00:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:15:26Z",
+      "observed_bps": -5565.83,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:30:26Z",
+      "observed_bps": -5565.82,
+      "kept_bps": -27.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:45:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:00:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:15:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:30:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:45:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:00:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:15:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:30:26Z",
+      "observed_bps": -5565.66,
+      "kept_bps": -27.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:45:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:00:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:15:26Z",
+      "observed_bps": -5565.79,
+      "kept_bps": -27.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:30:26Z",
+      "observed_bps": -5564.94,
+      "kept_bps": -25.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:45:26Z",
+      "observed_bps": -5564.86,
+      "kept_bps": -25.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:00:26Z",
+      "observed_bps": -5563.86,
+      "kept_bps": -23.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:15:26Z",
+      "observed_bps": -5563.87,
+      "kept_bps": -23.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:30:26Z",
+      "observed_bps": -5564.35,
+      "kept_bps": -25.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:45:26Z",
+      "observed_bps": -5564.1,
+      "kept_bps": -24.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:00:26Z",
+      "observed_bps": -5563.93,
+      "kept_bps": -24.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:15:26Z",
+      "observed_bps": -5567.22,
+      "kept_bps": -31.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:30:26Z",
+      "observed_bps": -5571.96,
+      "kept_bps": -42.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:45:26Z",
+      "observed_bps": -5570.41,
+      "kept_bps": -38.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:00:26Z",
+      "observed_bps": -5571.96,
+      "kept_bps": -42.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:15:26Z",
+      "observed_bps": -5571.96,
+      "kept_bps": -42.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:30:26Z",
+      "observed_bps": -5572.3,
+      "kept_bps": -43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:45:26Z",
+      "observed_bps": -5572.3,
+      "kept_bps": -43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:00:26Z",
+      "observed_bps": -5572.3,
+      "kept_bps": -43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:15:26Z",
+      "observed_bps": -5572.37,
+      "kept_bps": -43.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:30:26Z",
+      "observed_bps": -5571.76,
+      "kept_bps": -42.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:45:26Z",
+      "observed_bps": -5570.39,
+      "kept_bps": -39.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:00:26Z",
+      "observed_bps": -5569.67,
+      "kept_bps": -37.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:15:26Z",
+      "observed_bps": -5571.03,
+      "kept_bps": -40.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:30:26Z",
+      "observed_bps": -5570.36,
+      "kept_bps": -38.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:45:26Z",
+      "observed_bps": -5570.05,
+      "kept_bps": -38.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:00:26Z",
+      "observed_bps": -5569.94,
+      "kept_bps": -38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:15:26Z",
+      "observed_bps": -5570.39,
+      "kept_bps": -39.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:30:26Z",
+      "observed_bps": -5570.69,
+      "kept_bps": -39.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:45:26Z",
+      "observed_bps": -5570.52,
+      "kept_bps": -39.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:00:26Z",
+      "observed_bps": -5570.01,
+      "kept_bps": -38.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:15:26Z",
+      "observed_bps": -5569.38,
+      "kept_bps": -36.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:30:26Z",
+      "observed_bps": -5571.03,
+      "kept_bps": -40.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:45:26Z",
+      "observed_bps": -5570.3,
+      "kept_bps": -38.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:00:26Z",
+      "observed_bps": -5569.95,
+      "kept_bps": -38.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:15:26Z",
+      "observed_bps": -5569.85,
+      "kept_bps": -37.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:30:26Z",
+      "observed_bps": -5570.2,
+      "kept_bps": -38.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:45:26Z",
+      "observed_bps": -5572.14,
+      "kept_bps": -42.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:00:26Z",
+      "observed_bps": -5572.3,
+      "kept_bps": -43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:15:26Z",
+      "observed_bps": -5573.79,
+      "kept_bps": -46.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:30:26Z",
+      "observed_bps": -5572.13,
+      "kept_bps": -42.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:45:26Z",
+      "observed_bps": -5571.97,
+      "kept_bps": -42.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:00:26Z",
+      "observed_bps": -5570.53,
+      "kept_bps": -39.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:15:26Z",
+      "observed_bps": -5569.6,
+      "kept_bps": -37.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:30:26Z",
+      "observed_bps": -5567.31,
+      "kept_bps": -32.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:45:26Z",
+      "observed_bps": -5568.58,
+      "kept_bps": -34.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:00:26Z",
+      "observed_bps": -5569.01,
+      "kept_bps": -35.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:15:26Z",
+      "observed_bps": -5568.61,
+      "kept_bps": -35.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:30:26Z",
+      "observed_bps": -5568.93,
+      "kept_bps": -35.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:45:26Z",
+      "observed_bps": -5568.61,
+      "kept_bps": -35.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:00:26Z",
+      "observed_bps": -5569.68,
+      "kept_bps": -37.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:15:26Z",
+      "observed_bps": -5570.47,
+      "kept_bps": -39.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:30:26Z",
+      "observed_bps": -5571.07,
+      "kept_bps": -40.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:45:26Z",
+      "observed_bps": -5570.55,
+      "kept_bps": -39.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:00:26Z",
+      "observed_bps": -5570.81,
+      "kept_bps": -40.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:15:26Z",
+      "observed_bps": -5570.98,
+      "kept_bps": -40.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:30:26Z",
+      "observed_bps": -5570.96,
+      "kept_bps": -40.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:45:26Z",
+      "observed_bps": -5571.08,
+      "kept_bps": -40.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:00:26Z",
+      "observed_bps": -5571.83,
+      "kept_bps": -42.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:15:26Z",
+      "observed_bps": -5570.92,
+      "kept_bps": -40.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:30:26Z",
+      "observed_bps": -5570.88,
+      "kept_bps": -40.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:45:26Z",
+      "observed_bps": -5570.43,
+      "kept_bps": -39.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:00:26Z",
+      "observed_bps": -5570.69,
+      "kept_bps": -40.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:15:26Z",
+      "observed_bps": -5570.2,
+      "kept_bps": -39.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:30:26Z",
+      "observed_bps": -5565.96,
+      "kept_bps": -33.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:45:26Z",
+      "observed_bps": -5564.84,
+      "kept_bps": -30.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:00:26Z",
+      "observed_bps": -5564.65,
+      "kept_bps": -30.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:15:26Z",
+      "observed_bps": -5556.98,
+      "kept_bps": -19.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:30:26Z",
+      "observed_bps": -5556.29,
+      "kept_bps": -18.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:45:26Z",
+      "observed_bps": -5556.28,
+      "kept_bps": -18.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:00:26Z",
+      "observed_bps": -5556.27,
+      "kept_bps": -18.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:15:26Z",
+      "observed_bps": -5556.44,
+      "kept_bps": -18.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:30:26Z",
+      "observed_bps": -5557.15,
+      "kept_bps": -20.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:45:26Z",
+      "observed_bps": -5557.17,
+      "kept_bps": -20.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:00:26Z",
+      "observed_bps": -5556.82,
+      "kept_bps": -19.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:15:26Z",
+      "observed_bps": -5556.33,
+      "kept_bps": -18.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:30:26Z",
+      "observed_bps": -5556.3,
+      "kept_bps": -18.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:45:26Z",
+      "observed_bps": -5555.53,
+      "kept_bps": -16.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:00:26Z",
+      "observed_bps": -5555.94,
+      "kept_bps": -17.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:15:26Z",
+      "observed_bps": -5555.08,
+      "kept_bps": -15.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:30:26Z",
+      "observed_bps": -5554.42,
+      "kept_bps": -13.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:45:26Z",
+      "observed_bps": -5554.28,
+      "kept_bps": -13.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:00:26Z",
+      "observed_bps": -5553.81,
+      "kept_bps": -12.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:15:26Z",
+      "observed_bps": -5553.77,
+      "kept_bps": -12.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:30:26Z",
+      "observed_bps": -5554.22,
+      "kept_bps": -13.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:45:26Z",
+      "observed_bps": -5552.52,
+      "kept_bps": -9.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:00:26Z",
+      "observed_bps": -5551.93,
+      "kept_bps": -8.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:15:26Z",
+      "observed_bps": -5552.36,
+      "kept_bps": -9.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:30:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:45:26Z",
+      "observed_bps": -5552.41,
+      "kept_bps": -9.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:00:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:15:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:30:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:45:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:00:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:15:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:30:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:45:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:00:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:15:26Z",
+      "observed_bps": -5551.74,
+      "kept_bps": -8.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:30:26Z",
+      "observed_bps": -5551.01,
+      "kept_bps": -6.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:45:26Z",
+      "observed_bps": -5550.86,
+      "kept_bps": -6.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:00:26Z",
+      "observed_bps": -5550.74,
+      "kept_bps": -5.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:15:26Z",
+      "observed_bps": -5550.86,
+      "kept_bps": -6.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:30:26Z",
+      "observed_bps": -5551.1,
+      "kept_bps": -6.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:45:26Z",
+      "observed_bps": -5551.43,
+      "kept_bps": -7.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:00:26Z",
+      "observed_bps": -5551.25,
+      "kept_bps": -7.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:15:26Z",
+      "observed_bps": -5551.29,
+      "kept_bps": -7.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:30:26Z",
+      "observed_bps": -5551.27,
+      "kept_bps": -7.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:45:26Z",
+      "observed_bps": -5550.98,
+      "kept_bps": -6.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:00:26Z",
+      "observed_bps": -5551.66,
+      "kept_bps": -8.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:15:26Z",
+      "observed_bps": -5553.15,
+      "kept_bps": -11.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:30:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:45:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:00:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:15:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:30:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:45:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:00:26Z",
+      "observed_bps": -5551.92,
+      "kept_bps": -8.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:15:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:30:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:45:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:00:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:15:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:30:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:45:26Z",
+      "observed_bps": -5549.87,
+      "kept_bps": -4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:00:26Z",
+      "observed_bps": -5549.67,
+      "kept_bps": -3.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:15:26Z",
+      "observed_bps": -5549.62,
+      "kept_bps": -3.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:30:26Z",
+      "observed_bps": -5549.33,
+      "kept_bps": -2.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:45:26Z",
+      "observed_bps": -5549.12,
+      "kept_bps": -2.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:00:26Z",
+      "observed_bps": -5548.91,
+      "kept_bps": -1.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:15:26Z",
+      "observed_bps": -5547.96,
+      "kept_bps": 0.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:30:26Z",
+      "observed_bps": -5547.88,
+      "kept_bps": 0.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:45:26Z",
+      "observed_bps": -5548.07,
+      "kept_bps": 0.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:00:26Z",
+      "observed_bps": -5547.31,
+      "kept_bps": 1.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:45:26Z",
+      "observed_bps": -5546.38,
+      "kept_bps": 3.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:00:26Z",
+      "observed_bps": -5546.54,
+      "kept_bps": 3.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:15:26Z",
+      "observed_bps": -5546.59,
+      "kept_bps": 3.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:30:26Z",
+      "observed_bps": -5546.75,
+      "kept_bps": 3.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:15:26Z",
+      "observed_bps": -5546.88,
+      "kept_bps": 2.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:45:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:00:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:15:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:30:26Z",
+      "observed_bps": -5546.92,
+      "kept_bps": 2.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:45:26Z",
+      "observed_bps": -5546.91,
+      "kept_bps": 2.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:00:26Z",
+      "observed_bps": -5546.91,
+      "kept_bps": 2.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:15:26Z",
+      "observed_bps": -5546.91,
+      "kept_bps": 2.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:30:26Z",
+      "observed_bps": -5546.8,
+      "kept_bps": 2.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:45:26Z",
+      "observed_bps": -5546.8,
+      "kept_bps": 2.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:00:26Z",
+      "observed_bps": -5546.82,
+      "kept_bps": 2.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:15:26Z",
+      "observed_bps": -5546.82,
+      "kept_bps": 2.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:30:26Z",
+      "observed_bps": -5546.52,
+      "kept_bps": 3.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:45:26Z",
+      "observed_bps": -5546.97,
+      "kept_bps": 2.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:00:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:15:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:30:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:45:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:00:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:15:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:30:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:45:26Z",
+      "observed_bps": -5549.6,
+      "kept_bps": -3.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:00:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:15:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:30:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:45:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:00:26Z",
+      "observed_bps": -5549.41,
+      "kept_bps": -3.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:15:26Z",
+      "observed_bps": -5548.82,
+      "kept_bps": -1.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:30:26Z",
+      "observed_bps": -5549.4,
+      "kept_bps": -3.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:45:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:00:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:15:26Z",
+      "observed_bps": -5549.84,
+      "kept_bps": -3.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:30:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:45:26Z",
+      "observed_bps": -5549.8,
+      "kept_bps": -3.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:00:26Z",
+      "observed_bps": -5549.78,
+      "kept_bps": -3.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:15:26Z",
+      "observed_bps": -5550.01,
+      "kept_bps": -4.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:30:26Z",
+      "observed_bps": -5550.2,
+      "kept_bps": -4.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:45:26Z",
+      "observed_bps": -5549.94,
+      "kept_bps": -4.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:00:26Z",
+      "observed_bps": -5550.13,
+      "kept_bps": -4.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:15:26Z",
+      "observed_bps": -5549.07,
+      "kept_bps": -2.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:30:26Z",
+      "observed_bps": -5547.66,
+      "kept_bps": 0.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:45:26Z",
+      "observed_bps": -5546.53,
+      "kept_bps": 3.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:00:26Z",
+      "observed_bps": -5546.47,
+      "kept_bps": 3.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:15:26Z",
+      "observed_bps": -5546.47,
+      "kept_bps": 3.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:30:26Z",
+      "observed_bps": -5546.47,
+      "kept_bps": 3.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:45:26Z",
+      "observed_bps": -5546.47,
+      "kept_bps": 3.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:00:26Z",
+      "observed_bps": -5516.38,
+      "kept_bps": 47.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:15:26Z",
+      "observed_bps": -5516.75,
+      "kept_bps": 46.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:30:26Z",
+      "observed_bps": -5516.79,
+      "kept_bps": 46.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:45:26Z",
+      "observed_bps": -5517.84,
+      "kept_bps": 43.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:00:26Z",
+      "observed_bps": -5517.84,
+      "kept_bps": 43.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:15:26Z",
+      "observed_bps": -5517.15,
+      "kept_bps": 45.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:30:26Z",
+      "observed_bps": -5517.27,
+      "kept_bps": 45.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:45:26Z",
+      "observed_bps": -5517.84,
+      "kept_bps": 43.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:00:26Z",
+      "observed_bps": -5517.84,
+      "kept_bps": 43.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:15:26Z",
+      "observed_bps": -5518.29,
+      "kept_bps": 42.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:30:26Z",
+      "observed_bps": -5518.74,
+      "kept_bps": 41.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:45:26Z",
+      "observed_bps": -5519.16,
+      "kept_bps": 41.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:00:26Z",
+      "observed_bps": -5519.17,
+      "kept_bps": 40.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:15:26Z",
+      "observed_bps": -5519.34,
+      "kept_bps": 40.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:30:26Z",
+      "observed_bps": -5519.56,
+      "kept_bps": 40.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:45:26Z",
+      "observed_bps": -5519.84,
+      "kept_bps": 39.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:00:26Z",
+      "observed_bps": -5519.98,
+      "kept_bps": 39.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:15:26Z",
+      "observed_bps": -5520.48,
+      "kept_bps": 38.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:30:26Z",
+      "observed_bps": -5521.03,
+      "kept_bps": 36.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:45:26Z",
+      "observed_bps": -5522,
+      "kept_bps": 34.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:00:26Z",
+      "observed_bps": -5522.05,
+      "kept_bps": 34.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:15:26Z",
+      "observed_bps": -5522.34,
+      "kept_bps": 33.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:30:26Z",
+      "observed_bps": -5523.12,
+      "kept_bps": 31.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:45:26Z",
+      "observed_bps": -5522.88,
+      "kept_bps": 32.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:00:26Z",
+      "observed_bps": -5522.8,
+      "kept_bps": 32.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:15:26Z",
+      "observed_bps": -5522.58,
+      "kept_bps": 33.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:30:26Z",
+      "observed_bps": -5522.57,
+      "kept_bps": 33.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:45:26Z",
+      "observed_bps": -5522.71,
+      "kept_bps": 32.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:00:26Z",
+      "observed_bps": -5522.58,
+      "kept_bps": 33.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:15:26Z",
+      "observed_bps": -5513.85,
+      "kept_bps": 45.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:30:26Z",
+      "observed_bps": -5513.97,
+      "kept_bps": 45.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:45:26Z",
+      "observed_bps": -5514.26,
+      "kept_bps": 45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:00:26Z",
+      "observed_bps": -5514.23,
+      "kept_bps": 45.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:15:26Z",
+      "observed_bps": -5514.23,
+      "kept_bps": 45.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:30:26Z",
+      "observed_bps": -5515.19,
+      "kept_bps": 42.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:45:26Z",
+      "observed_bps": -5515.28,
+      "kept_bps": 42.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:00:26Z",
+      "observed_bps": -5514.98,
+      "kept_bps": 43.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:15:26Z",
+      "observed_bps": -5515.19,
+      "kept_bps": 42.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:30:26Z",
+      "observed_bps": -5514.98,
+      "kept_bps": 43.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:45:26Z",
+      "observed_bps": -5514.83,
+      "kept_bps": 43.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:00:26Z",
+      "observed_bps": -5514.86,
+      "kept_bps": 43.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:15:26Z",
+      "observed_bps": -5514.81,
+      "kept_bps": 43.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:30:26Z",
+      "observed_bps": -5514.67,
+      "kept_bps": 44.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:45:26Z",
+      "observed_bps": -5514.51,
+      "kept_bps": 44.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:00:26Z",
+      "observed_bps": -5514.32,
+      "kept_bps": 44.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:15:26Z",
+      "observed_bps": -5514.34,
+      "kept_bps": 44.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:30:26Z",
+      "observed_bps": -5515.98,
+      "kept_bps": 41.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:45:26Z",
+      "observed_bps": -5516.08,
+      "kept_bps": 40.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:00:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:15:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:30:26Z",
+      "observed_bps": -5516,
+      "kept_bps": 41.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:45:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:00:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:15:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:30:26Z",
+      "observed_bps": -5516.06,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:45:26Z",
+      "observed_bps": -5515.85,
+      "kept_bps": 41.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "observed_bps": -5515.99,
+      "kept_bps": 40.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:15:26Z",
+      "observed_bps": -5515.79,
+      "kept_bps": 41.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:30:26Z",
+      "observed_bps": -5516.15,
+      "kept_bps": 40.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:45:26Z",
+      "observed_bps": -5514.72,
+      "kept_bps": 43.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:00:26Z",
+      "observed_bps": -5514.82,
+      "kept_bps": 43.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:15:26Z",
+      "observed_bps": -5515.18,
+      "kept_bps": 42.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:30:26Z",
+      "observed_bps": -5515.3,
+      "kept_bps": 42.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:45:26Z",
+      "observed_bps": -5515.49,
+      "kept_bps": 42.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:00:26Z",
+      "observed_bps": -5511.82,
+      "kept_bps": 47.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:15:26Z",
+      "observed_bps": -5511.73,
+      "kept_bps": 48.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:30:26Z",
+      "observed_bps": -5511.41,
+      "kept_bps": 48.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:45:26Z",
+      "observed_bps": -5511.8,
+      "kept_bps": 47.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:00:26Z",
+      "observed_bps": -5511.66,
+      "kept_bps": 48.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:15:26Z",
+      "observed_bps": -5510.37,
+      "kept_bps": 51.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:30:26Z",
+      "observed_bps": -5512.06,
+      "kept_bps": 47.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:45:26Z",
+      "observed_bps": -5511.89,
+      "kept_bps": 47.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:00:26Z",
+      "observed_bps": -5512.22,
+      "kept_bps": 46.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:15:26Z",
+      "observed_bps": -5511.94,
+      "kept_bps": 47.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:30:26Z",
+      "observed_bps": -5512.3,
+      "kept_bps": 46.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:45:26Z",
+      "observed_bps": -5512.32,
+      "kept_bps": 46.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:00:26Z",
+      "observed_bps": -5512.24,
+      "kept_bps": 46.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:15:26Z",
+      "observed_bps": -5512.56,
+      "kept_bps": 46.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:30:26Z",
+      "observed_bps": -5512.34,
+      "kept_bps": 46.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:45:26Z",
+      "observed_bps": -5512.41,
+      "kept_bps": 46.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:00:26Z",
+      "observed_bps": -5512.32,
+      "kept_bps": 46.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:15:26Z",
+      "observed_bps": -5511.72,
+      "kept_bps": 48.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:30:26Z",
+      "observed_bps": -5511.49,
+      "kept_bps": 48.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:40:22Z",
+      "observed_bps": -5511.84,
+      "kept_bps": 47.82,
+      "band_bps": 50
+    }
+  ],
+  "interventions": [
+    {
+      "t": "2026-12-12T17:45:26Z",
+      "ledger": 65961249,
+      "trigger": "start",
+      "side": "buy",
+      "amount_in": 480.7101706,
+      "amount_out": 827.8301896,
+      "notional_quote": 480.7101706,
+      "notional_usd": 480.710171,
+      "avg_price": 0.58068692908176,
+      "fair": 1.08062846342856,
+      "band_bps": 100,
+      "s0_bps": -5371.74,
+      "s1_bps": -3797.13,
+      "edge_quote": 413.8666951,
+      "edge_usd": 413.866695,
+      "bounty_quote": 4.8071017,
+      "bounty_usd": 4.807102,
+      "limited_by": "budget",
+      "raw": {
+        "amount_in": "4807101706",
+        "amount_out": "8278301896",
+        "fair_lo": "108062846342856",
+        "fair_hi": "108062846342856",
+        "edge": "4138666951",
+        "bounty_quote": "48071017",
+        "bounty_paid": "44484315"
+      }
+    },
+    {
+      "t": "2026-12-12T17:45:26Z",
+      "ledger": 65961249,
+      "trigger": "start",
+      "side": "buy",
+      "amount_in": 480.7101706,
+      "amount_out": 629.3599134,
+      "notional_quote": 480.7101706,
+      "notional_usd": 480.710171,
+      "avg_price": 0.76380805380986,
+      "fair": 1.08062846342856,
+      "band_bps": 100,
+      "s0_bps": -3797.13,
+      "s1_bps": -1992.59,
+      "edge_quote": 199.3940655,
+      "edge_usd": 199.394066,
+      "bounty_quote": 4.8071017,
+      "bounty_usd": 4.807102,
+      "limited_by": "budget",
+      "raw": {
+        "amount_in": "4807101706",
+        "amount_out": "6293599134",
+        "fair_lo": "108062846342856",
+        "fair_hi": "108062846342856",
+        "edge": "1993940655",
+        "bounty_quote": "48071017",
+        "bounty_paid": "44484315"
+      }
+    },
+    {
+      "t": "2026-12-12T17:45:26Z",
+      "ledger": 65961249,
+      "trigger": "start",
+      "side": "buy",
+      "amount_in": 464.6151756,
+      "amount_out": 479.7914921,
+      "notional_quote": 464.6151756,
+      "notional_usd": 464.615176,
+      "avg_price": 0.96836893369331,
+      "fair": 1.08062846342856,
+      "band_bps": 100,
+      "s0_bps": -1992.59,
+      "s1_bps": -30,
+      "edge_quote": 53.8611672,
+      "edge_usd": 53.861167,
+      "bounty_quote": 4.8071017,
+      "bounty_usd": 4.807102,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "4646151756",
+        "amount_out": "4797914921",
+        "fair_lo": "108062846342856",
+        "fair_hi": "108062846342856",
+        "edge": "538611672",
+        "bounty_quote": "48071017",
+        "bounty_paid": "44484315"
+      }
+    },
+    {
+      "t": "2026-12-16T06:39:48Z",
+      "ledger": 66022376,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 16.8384333,
+      "amount_out": 15.7594711,
+      "notional_quote": 16.8384333,
+      "notional_usd": 16.838433,
+      "avg_price": 1.06846436616771,
+      "fair": 1.07383353633919,
+      "band_bps": 50,
+      "s0_bps": -117.28,
+      "s1_bps": -42.22,
+      "edge_quote": 0.0846152,
+      "edge_usd": 0.084615,
+      "bounty_quote": 0.016923,
+      "bounty_usd": 0.016923,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "168384333",
+        "amount_out": "157594711",
+        "fair_lo": "107383353633919",
+        "fair_hi": "107383353633919",
+        "edge": "846152",
+        "bounty_quote": "169230",
+        "bounty_paid": "157594"
+      }
+    },
+    {
+      "t": "2026-12-16T09:19:19Z",
+      "ledger": 66024290,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 23.7481577,
+      "amount_out": 22.2448178,
+      "notional_quote": 23.7481577,
+      "notional_usd": 23.748158,
+      "avg_price": 1.06758157848341,
+      "fair": 1.07329997327483,
+      "band_bps": 50,
+      "s0_bps": -135.88,
+      "s1_bps": -30,
+      "edge_quote": 0.1272046,
+      "edge_usd": 0.127205,
+      "bounty_quote": 0.0254409,
+      "bounty_usd": 0.025441,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "237481577",
+        "amount_out": "222448178",
+        "fair_lo": "107329997327483",
+        "fair_hi": "107329997327483",
+        "edge": "1272046",
+        "bounty_quote": "254409",
+        "bounty_paid": "237034"
+      }
+    },
+    {
+      "t": "2026-12-16T14:40:44Z",
+      "ledger": 66028146,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 27.8314899,
+      "amount_out": 26.1164318,
+      "notional_quote": 27.8314899,
+      "notional_usd": 27.83149,
+      "avg_price": 1.06566969458668,
+      "fair": 1.0723683570243,
+      "band_bps": 50,
+      "s0_bps": -154.08,
+      "s1_bps": -30,
+      "edge_quote": 0.1749451,
+      "edge_usd": 0.174945,
+      "bounty_quote": 0.034989,
+      "bounty_usd": 0.034989,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "278314899",
+        "amount_out": "261164318",
+        "fair_lo": "107236835702430",
+        "fair_hi": "107236835702430",
+        "edge": "1749451",
+        "bounty_quote": "349890",
+        "bounty_paid": "326277"
+      }
+    },
+    {
+      "t": "2026-12-16T15:27:00Z",
+      "ledger": 66028701,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 27.8222733,
+      "amount_out": 26.1343045,
+      "notional_quote": 27.8222733,
+      "notional_usd": 27.822273,
+      "avg_price": 1.06458824262952,
+      "fair": 1.07128122483253,
+      "band_bps": 50,
+      "s0_bps": -154.1,
+      "s1_bps": -30,
+      "edge_quote": 0.1749164,
+      "edge_usd": 0.174916,
+      "bounty_quote": 0.0349832,
+      "bounty_usd": 0.034983,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "278222733",
+        "amount_out": "261343045",
+        "fair_lo": "107128122483253",
+        "fair_hi": "107128122483253",
+        "edge": "1749164",
+        "bounty_quote": "349832",
+        "bounty_paid": "326554"
+      }
+    },
+    {
+      "t": "2026-12-16T18:19:01Z",
+      "ledger": 66030765,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 12.4384002,
+      "amount_out": 11.6768843,
+      "notional_quote": 12.4384002,
+      "notional_usd": 12.4384,
+      "avg_price": 1.0652156757261,
+      "fair": 1.07056851880756,
+      "band_bps": 50,
+      "s0_bps": -107.56,
+      "s1_bps": -52.02,
+      "edge_quote": 0.0625045,
+      "edge_usd": 0.062505,
+      "bounty_quote": 0.0125009,
+      "bounty_usd": 0.012501,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "124384002",
+        "amount_out": "116768843",
+        "fair_lo": "107056851880756",
+        "fair_hi": "107056851880756",
+        "edge": "625045",
+        "bounty_quote": "125009",
+        "bounty_paid": "116768"
+      }
+    },
+    {
+      "t": "2026-12-21T08:48:50Z",
+      "ledger": 66110309,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 3.6892365,
+      "amount_out": 3.4676803,
+      "notional_quote": 3.6892365,
+      "notional_usd": 3.689236,
+      "avg_price": 1.06389176072546,
+      "fair": 1.06923795582916,
+      "band_bps": 50,
+      "s0_bps": -88.08,
+      "s1_bps": -71.6,
+      "edge_quote": 0.0185388,
+      "edge_usd": 0.018539,
+      "bounty_quote": 0.0037077,
+      "bounty_usd": 0.003708,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "36892365",
+        "amount_out": "34676803",
+        "fair_lo": "106923795582916",
+        "fair_hi": "106923795582916",
+        "edge": "185388",
+        "bounty_quote": "37077",
+        "bounty_paid": "34676"
+      }
+    },
+    {
+      "t": "2026-12-21T09:00:25Z",
+      "ledger": 66110448,
+      "trigger": "oracle",
+      "side": "buy",
+      "amount_in": 0.2408902,
+      "amount_out": 0.2263625,
+      "notional_quote": 0.2408902,
+      "notional_usd": 0.24089,
+      "avg_price": 1.06417891656082,
+      "fair": 1.0695268687492,
+      "band_bps": 50,
+      "s0_bps": -80.39,
+      "s1_bps": -79.32,
+      "edge_quote": 0.0012105,
+      "edge_usd": 0.00121,
+      "bounty_quote": 0.0002421,
+      "bounty_usd": 0.000242,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "2408902",
+        "amount_out": "2263625",
+        "fair_lo": "106952686874920",
+        "fair_hi": "106952686874920",
+        "edge": "12105",
+        "bounty_quote": "2421",
+        "bounty_paid": "2263"
+      }
+    },
+    {
+      "t": "2026-12-21T09:05:25Z",
+      "ledger": 66110508,
+      "trigger": "oracle",
+      "side": "buy",
+      "amount_in": 0.0982346,
+      "amount_out": 0.0923031,
+      "notional_quote": 0.0982346,
+      "notional_usd": 0.098235,
+      "avg_price": 1.06426111365707,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -80.08,
+      "s1_bps": -79.65,
+      "edge_quote": 0.0004936,
+      "edge_usd": 0.000494,
+      "bounty_quote": 0.0000987,
+      "bounty_usd": 0.000099,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "982346",
+        "amount_out": "923031",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "4936",
+        "bounty_quote": "987",
+        "bounty_paid": "922"
+      }
+    },
+    {
+      "t": "2026-12-21T09:05:50Z",
+      "ledger": 66110513,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.4106092,
+      "amount_out": 0.3858161,
+      "notional_quote": 0.4106092,
+      "notional_usd": 0.410609,
+      "avg_price": 1.06426144476604,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -80.77,
+      "s1_bps": -78.94,
+      "edge_quote": 0.0020634,
+      "edge_usd": 0.002063,
+      "bounty_quote": 0.0004126,
+      "bounty_usd": 0.000413,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "4106092",
+        "amount_out": "3858161",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "20634",
+        "bounty_quote": "4126",
+        "bounty_paid": "3857"
+      }
+    },
+    {
+      "t": "2026-12-21T09:06:30Z",
+      "ledger": 66110521,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 1.0995341,
+      "amount_out": 1.0331427,
+      "notional_quote": 1.0995341,
+      "notional_usd": 1.099534,
+      "avg_price": 1.06426159716368,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -82.3,
+      "s1_bps": -77.39,
+      "edge_quote": 0.0055253,
+      "edge_usd": 0.005525,
+      "bounty_quote": 0.001105,
+      "bounty_usd": 0.001105,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "10995341",
+        "amount_out": "10331427",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "55253",
+        "bounty_quote": "11050",
+        "bounty_paid": "10330"
+      }
+    },
+    {
+      "t": "2026-12-21T09:08:25Z",
+      "ledger": 66110544,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.408419,
+      "amount_out": 0.3837581,
+      "notional_quote": 0.408419,
+      "notional_usd": 0.408419,
+      "avg_price": 1.06426157519541,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -80.76,
+      "s1_bps": -78.94,
+      "edge_quote": 0.0020523,
+      "edge_usd": 0.002052,
+      "bounty_quote": 0.0004104,
+      "bounty_usd": 0.00041,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "4084190",
+        "amount_out": "3837581",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "20523",
+        "bounty_quote": "4104",
+        "bounty_paid": "3836"
+      }
+    },
+    {
+      "t": "2026-12-21T09:09:15Z",
+      "ledger": 66110554,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 1.1008333,
+      "amount_out": 1.0343635,
+      "notional_quote": 1.1008333,
+      "notional_usd": 1.100833,
+      "avg_price": 1.06426154828549,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -82.31,
+      "s1_bps": -77.39,
+      "edge_quote": 0.0055319,
+      "edge_usd": 0.005532,
+      "bounty_quote": 0.0011063,
+      "bounty_usd": 0.001106,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "11008333",
+        "amount_out": "10343635",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "55319",
+        "bounty_quote": "11063",
+        "bounty_paid": "10343"
+      }
+    },
+    {
+      "t": "2026-12-21T09:10:00Z",
+      "ledger": 66110563,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 20.3362342,
+      "amount_out": 19.1083035,
+      "notional_quote": 20.3362342,
+      "notional_usd": 20.336234,
+      "avg_price": 1.06426162845906,
+      "fair": 1.06960968020879,
+      "band_bps": 50,
+      "s0_bps": -125.13,
+      "s1_bps": -34.3,
+      "edge_quote": 0.1021921,
+      "edge_usd": 0.102192,
+      "bounty_quote": 0.0204384,
+      "bounty_usd": 0.020438,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "203362342",
+        "amount_out": "191083035",
+        "fair_lo": "106960968020879",
+        "fair_hi": "106960968020879",
+        "edge": "1021921",
+        "bounty_quote": "204384",
+        "bounty_paid": "191082"
+      }
+    },
+    {
+      "t": "2026-12-21T10:01:40Z",
+      "ledger": 66111183,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 2.5249851,
+      "amount_out": 2.3719912,
+      "notional_quote": 2.5249851,
+      "notional_usd": 2.524985,
+      "avg_price": 1.06450019713395,
+      "fair": 1.06984945860172,
+      "band_bps": 50,
+      "s0_bps": -85.48,
+      "s1_bps": -74.21,
+      "edge_quote": 0.0126884,
+      "edge_usd": 0.012688,
+      "bounty_quote": 0.0025376,
+      "bounty_usd": 0.002538,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "25249851",
+        "amount_out": "23719912",
+        "fair_lo": "106984945860172",
+        "fair_hi": "106984945860172",
+        "edge": "126884",
+        "bounty_quote": "25376",
+        "bounty_paid": "23719"
+      }
+    },
+    {
+      "t": "2026-12-21T11:00:26Z",
+      "ledger": 66111888,
+      "trigger": "oracle",
+      "side": "buy",
+      "amount_in": 0.3632657,
+      "amount_out": 0.3410328,
+      "notional_quote": 0.3632657,
+      "notional_usd": 0.363266,
+      "avg_price": 1.06519284948544,
+      "fair": 1.07054577784023,
+      "band_bps": 50,
+      "s0_bps": -80.66,
+      "s1_bps": -79.04,
+      "edge_quote": 0.0018255,
+      "edge_usd": 0.001826,
+      "bounty_quote": 0.0003651,
+      "bounty_usd": 0.000365,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "3632657",
+        "amount_out": "3410328",
+        "fair_lo": "107054577784023",
+        "fair_hi": "107054577784023",
+        "edge": "18255",
+        "bounty_quote": "3651",
+        "bounty_paid": "3410"
+      }
+    },
+    {
+      "t": "2026-12-21T11:21:46Z",
+      "ledger": 66112144,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 4.0554473,
+      "amount_out": 3.8077598,
+      "notional_quote": 4.0554473,
+      "notional_usd": 4.055447,
+      "avg_price": 1.06504808943043,
+      "fair": 1.07040011132162,
+      "band_bps": 50,
+      "s0_bps": -88.89,
+      "s1_bps": -70.79,
+      "edge_quote": 0.0203792,
+      "edge_usd": 0.020379,
+      "bounty_quote": 0.0040758,
+      "bounty_usd": 0.004076,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "40554473",
+        "amount_out": "38077598",
+        "fair_lo": "107040011132162",
+        "fair_hi": "107040011132162",
+        "edge": "203792",
+        "bounty_quote": "40758",
+        "bounty_paid": "38077"
+      }
+    },
+    {
+      "t": "2026-12-21T11:23:11Z",
+      "ledger": 66112161,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.4590669,
+      "amount_out": 0.4310293,
+      "notional_quote": 0.4590669,
+      "notional_usd": 0.459067,
+      "avg_price": 1.06504801413732,
+      "fair": 1.07040011132162,
+      "band_bps": 50,
+      "s0_bps": -80.88,
+      "s1_bps": -78.83,
+      "edge_quote": 0.0023069,
+      "edge_usd": 0.002307,
+      "bounty_quote": 0.0004613,
+      "bounty_usd": 0.000461,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "4590669",
+        "amount_out": "4310293",
+        "fair_lo": "107040011132162",
+        "fair_hi": "107040011132162",
+        "edge": "23069",
+        "bounty_quote": "4613",
+        "bounty_paid": "4309"
+      }
+    },
+    {
+      "t": "2026-12-21T11:28:06Z",
+      "ledger": 66112220,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 19.283798,
+      "amount_out": 18.1060347,
+      "notional_quote": 19.283798,
+      "notional_usd": 19.283798,
+      "avg_price": 1.0650481079659,
+      "fair": 1.07040011132162,
+      "band_bps": 50,
+      "s0_bps": -122.77,
+      "s1_bps": -36.68,
+      "edge_quote": 0.0969035,
+      "edge_usd": 0.096904,
+      "bounty_quote": 0.0193807,
+      "bounty_usd": 0.019381,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "192837980",
+        "amount_out": "181060347",
+        "fair_lo": "107040011132162",
+        "fair_hi": "107040011132162",
+        "edge": "969035",
+        "bounty_quote": "193807",
+        "bounty_paid": "181060"
+      }
+    },
+    {
+      "t": "2026-12-21T14:53:38Z",
+      "ledger": 66114686,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.1890032,
+      "amount_out": 0.1773451,
+      "notional_quote": 0.1890032,
+      "notional_usd": 0.189003,
+      "avg_price": 1.0657368035542,
+      "fair": 1.0710925,
+      "band_bps": 50,
+      "s0_bps": -80.28,
+      "s1_bps": -79.44,
+      "edge_quote": 0.0009498,
+      "edge_usd": 0.00095,
+      "bounty_quote": 0.0001899,
+      "bounty_usd": 0.00019,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "1890032",
+        "amount_out": "1773451",
+        "fair_lo": "107109250000000",
+        "fair_hi": "107109250000000",
+        "edge": "9498",
+        "bounty_quote": "1899",
+        "bounty_paid": "1772"
+      }
+    },
+    {
+      "t": "2026-12-21T14:55:33Z",
+      "ledger": 66114709,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 1.5207999,
+      "amount_out": 1.426931,
+      "notional_quote": 1.5207999,
+      "notional_usd": 1.5208,
+      "avg_price": 1.06578376950251,
+      "fair": 1.07113953371708,
+      "band_bps": 50,
+      "s0_bps": -83.24,
+      "s1_bps": -76.45,
+      "edge_quote": 0.0076423,
+      "edge_usd": 0.007642,
+      "bounty_quote": 0.0015284,
+      "bounty_usd": 0.001528,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "15207999",
+        "amount_out": "14269310",
+        "fair_lo": "107113953371708",
+        "fair_hi": "107113953371708",
+        "edge": "76423",
+        "bounty_quote": "15284",
+        "bounty_paid": "14268"
+      }
+    },
+    {
+      "t": "2026-12-21T14:58:48Z",
+      "ledger": 66114748,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 2.0046126,
+      "amount_out": 1.8808811,
+      "notional_quote": 2.0046126,
+      "notional_usd": 2.004613,
+      "avg_price": 1.06578379675355,
+      "fair": 1.07113953371708,
+      "band_bps": 50,
+      "s0_bps": -84.32,
+      "s1_bps": -75.37,
+      "edge_quote": 0.0100735,
+      "edge_usd": 0.010074,
+      "bounty_quote": 0.0020147,
+      "bounty_usd": 0.002015,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "20046126",
+        "amount_out": "18808811",
+        "fair_lo": "107113953371708",
+        "fair_hi": "107113953371708",
+        "edge": "100735",
+        "bounty_quote": "20147",
+        "bounty_paid": "18808"
+      }
+    },
+    {
+      "t": "2026-12-21T14:58:58Z",
+      "ledger": 66114750,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 20.4886672,
+      "amount_out": 19.2240364,
+      "notional_quote": 20.4886672,
+      "notional_usd": 20.488667,
+      "avg_price": 1.06578383299357,
+      "fair": 1.07113953371708,
+      "band_bps": 50,
+      "s0_bps": -125.43,
+      "s1_bps": -33.99,
+      "edge_quote": 0.1029581,
+      "edge_usd": 0.102958,
+      "bounty_quote": 0.0205916,
+      "bounty_usd": 0.020592,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "204886672",
+        "amount_out": "192240364",
+        "fair_lo": "107113953371708",
+        "fair_hi": "107113953371708",
+        "edge": "1029581",
+        "bounty_quote": "205916",
+        "bounty_paid": "192240"
+      }
+    }
+  ],
+  "checks": {
+    "reserve_read": {
+      "ledger": 66082268,
+      "read": [
+        "61736001561",
+        "29968601219"
+      ],
+      "reconstructed": [
+        "61736001561",
+        "29968601219"
+      ],
+      "matches": true
+    }
+  },
+  "notes": [
+    "sUSD has no Reflector feed and is valued at 1 USD; the keel contract needs a quote feed, so this mandate cannot be set on-chain as is.",
+    "The Aquarius stable pool priced sUSD at 0.991301 USDC (median over the window).",
+    "Classic Stellar markets traded EURC (mykobo.co)/USDC (circle.com) -5506.11 bps from the Reflector fair price over the window (1449 trades), so most of this gap is in the coin's own price, not in this pool. A pool kept at fair would draw arbitrage flow from those markets that the replay does not model."
+  ]
+}

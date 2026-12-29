@@ -1,0 +1,8339 @@
+{
+  "generated_at": "2026-12-25T06:42:16.369Z",
+  "venue": "aqua-gbpc-usdc",
+  "label": "Aquarius GBPC/USDC",
+  "kind": "aquarius-cp",
+  "pool": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+  "coin": "GBPC",
+  "quote": "USDC",
+  "fee_bps": 10,
+  "protocol_fee_share_bps": 5000,
+  "window": {
+    "start": "2026-12-12T17:45:41Z",
+    "end": "2026-12-25T06:40:22Z",
+    "hours": 300.9114,
+    "first_ledger": 65961252,
+    "last_ledger": 66177877
+  },
+  "mandate": {
+    "band_bps": 50,
+    "weekend_band_bps": 100,
+    "max_trade_quote": 2.6906304,
+    "daily_cap_quote": 10.7625216,
+    "keeper_share_bps": 1000,
+    "keeper_cap_quote": 0.0269063,
+    "max_age_s": 900,
+    "quote_depeg_bps": 50,
+    "max_source_gap_bps": null
+  },
+  "reconstruction": {
+    "swaps": 6,
+    "liquidity_steps": 1,
+    "exact_swaps": 6,
+    "start_reserves": [
+      20.4606456,
+      27.3263562
+    ],
+    "end_reserves_observed": [
+      20.482131,
+      27.2735528
+    ],
+    "end_reserves_kept": [
+      20.8473208,
+      26.7977163
+    ]
+  },
+  "observed": {
+    "hours_outside_band": 300.9114,
+    "share_outside_band": 1,
+    "hours_actionable": 300.9114,
+    "worst_deviation_bps": 1222.11,
+    "mean_abs_deviation_bps": 426.65,
+    "start_deviation_bps": 317.18,
+    "end_deviation_bps": 416.86
+  },
+  "kept": {
+    "hours_outside_band": 78.9719,
+    "share_outside_band": 0.2624,
+    "hours_actionable": 0,
+    "worst_deviation_bps": 61.42,
+    "mean_abs_deviation_bps": 37.26,
+    "start_deviation_bps": 10.01,
+    "end_deviation_bps": 55.83,
+    "worst_before_action_bps": 788.83
+  },
+  "keel": {
+    "interventions": 34,
+    "buys": 2,
+    "sells": 32,
+    "notional_quote": 3.88641,
+    "notional_usd": 3.885538,
+    "edge_quote": 0.115636,
+    "edge_usd": 0.115606,
+    "bounty_usd": 0.011561,
+    "treasury_net_usd": 0.104045,
+    "bounties_at_cap": 0,
+    "limited_by": {
+      "fair": 5,
+      "band_price": 29,
+      "budget": 0
+    },
+    "blocked": {
+      "stale_oracle": 0,
+      "quote_depeg": 0,
+      "source_gap": 0,
+      "no_size": 1790,
+      "daily_cap": 0
+    },
+    "inventory": {
+      "coin_change": -0.3925003,
+      "quote_change": 0.6111731,
+      "peak_coin_spent": 1.1910509,
+      "peak_quote_spent": 0.0972813,
+      "mark_to_fair_end_usd": 0.109411
+    }
+  },
+  "exogenous": {
+    "trades": 6,
+    "notional_usd": 3.627186,
+    "output_change_usd": -0.113873
+  },
+  "series": [
+    {
+      "t": "2026-12-12T17:45:41Z",
+      "observed_bps": 317.18,
+      "kept_bps": 10.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:00:41Z",
+      "observed_bps": 316.24,
+      "kept_bps": 9.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:15:41Z",
+      "observed_bps": 317.44,
+      "kept_bps": 10.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:30:41Z",
+      "observed_bps": 318.05,
+      "kept_bps": 10.85,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T18:45:41Z",
+      "observed_bps": 317.65,
+      "kept_bps": 10.46,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:00:41Z",
+      "observed_bps": 316.09,
+      "kept_bps": 8.95,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:15:41Z",
+      "observed_bps": 317.52,
+      "kept_bps": 10.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:30:41Z",
+      "observed_bps": 317.3,
+      "kept_bps": 10.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T19:45:41Z",
+      "observed_bps": 317.91,
+      "kept_bps": 10.72,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:00:41Z",
+      "observed_bps": 316.13,
+      "kept_bps": 8.99,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:15:41Z",
+      "observed_bps": 316.1,
+      "kept_bps": 8.96,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:30:41Z",
+      "observed_bps": 317.18,
+      "kept_bps": 10,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T20:45:41Z",
+      "observed_bps": 316.1,
+      "kept_bps": 8.96,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:00:41Z",
+      "observed_bps": 317.57,
+      "kept_bps": 10.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:15:41Z",
+      "observed_bps": 316.1,
+      "kept_bps": 8.96,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:30:41Z",
+      "observed_bps": 315.92,
+      "kept_bps": 8.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T21:45:41Z",
+      "observed_bps": 316.55,
+      "kept_bps": 9.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:00:41Z",
+      "observed_bps": 317.15,
+      "kept_bps": 9.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:15:41Z",
+      "observed_bps": 317.15,
+      "kept_bps": 9.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:30:41Z",
+      "observed_bps": 317.49,
+      "kept_bps": 10.3,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T22:45:41Z",
+      "observed_bps": 315.94,
+      "kept_bps": 8.8,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:00:41Z",
+      "observed_bps": 317.15,
+      "kept_bps": 9.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:15:41Z",
+      "observed_bps": 317.15,
+      "kept_bps": 9.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:30:41Z",
+      "observed_bps": 317.31,
+      "kept_bps": 10.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-12T23:45:41Z",
+      "observed_bps": 315.77,
+      "kept_bps": 8.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:00:41Z",
+      "observed_bps": 315.98,
+      "kept_bps": 8.85,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:15:41Z",
+      "observed_bps": 317.96,
+      "kept_bps": 10.76,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:30:41Z",
+      "observed_bps": 317.16,
+      "kept_bps": 9.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T00:45:41Z",
+      "observed_bps": 316.1,
+      "kept_bps": 8.95,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:00:41Z",
+      "observed_bps": 316.32,
+      "kept_bps": 9.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:15:41Z",
+      "observed_bps": 317.46,
+      "kept_bps": 10.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:30:41Z",
+      "observed_bps": 317.58,
+      "kept_bps": 10.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T01:45:41Z",
+      "observed_bps": 316.1,
+      "kept_bps": 8.95,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:00:41Z",
+      "observed_bps": 317.19,
+      "kept_bps": 10.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:15:41Z",
+      "observed_bps": 318.08,
+      "kept_bps": 10.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:30:41Z",
+      "observed_bps": 317.18,
+      "kept_bps": 10,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T02:45:41Z",
+      "observed_bps": 318.13,
+      "kept_bps": 10.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:00:41Z",
+      "observed_bps": 318.55,
+      "kept_bps": 11.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:15:41Z",
+      "observed_bps": 316.83,
+      "kept_bps": 9.67,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:30:41Z",
+      "observed_bps": 318.82,
+      "kept_bps": 11.59,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T03:45:41Z",
+      "observed_bps": 316.9,
+      "kept_bps": 9.73,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:00:41Z",
+      "observed_bps": 318.31,
+      "kept_bps": 11.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:15:41Z",
+      "observed_bps": 318.67,
+      "kept_bps": 11.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:30:41Z",
+      "observed_bps": 316.52,
+      "kept_bps": 9.37,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T04:45:41Z",
+      "observed_bps": 316.36,
+      "kept_bps": 9.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:00:41Z",
+      "observed_bps": 316.41,
+      "kept_bps": 9.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:15:41Z",
+      "observed_bps": 316.6,
+      "kept_bps": 9.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:30:41Z",
+      "observed_bps": 318.38,
+      "kept_bps": 11.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T05:45:41Z",
+      "observed_bps": 318.18,
+      "kept_bps": 10.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:00:41Z",
+      "observed_bps": 318.58,
+      "kept_bps": 11.37,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:15:41Z",
+      "observed_bps": 316.46,
+      "kept_bps": 9.31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:30:41Z",
+      "observed_bps": 316.58,
+      "kept_bps": 9.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T06:45:41Z",
+      "observed_bps": 318.91,
+      "kept_bps": 11.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:00:41Z",
+      "observed_bps": 316.69,
+      "kept_bps": 9.53,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:15:41Z",
+      "observed_bps": 316.55,
+      "kept_bps": 9.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:30:41Z",
+      "observed_bps": 316.41,
+      "kept_bps": 9.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T07:45:41Z",
+      "observed_bps": 316.82,
+      "kept_bps": 9.65,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:00:41Z",
+      "observed_bps": 311.5,
+      "kept_bps": 4.5,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:15:41Z",
+      "observed_bps": 316.34,
+      "kept_bps": 9.19,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:30:41Z",
+      "observed_bps": 316.53,
+      "kept_bps": 9.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T08:45:41Z",
+      "observed_bps": 316.31,
+      "kept_bps": 9.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:00:41Z",
+      "observed_bps": 316.33,
+      "kept_bps": 9.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:15:41Z",
+      "observed_bps": 318.18,
+      "kept_bps": 10.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:30:41Z",
+      "observed_bps": 316.49,
+      "kept_bps": 9.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T09:45:41Z",
+      "observed_bps": 316.42,
+      "kept_bps": 9.27,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:00:41Z",
+      "observed_bps": 318.58,
+      "kept_bps": 11.37,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:15:41Z",
+      "observed_bps": 318.45,
+      "kept_bps": 11.24,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:30:41Z",
+      "observed_bps": 318.36,
+      "kept_bps": 11.15,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T10:45:41Z",
+      "observed_bps": 316.31,
+      "kept_bps": 9.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:00:41Z",
+      "observed_bps": 318.45,
+      "kept_bps": 11.24,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:15:41Z",
+      "observed_bps": 318.51,
+      "kept_bps": 11.3,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:30:41Z",
+      "observed_bps": 318.27,
+      "kept_bps": 11.07,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T11:45:41Z",
+      "observed_bps": 318.42,
+      "kept_bps": 11.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:00:41Z",
+      "observed_bps": 318.25,
+      "kept_bps": 11.04,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:15:41Z",
+      "observed_bps": 318.52,
+      "kept_bps": 11.3,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:30:41Z",
+      "observed_bps": 318.38,
+      "kept_bps": 11.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T12:45:41Z",
+      "observed_bps": 318.18,
+      "kept_bps": 10.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:00:41Z",
+      "observed_bps": 318.18,
+      "kept_bps": 10.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:15:41Z",
+      "observed_bps": 318.47,
+      "kept_bps": 11.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:30:41Z",
+      "observed_bps": 318.49,
+      "kept_bps": 11.27,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T13:45:41Z",
+      "observed_bps": 318.56,
+      "kept_bps": 11.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:00:41Z",
+      "observed_bps": 316.46,
+      "kept_bps": 9.31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:15:41Z",
+      "observed_bps": 319.02,
+      "kept_bps": 11.79,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:30:41Z",
+      "observed_bps": 319.17,
+      "kept_bps": 11.94,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T14:45:41Z",
+      "observed_bps": 319.22,
+      "kept_bps": 11.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:00:41Z",
+      "observed_bps": 318.7,
+      "kept_bps": 11.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:15:41Z",
+      "observed_bps": 316.6,
+      "kept_bps": 9.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:30:41Z",
+      "observed_bps": 316.35,
+      "kept_bps": 9.2,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T15:45:41Z",
+      "observed_bps": 316.27,
+      "kept_bps": 9.13,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:00:41Z",
+      "observed_bps": 316.44,
+      "kept_bps": 9.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:15:41Z",
+      "observed_bps": 319.46,
+      "kept_bps": 12.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:30:41Z",
+      "observed_bps": 319.22,
+      "kept_bps": 11.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T16:45:41Z",
+      "observed_bps": 319.22,
+      "kept_bps": 11.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:00:41Z",
+      "observed_bps": 319.26,
+      "kept_bps": 12.02,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:15:41Z",
+      "observed_bps": 319.83,
+      "kept_bps": 12.57,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:30:41Z",
+      "observed_bps": 319.39,
+      "kept_bps": 12.15,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T17:45:41Z",
+      "observed_bps": 319.72,
+      "kept_bps": 12.47,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:00:41Z",
+      "observed_bps": 319.66,
+      "kept_bps": 12.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:15:41Z",
+      "observed_bps": 319.73,
+      "kept_bps": 12.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:30:41Z",
+      "observed_bps": 317.46,
+      "kept_bps": 10.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T18:45:41Z",
+      "observed_bps": 317.1,
+      "kept_bps": 9.93,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:00:41Z",
+      "observed_bps": 319.69,
+      "kept_bps": 12.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:15:41Z",
+      "observed_bps": 320.24,
+      "kept_bps": 12.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:30:41Z",
+      "observed_bps": 317.34,
+      "kept_bps": 10.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T19:45:41Z",
+      "observed_bps": 320.21,
+      "kept_bps": 12.94,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:00:41Z",
+      "observed_bps": 317.69,
+      "kept_bps": 10.5,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:15:41Z",
+      "observed_bps": 320.44,
+      "kept_bps": 13.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:30:41Z",
+      "observed_bps": 317.74,
+      "kept_bps": 10.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T20:45:41Z",
+      "observed_bps": 320.25,
+      "kept_bps": 12.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-13T21:00:41Z",
+      "observed_bps": 317.61,
+      "kept_bps": 10.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:15:41Z",
+      "observed_bps": 327.85,
+      "kept_bps": 20.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:30:41Z",
+      "observed_bps": 327.1,
+      "kept_bps": 19.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T21:45:41Z",
+      "observed_bps": 327.11,
+      "kept_bps": 19.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:00:41Z",
+      "observed_bps": 323.46,
+      "kept_bps": 16.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:15:41Z",
+      "observed_bps": 326.14,
+      "kept_bps": 18.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:30:41Z",
+      "observed_bps": 326.29,
+      "kept_bps": 18.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T22:45:41Z",
+      "observed_bps": 326.76,
+      "kept_bps": 19.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:00:41Z",
+      "observed_bps": 326.57,
+      "kept_bps": 19.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:15:41Z",
+      "observed_bps": 327.15,
+      "kept_bps": 19.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:30:41Z",
+      "observed_bps": 326.58,
+      "kept_bps": 19.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-13T23:45:41Z",
+      "observed_bps": 328.05,
+      "kept_bps": 20.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:00:41Z",
+      "observed_bps": 327.02,
+      "kept_bps": 19.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:15:41Z",
+      "observed_bps": 327.98,
+      "kept_bps": 20.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:30:41Z",
+      "observed_bps": 328.29,
+      "kept_bps": 20.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T00:45:41Z",
+      "observed_bps": 324.29,
+      "kept_bps": 16.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:00:41Z",
+      "observed_bps": 328.04,
+      "kept_bps": 20.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:15:41Z",
+      "observed_bps": 328.01,
+      "kept_bps": 20.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:30:41Z",
+      "observed_bps": 324.63,
+      "kept_bps": 17.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T01:45:41Z",
+      "observed_bps": 325.25,
+      "kept_bps": 17.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:00:41Z",
+      "observed_bps": 328.98,
+      "kept_bps": 21.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:15:41Z",
+      "observed_bps": 329.76,
+      "kept_bps": 22.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:30:41Z",
+      "observed_bps": 329.85,
+      "kept_bps": 22.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T02:45:41Z",
+      "observed_bps": 324.88,
+      "kept_bps": 17.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:00:41Z",
+      "observed_bps": 329.1,
+      "kept_bps": 21.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:15:41Z",
+      "observed_bps": 325.74,
+      "kept_bps": 18.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:30:41Z",
+      "observed_bps": 330.23,
+      "kept_bps": 22.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T03:45:41Z",
+      "observed_bps": 329.65,
+      "kept_bps": 22.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:00:41Z",
+      "observed_bps": 329.96,
+      "kept_bps": 22.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:15:41Z",
+      "observed_bps": 324.97,
+      "kept_bps": 17.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:30:41Z",
+      "observed_bps": 328.74,
+      "kept_bps": 21.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T04:45:41Z",
+      "observed_bps": 324.17,
+      "kept_bps": 16.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:00:41Z",
+      "observed_bps": 324.5,
+      "kept_bps": 17.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:15:41Z",
+      "observed_bps": 328.22,
+      "kept_bps": 20.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:30:41Z",
+      "observed_bps": 323.58,
+      "kept_bps": 16.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T05:45:41Z",
+      "observed_bps": 323.58,
+      "kept_bps": 16.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:00:41Z",
+      "observed_bps": 327.78,
+      "kept_bps": 20.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:15:41Z",
+      "observed_bps": 324.58,
+      "kept_bps": 17.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:30:41Z",
+      "observed_bps": 329.49,
+      "kept_bps": 21.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T06:45:41Z",
+      "observed_bps": 329.54,
+      "kept_bps": 22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:00:41Z",
+      "observed_bps": 325.49,
+      "kept_bps": 18.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:15:41Z",
+      "observed_bps": 325.35,
+      "kept_bps": 17.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:30:41Z",
+      "observed_bps": 329.39,
+      "kept_bps": 21.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T07:45:41Z",
+      "observed_bps": 330.59,
+      "kept_bps": 23.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:00:41Z",
+      "observed_bps": 331.38,
+      "kept_bps": 23.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:15:41Z",
+      "observed_bps": 332.75,
+      "kept_bps": 25.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:30:41Z",
+      "observed_bps": 330.29,
+      "kept_bps": 22.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T08:45:41Z",
+      "observed_bps": 335.63,
+      "kept_bps": 27.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:00:41Z",
+      "observed_bps": 335.91,
+      "kept_bps": 28.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:15:41Z",
+      "observed_bps": 336.78,
+      "kept_bps": 29.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:30:41Z",
+      "observed_bps": 338.17,
+      "kept_bps": 30.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T09:45:41Z",
+      "observed_bps": 337.38,
+      "kept_bps": 29.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:00:41Z",
+      "observed_bps": 338.25,
+      "kept_bps": 30.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:15:41Z",
+      "observed_bps": 338.22,
+      "kept_bps": 30.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:30:41Z",
+      "observed_bps": 337.59,
+      "kept_bps": 29.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T10:45:41Z",
+      "observed_bps": 337.25,
+      "kept_bps": 29.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:00:41Z",
+      "observed_bps": 340.33,
+      "kept_bps": 32.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:15:41Z",
+      "observed_bps": 361.14,
+      "kept_bps": 52.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:30:41Z",
+      "observed_bps": 361.66,
+      "kept_bps": 53.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T11:45:41Z",
+      "observed_bps": 362.62,
+      "kept_bps": 54.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:00:41Z",
+      "observed_bps": 367.46,
+      "kept_bps": 58.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:15:41Z",
+      "observed_bps": 367.41,
+      "kept_bps": 58.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:30:41Z",
+      "observed_bps": 369.62,
+      "kept_bps": 60.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T12:45:41Z",
+      "observed_bps": 369.3,
+      "kept_bps": 60.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:00:41Z",
+      "observed_bps": 369.36,
+      "kept_bps": 60.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:15:41Z",
+      "observed_bps": 366.03,
+      "kept_bps": 57.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:30:41Z",
+      "observed_bps": 366.41,
+      "kept_bps": 55.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T13:45:41Z",
+      "observed_bps": 369.58,
+      "kept_bps": 58.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:00:41Z",
+      "observed_bps": 369.46,
+      "kept_bps": 58.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:15:41Z",
+      "observed_bps": 367.65,
+      "kept_bps": 56.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:30:41Z",
+      "observed_bps": 367.41,
+      "kept_bps": 56.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T14:45:41Z",
+      "observed_bps": 367.23,
+      "kept_bps": 56.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:00:41Z",
+      "observed_bps": 368.85,
+      "kept_bps": 58.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:15:41Z",
+      "observed_bps": 375.18,
+      "kept_bps": 56.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:30:41Z",
+      "observed_bps": 376.5,
+      "kept_bps": 57.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T15:45:41Z",
+      "observed_bps": 377.25,
+      "kept_bps": 58.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:00:41Z",
+      "observed_bps": 377.55,
+      "kept_bps": 58.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:15:41Z",
+      "observed_bps": 380.22,
+      "kept_bps": 60.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:30:41Z",
+      "observed_bps": 379.13,
+      "kept_bps": 59.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T16:45:41Z",
+      "observed_bps": 380.45,
+      "kept_bps": 61.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:00:41Z",
+      "observed_bps": 380.44,
+      "kept_bps": 59.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:15:41Z",
+      "observed_bps": 382.06,
+      "kept_bps": 59.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:30:41Z",
+      "observed_bps": 382.87,
+      "kept_bps": 59.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T17:45:41Z",
+      "observed_bps": 380.42,
+      "kept_bps": 57.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:00:41Z",
+      "observed_bps": 383.18,
+      "kept_bps": 60.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:15:41Z",
+      "observed_bps": 383.76,
+      "kept_bps": 60.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:30:41Z",
+      "observed_bps": 384.41,
+      "kept_bps": 60.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T18:45:41Z",
+      "observed_bps": 381.03,
+      "kept_bps": 56.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:00:41Z",
+      "observed_bps": 384.52,
+      "kept_bps": 60.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:15:41Z",
+      "observed_bps": 384.39,
+      "kept_bps": 60.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:30:41Z",
+      "observed_bps": 384.23,
+      "kept_bps": 60.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T19:45:41Z",
+      "observed_bps": 385.07,
+      "kept_bps": 60.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:00:41Z",
+      "observed_bps": 385.14,
+      "kept_bps": 60.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:15:41Z",
+      "observed_bps": 385.03,
+      "kept_bps": 59.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:30:41Z",
+      "observed_bps": 384.72,
+      "kept_bps": 59.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T20:45:41Z",
+      "observed_bps": 385,
+      "kept_bps": 59.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:00:41Z",
+      "observed_bps": 385.22,
+      "kept_bps": 60.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:15:41Z",
+      "observed_bps": 385.57,
+      "kept_bps": 60.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:30:41Z",
+      "observed_bps": 385.9,
+      "kept_bps": 59.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T21:45:41Z",
+      "observed_bps": 382.51,
+      "kept_bps": 56.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:00:41Z",
+      "observed_bps": 386.87,
+      "kept_bps": 60.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:15:41Z",
+      "observed_bps": 387.12,
+      "kept_bps": 60.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:30:41Z",
+      "observed_bps": 386.44,
+      "kept_bps": 59.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T22:45:41Z",
+      "observed_bps": 385.3,
+      "kept_bps": 58.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:00:41Z",
+      "observed_bps": 385.81,
+      "kept_bps": 59.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:15:41Z",
+      "observed_bps": 382.48,
+      "kept_bps": 55.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:30:41Z",
+      "observed_bps": 386.58,
+      "kept_bps": 59.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-14T23:45:41Z",
+      "observed_bps": 386.77,
+      "kept_bps": 59.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:00:41Z",
+      "observed_bps": 381.08,
+      "kept_bps": 54.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:15:41Z",
+      "observed_bps": 386.73,
+      "kept_bps": 59.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:30:41Z",
+      "observed_bps": 386.85,
+      "kept_bps": 60.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T00:45:41Z",
+      "observed_bps": 387.4,
+      "kept_bps": 60.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:00:41Z",
+      "observed_bps": 387.49,
+      "kept_bps": 60.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:15:41Z",
+      "observed_bps": 389.32,
+      "kept_bps": 59.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:30:41Z",
+      "observed_bps": 388.62,
+      "kept_bps": 59.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T01:45:41Z",
+      "observed_bps": 388.27,
+      "kept_bps": 58.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:00:41Z",
+      "observed_bps": 388.13,
+      "kept_bps": 58.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:15:41Z",
+      "observed_bps": 384.93,
+      "kept_bps": 55.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:30:41Z",
+      "observed_bps": 385.03,
+      "kept_bps": 55.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T02:45:41Z",
+      "observed_bps": 389.57,
+      "kept_bps": 59.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:00:41Z",
+      "observed_bps": 389.99,
+      "kept_bps": 60.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:15:41Z",
+      "observed_bps": 389.48,
+      "kept_bps": 59.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:30:41Z",
+      "observed_bps": 389.81,
+      "kept_bps": 60.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T03:45:41Z",
+      "observed_bps": 388.95,
+      "kept_bps": 59.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:00:41Z",
+      "observed_bps": 390.72,
+      "kept_bps": 60,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:15:41Z",
+      "observed_bps": 390.56,
+      "kept_bps": 59.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:30:41Z",
+      "observed_bps": 390.67,
+      "kept_bps": 59.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T04:45:41Z",
+      "observed_bps": 390.48,
+      "kept_bps": 59.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:00:41Z",
+      "observed_bps": 390.35,
+      "kept_bps": 59.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:15:41Z",
+      "observed_bps": 385.62,
+      "kept_bps": 55.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:30:41Z",
+      "observed_bps": 390.43,
+      "kept_bps": 59.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T05:45:41Z",
+      "observed_bps": 385.72,
+      "kept_bps": 55.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:00:41Z",
+      "observed_bps": 390.23,
+      "kept_bps": 59.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:15:41Z",
+      "observed_bps": 391.37,
+      "kept_bps": 60.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:30:41Z",
+      "observed_bps": 391.93,
+      "kept_bps": 61.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T06:45:41Z",
+      "observed_bps": 391.65,
+      "kept_bps": 58.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:00:41Z",
+      "observed_bps": 392.58,
+      "kept_bps": 59.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:15:41Z",
+      "observed_bps": 394.5,
+      "kept_bps": 59.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:30:41Z",
+      "observed_bps": 394.44,
+      "kept_bps": 59.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T07:45:41Z",
+      "observed_bps": 389.49,
+      "kept_bps": 54.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:00:41Z",
+      "observed_bps": 394.56,
+      "kept_bps": 59.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:15:41Z",
+      "observed_bps": 394.14,
+      "kept_bps": 58.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:30:41Z",
+      "observed_bps": 393.7,
+      "kept_bps": 58.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T08:45:41Z",
+      "observed_bps": 393.55,
+      "kept_bps": 58.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:00:41Z",
+      "observed_bps": 392.63,
+      "kept_bps": 57.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:15:41Z",
+      "observed_bps": 393.65,
+      "kept_bps": 58.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:30:41Z",
+      "observed_bps": 395.05,
+      "kept_bps": 59.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T09:45:41Z",
+      "observed_bps": 396.02,
+      "kept_bps": 60.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:00:41Z",
+      "observed_bps": 396.84,
+      "kept_bps": 60.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:15:41Z",
+      "observed_bps": 395.38,
+      "kept_bps": 59.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:30:41Z",
+      "observed_bps": 394.18,
+      "kept_bps": 58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T10:45:41Z",
+      "observed_bps": 394.54,
+      "kept_bps": 58.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:00:41Z",
+      "observed_bps": 394.74,
+      "kept_bps": 58.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:15:41Z",
+      "observed_bps": 407.99,
+      "kept_bps": 50.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:30:41Z",
+      "observed_bps": 408.81,
+      "kept_bps": 51.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T11:45:41Z",
+      "observed_bps": 409.82,
+      "kept_bps": 52.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:00:41Z",
+      "observed_bps": 406.64,
+      "kept_bps": 49.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:15:41Z",
+      "observed_bps": 411.52,
+      "kept_bps": 54.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:30:41Z",
+      "observed_bps": 412.64,
+      "kept_bps": 55.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T12:45:41Z",
+      "observed_bps": 412.21,
+      "kept_bps": 54.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:00:41Z",
+      "observed_bps": 412.12,
+      "kept_bps": 54.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:15:41Z",
+      "observed_bps": 412,
+      "kept_bps": 54.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:30:41Z",
+      "observed_bps": 411.25,
+      "kept_bps": 54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T13:45:41Z",
+      "observed_bps": 412.06,
+      "kept_bps": 54.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:00:41Z",
+      "observed_bps": 412.23,
+      "kept_bps": 54.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:15:41Z",
+      "observed_bps": 412.6,
+      "kept_bps": 55.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:30:41Z",
+      "observed_bps": 413.17,
+      "kept_bps": 55.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T14:45:41Z",
+      "observed_bps": 413.11,
+      "kept_bps": 55.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:00:41Z",
+      "observed_bps": 412.51,
+      "kept_bps": 55.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:15:41Z",
+      "observed_bps": 418.71,
+      "kept_bps": 60.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:30:41Z",
+      "observed_bps": 417.31,
+      "kept_bps": 57.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T15:45:41Z",
+      "observed_bps": 416.98,
+      "kept_bps": 57.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:00:41Z",
+      "observed_bps": 410.4,
+      "kept_bps": 51.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:15:41Z",
+      "observed_bps": 414.38,
+      "kept_bps": 55.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:30:41Z",
+      "observed_bps": 413.2,
+      "kept_bps": 53.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T16:45:41Z",
+      "observed_bps": 413.64,
+      "kept_bps": 54.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:00:41Z",
+      "observed_bps": 413.11,
+      "kept_bps": 53.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:15:41Z",
+      "observed_bps": 411.89,
+      "kept_bps": 52.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:30:41Z",
+      "observed_bps": 410.71,
+      "kept_bps": 51.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T17:45:41Z",
+      "observed_bps": 410.62,
+      "kept_bps": 51.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:00:41Z",
+      "observed_bps": 410.23,
+      "kept_bps": 51.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:15:41Z",
+      "observed_bps": 409.79,
+      "kept_bps": 50.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:30:41Z",
+      "observed_bps": 409.36,
+      "kept_bps": 50.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T18:45:41Z",
+      "observed_bps": 408.6,
+      "kept_bps": 49.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:00:41Z",
+      "observed_bps": 409.58,
+      "kept_bps": 50.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:15:41Z",
+      "observed_bps": 411.05,
+      "kept_bps": 51.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:30:41Z",
+      "observed_bps": 408.15,
+      "kept_bps": 49.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T19:45:41Z",
+      "observed_bps": 409.39,
+      "kept_bps": 50.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:00:41Z",
+      "observed_bps": 409.58,
+      "kept_bps": 50.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:15:41Z",
+      "observed_bps": 410.11,
+      "kept_bps": 50.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:30:41Z",
+      "observed_bps": 411.99,
+      "kept_bps": 52.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T20:45:41Z",
+      "observed_bps": 408.85,
+      "kept_bps": 49.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:00:41Z",
+      "observed_bps": 411.3,
+      "kept_bps": 52.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:15:41Z",
+      "observed_bps": 410.8,
+      "kept_bps": 51.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:30:41Z",
+      "observed_bps": 409.5,
+      "kept_bps": 50.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T21:45:41Z",
+      "observed_bps": 409.97,
+      "kept_bps": 50.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:00:41Z",
+      "observed_bps": 409.98,
+      "kept_bps": 50.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:15:41Z",
+      "observed_bps": 410.4,
+      "kept_bps": 51.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:30:41Z",
+      "observed_bps": 410.97,
+      "kept_bps": 51.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T22:45:41Z",
+      "observed_bps": 411.22,
+      "kept_bps": 51.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:00:41Z",
+      "observed_bps": 411.95,
+      "kept_bps": 52.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:15:41Z",
+      "observed_bps": 412.96,
+      "kept_bps": 53.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:30:41Z",
+      "observed_bps": 412.34,
+      "kept_bps": 53.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-15T23:45:41Z",
+      "observed_bps": 412.4,
+      "kept_bps": 53.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:00:41Z",
+      "observed_bps": 414.12,
+      "kept_bps": 54.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:15:41Z",
+      "observed_bps": 415.69,
+      "kept_bps": 56.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:30:41Z",
+      "observed_bps": 416.32,
+      "kept_bps": 56.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T00:45:41Z",
+      "observed_bps": 415.72,
+      "kept_bps": 56.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:00:41Z",
+      "observed_bps": 415.95,
+      "kept_bps": 56.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:15:41Z",
+      "observed_bps": 415.23,
+      "kept_bps": 55.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:30:41Z",
+      "observed_bps": 416.54,
+      "kept_bps": 57.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T01:45:41Z",
+      "observed_bps": 419.74,
+      "kept_bps": 60.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:00:41Z",
+      "observed_bps": 418.96,
+      "kept_bps": 59.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:15:41Z",
+      "observed_bps": 425.37,
+      "kept_bps": 59.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:30:41Z",
+      "observed_bps": 425.99,
+      "kept_bps": 59.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T02:45:41Z",
+      "observed_bps": 420.03,
+      "kept_bps": 53.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:00:41Z",
+      "observed_bps": 425.85,
+      "kept_bps": 59.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:15:41Z",
+      "observed_bps": 419.46,
+      "kept_bps": 53.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:30:41Z",
+      "observed_bps": 425.93,
+      "kept_bps": 59.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T03:45:41Z",
+      "observed_bps": 425.94,
+      "kept_bps": 59.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:00:41Z",
+      "observed_bps": 425.88,
+      "kept_bps": 59.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:15:41Z",
+      "observed_bps": 425.82,
+      "kept_bps": 59.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:30:41Z",
+      "observed_bps": 425.81,
+      "kept_bps": 59.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T04:45:41Z",
+      "observed_bps": 418.95,
+      "kept_bps": 52.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:00:41Z",
+      "observed_bps": 425.92,
+      "kept_bps": 59.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:15:41Z",
+      "observed_bps": 426.32,
+      "kept_bps": 59.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:30:41Z",
+      "observed_bps": 425.82,
+      "kept_bps": 59.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T05:45:41Z",
+      "observed_bps": 425.55,
+      "kept_bps": 59.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:00:41Z",
+      "observed_bps": 424.82,
+      "kept_bps": 58.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:15:41Z",
+      "observed_bps": 424.18,
+      "kept_bps": 57.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:30:41Z",
+      "observed_bps": 418.46,
+      "kept_bps": 52.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T06:45:41Z",
+      "observed_bps": 424.77,
+      "kept_bps": 58.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:00:41Z",
+      "observed_bps": 425.34,
+      "kept_bps": 58.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:15:41Z",
+      "observed_bps": 426.04,
+      "kept_bps": 59.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:30:41Z",
+      "observed_bps": 426.95,
+      "kept_bps": 60.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T07:45:41Z",
+      "observed_bps": 421.88,
+      "kept_bps": 53.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:00:41Z",
+      "observed_bps": 422.84,
+      "kept_bps": 54.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:15:41Z",
+      "observed_bps": 429.21,
+      "kept_bps": 56.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:30:41Z",
+      "observed_bps": 432.93,
+      "kept_bps": 58.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T08:45:41Z",
+      "observed_bps": 432.62,
+      "kept_bps": 57.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:00:41Z",
+      "observed_bps": 432.72,
+      "kept_bps": 58.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:15:41Z",
+      "observed_bps": 432.2,
+      "kept_bps": 57.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:30:41Z",
+      "observed_bps": 432.72,
+      "kept_bps": 58.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T09:45:41Z",
+      "observed_bps": 432.29,
+      "kept_bps": 57.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:00:41Z",
+      "observed_bps": 431.89,
+      "kept_bps": 57.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:15:41Z",
+      "observed_bps": 430.34,
+      "kept_bps": 55.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:30:41Z",
+      "observed_bps": 430.87,
+      "kept_bps": 56.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T10:45:41Z",
+      "observed_bps": 431.32,
+      "kept_bps": 56.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:00:41Z",
+      "observed_bps": 432.95,
+      "kept_bps": 58.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:15:41Z",
+      "observed_bps": 451.17,
+      "kept_bps": 44.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:30:41Z",
+      "observed_bps": 453.09,
+      "kept_bps": 46.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T11:45:41Z",
+      "observed_bps": 454.3,
+      "kept_bps": 47.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:00:41Z",
+      "observed_bps": 454.26,
+      "kept_bps": 47.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:15:41Z",
+      "observed_bps": 454.76,
+      "kept_bps": 47.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:30:41Z",
+      "observed_bps": 449.86,
+      "kept_bps": 43.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T12:45:41Z",
+      "observed_bps": 455.64,
+      "kept_bps": 48.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:00:41Z",
+      "observed_bps": 455.86,
+      "kept_bps": 48.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:15:41Z",
+      "observed_bps": 457.69,
+      "kept_bps": 50.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:30:41Z",
+      "observed_bps": 456.83,
+      "kept_bps": 49.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T13:45:41Z",
+      "observed_bps": 458.89,
+      "kept_bps": 51.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:00:41Z",
+      "observed_bps": 457.98,
+      "kept_bps": 50.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:15:41Z",
+      "observed_bps": 458.61,
+      "kept_bps": 51.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:30:41Z",
+      "observed_bps": 457.48,
+      "kept_bps": 50.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T14:45:41Z",
+      "observed_bps": 455.91,
+      "kept_bps": 48.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:00:41Z",
+      "observed_bps": 455.49,
+      "kept_bps": 48.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:15:41Z",
+      "observed_bps": 465.54,
+      "kept_bps": 58.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:30:41Z",
+      "observed_bps": 468.25,
+      "kept_bps": 60.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T15:45:41Z",
+      "observed_bps": 469.39,
+      "kept_bps": 59.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:00:41Z",
+      "observed_bps": 470.94,
+      "kept_bps": 60.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:15:41Z",
+      "observed_bps": 473.35,
+      "kept_bps": 58.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:30:41Z",
+      "observed_bps": 474.26,
+      "kept_bps": 59.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T16:45:41Z",
+      "observed_bps": 476.62,
+      "kept_bps": 60.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:00:41Z",
+      "observed_bps": 477.51,
+      "kept_bps": 59.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:15:41Z",
+      "observed_bps": 476.66,
+      "kept_bps": 58.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:30:41Z",
+      "observed_bps": 473.85,
+      "kept_bps": 56.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T17:45:41Z",
+      "observed_bps": 475.48,
+      "kept_bps": 57.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:00:41Z",
+      "observed_bps": 474.46,
+      "kept_bps": 56.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:15:41Z",
+      "observed_bps": 475.16,
+      "kept_bps": 57.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:30:41Z",
+      "observed_bps": 475.05,
+      "kept_bps": 57.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T18:45:41Z",
+      "observed_bps": 474.54,
+      "kept_bps": 56.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:00:41Z",
+      "observed_bps": 473.06,
+      "kept_bps": 55.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:15:41Z",
+      "observed_bps": 476.95,
+      "kept_bps": 59.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:30:41Z",
+      "observed_bps": 477.59,
+      "kept_bps": 59.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T19:45:41Z",
+      "observed_bps": 477.77,
+      "kept_bps": 59.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:00:41Z",
+      "observed_bps": 477.99,
+      "kept_bps": 60.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:15:41Z",
+      "observed_bps": 478.55,
+      "kept_bps": 60.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:30:41Z",
+      "observed_bps": 478.38,
+      "kept_bps": 60.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T20:45:41Z",
+      "observed_bps": 477.98,
+      "kept_bps": 60.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:00:41Z",
+      "observed_bps": 478.07,
+      "kept_bps": 60.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:15:41Z",
+      "observed_bps": 478.97,
+      "kept_bps": 60.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:30:41Z",
+      "observed_bps": 478.56,
+      "kept_bps": 60.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T21:45:41Z",
+      "observed_bps": 479.03,
+      "kept_bps": 61.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:00:41Z",
+      "observed_bps": 479.04,
+      "kept_bps": 61.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:15:41Z",
+      "observed_bps": 479.26,
+      "kept_bps": 60,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:30:41Z",
+      "observed_bps": 479.15,
+      "kept_bps": 59.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T22:45:41Z",
+      "observed_bps": 479.06,
+      "kept_bps": 59.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:00:41Z",
+      "observed_bps": 473.86,
+      "kept_bps": 54.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:15:41Z",
+      "observed_bps": 473.95,
+      "kept_bps": 54.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:30:41Z",
+      "observed_bps": 478.03,
+      "kept_bps": 58.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-16T23:45:41Z",
+      "observed_bps": 478.21,
+      "kept_bps": 58.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:00:41Z",
+      "observed_bps": 478.14,
+      "kept_bps": 58.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:15:41Z",
+      "observed_bps": 476.88,
+      "kept_bps": 57.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:30:41Z",
+      "observed_bps": 478.19,
+      "kept_bps": 58.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T00:45:41Z",
+      "observed_bps": 478.61,
+      "kept_bps": 59.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:00:41Z",
+      "observed_bps": 478.49,
+      "kept_bps": 59.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:15:41Z",
+      "observed_bps": 478.81,
+      "kept_bps": 59.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:30:41Z",
+      "observed_bps": 477.31,
+      "kept_bps": 58.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T01:45:41Z",
+      "observed_bps": 466.73,
+      "kept_bps": 47.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:00:41Z",
+      "observed_bps": 474.62,
+      "kept_bps": 55.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:15:41Z",
+      "observed_bps": 471.35,
+      "kept_bps": 52.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:30:41Z",
+      "observed_bps": 470.35,
+      "kept_bps": 51.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T02:45:41Z",
+      "observed_bps": 469.48,
+      "kept_bps": 50.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:00:41Z",
+      "observed_bps": 464.15,
+      "kept_bps": 45.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:15:41Z",
+      "observed_bps": 465.05,
+      "kept_bps": 46.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:30:41Z",
+      "observed_bps": 470.95,
+      "kept_bps": 52.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T03:45:41Z",
+      "observed_bps": 472.2,
+      "kept_bps": 53.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:00:41Z",
+      "observed_bps": 470.92,
+      "kept_bps": 51.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:15:41Z",
+      "observed_bps": 469.72,
+      "kept_bps": 50.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:30:41Z",
+      "observed_bps": 471.4,
+      "kept_bps": 52.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T04:45:41Z",
+      "observed_bps": 471.32,
+      "kept_bps": 52.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:00:41Z",
+      "observed_bps": 470.43,
+      "kept_bps": 51.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:15:41Z",
+      "observed_bps": 471.63,
+      "kept_bps": 52.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:30:41Z",
+      "observed_bps": 470.83,
+      "kept_bps": 51.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T05:45:41Z",
+      "observed_bps": 464.08,
+      "kept_bps": 45.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:00:41Z",
+      "observed_bps": 472.1,
+      "kept_bps": 53.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:15:41Z",
+      "observed_bps": 470.98,
+      "kept_bps": 52.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:30:41Z",
+      "observed_bps": 464.45,
+      "kept_bps": 45.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T06:45:41Z",
+      "observed_bps": 470.75,
+      "kept_bps": 51.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:00:41Z",
+      "observed_bps": 472.75,
+      "kept_bps": 53.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:15:41Z",
+      "observed_bps": 464.91,
+      "kept_bps": 46.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:30:41Z",
+      "observed_bps": 470.7,
+      "kept_bps": 51.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T07:45:41Z",
+      "observed_bps": 470.88,
+      "kept_bps": 51.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:00:41Z",
+      "observed_bps": 467.18,
+      "kept_bps": 48.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:15:41Z",
+      "observed_bps": 476,
+      "kept_bps": 56.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:30:41Z",
+      "observed_bps": 473.61,
+      "kept_bps": 54.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T08:45:41Z",
+      "observed_bps": 466.86,
+      "kept_bps": 48.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:00:41Z",
+      "observed_bps": 464.09,
+      "kept_bps": 45.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:15:41Z",
+      "observed_bps": 464.39,
+      "kept_bps": 45.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:30:41Z",
+      "observed_bps": 457.36,
+      "kept_bps": 38.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T09:45:41Z",
+      "observed_bps": 464.05,
+      "kept_bps": 45.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:00:41Z",
+      "observed_bps": 463.07,
+      "kept_bps": 44.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:15:41Z",
+      "observed_bps": 462.55,
+      "kept_bps": 43.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:30:41Z",
+      "observed_bps": 463.34,
+      "kept_bps": 44.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T10:45:41Z",
+      "observed_bps": 463.22,
+      "kept_bps": 44.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:00:41Z",
+      "observed_bps": 462.56,
+      "kept_bps": 43.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:15:41Z",
+      "observed_bps": 462.84,
+      "kept_bps": 44.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:30:41Z",
+      "observed_bps": 462.74,
+      "kept_bps": 44.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T11:45:41Z",
+      "observed_bps": 462.82,
+      "kept_bps": 44.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:00:41Z",
+      "observed_bps": 462.78,
+      "kept_bps": 44.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:15:41Z",
+      "observed_bps": 472.75,
+      "kept_bps": 53.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:30:41Z",
+      "observed_bps": 475.37,
+      "kept_bps": 56.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T12:45:41Z",
+      "observed_bps": 475.23,
+      "kept_bps": 56.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:00:41Z",
+      "observed_bps": 475.99,
+      "kept_bps": 56.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:15:41Z",
+      "observed_bps": 469.62,
+      "kept_bps": 50.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:30:41Z",
+      "observed_bps": 467.34,
+      "kept_bps": 48.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T13:45:41Z",
+      "observed_bps": 468.39,
+      "kept_bps": 49.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:00:41Z",
+      "observed_bps": 473.01,
+      "kept_bps": 54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:15:41Z",
+      "observed_bps": 474.24,
+      "kept_bps": 55.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:30:41Z",
+      "observed_bps": 476.01,
+      "kept_bps": 56.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T14:45:41Z",
+      "observed_bps": 476.15,
+      "kept_bps": 57.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:00:41Z",
+      "observed_bps": 476.23,
+      "kept_bps": 57.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:15:41Z",
+      "observed_bps": 465.33,
+      "kept_bps": 46.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:30:41Z",
+      "observed_bps": 470.57,
+      "kept_bps": 51.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T15:45:41Z",
+      "observed_bps": 469.27,
+      "kept_bps": 50.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:00:41Z",
+      "observed_bps": 469.63,
+      "kept_bps": 50.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:15:41Z",
+      "observed_bps": 469.5,
+      "kept_bps": 50.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:30:41Z",
+      "observed_bps": 463.36,
+      "kept_bps": 44.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T16:45:41Z",
+      "observed_bps": 463,
+      "kept_bps": 44.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:00:41Z",
+      "observed_bps": 463.82,
+      "kept_bps": 45.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:15:41Z",
+      "observed_bps": 463.16,
+      "kept_bps": 44.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:30:41Z",
+      "observed_bps": 464.42,
+      "kept_bps": 45.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T17:45:41Z",
+      "observed_bps": 464.89,
+      "kept_bps": 46.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:00:41Z",
+      "observed_bps": 464.7,
+      "kept_bps": 46.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:15:41Z",
+      "observed_bps": 464.33,
+      "kept_bps": 45.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:30:41Z",
+      "observed_bps": 463.92,
+      "kept_bps": 45.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T18:45:41Z",
+      "observed_bps": 464.04,
+      "kept_bps": 45.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:00:41Z",
+      "observed_bps": 463.08,
+      "kept_bps": 44.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:15:41Z",
+      "observed_bps": 461.82,
+      "kept_bps": 43.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:30:41Z",
+      "observed_bps": 461.95,
+      "kept_bps": 43.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T19:45:41Z",
+      "observed_bps": 461.58,
+      "kept_bps": 43.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:00:41Z",
+      "observed_bps": 460.08,
+      "kept_bps": 41.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:15:41Z",
+      "observed_bps": 459.66,
+      "kept_bps": 41.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:30:41Z",
+      "observed_bps": 458.82,
+      "kept_bps": 40.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T20:45:41Z",
+      "observed_bps": 459.1,
+      "kept_bps": 40.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:00:41Z",
+      "observed_bps": 458.72,
+      "kept_bps": 40.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:15:41Z",
+      "observed_bps": 459.17,
+      "kept_bps": 40.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:30:41Z",
+      "observed_bps": 459.63,
+      "kept_bps": 41.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T21:45:41Z",
+      "observed_bps": 460.74,
+      "kept_bps": 42.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:00:41Z",
+      "observed_bps": 461.68,
+      "kept_bps": 43.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:15:41Z",
+      "observed_bps": 463.02,
+      "kept_bps": 44.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:30:41Z",
+      "observed_bps": 464,
+      "kept_bps": 45.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T22:45:41Z",
+      "observed_bps": 464.7,
+      "kept_bps": 46.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:00:41Z",
+      "observed_bps": 464.95,
+      "kept_bps": 46.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:15:41Z",
+      "observed_bps": 464.56,
+      "kept_bps": 45.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:30:41Z",
+      "observed_bps": 465.29,
+      "kept_bps": 46.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-17T23:45:41Z",
+      "observed_bps": 464.58,
+      "kept_bps": 45.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:00:41Z",
+      "observed_bps": 465.22,
+      "kept_bps": 46.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:15:41Z",
+      "observed_bps": 464.89,
+      "kept_bps": 46.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:30:41Z",
+      "observed_bps": 466.65,
+      "kept_bps": 47.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T00:45:41Z",
+      "observed_bps": 466.87,
+      "kept_bps": 48.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:00:41Z",
+      "observed_bps": 467.13,
+      "kept_bps": 48.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:15:41Z",
+      "observed_bps": 465.1,
+      "kept_bps": 46.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:30:41Z",
+      "observed_bps": 464.86,
+      "kept_bps": 46.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T01:45:41Z",
+      "observed_bps": 464.46,
+      "kept_bps": 45.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:00:41Z",
+      "observed_bps": 465.14,
+      "kept_bps": 46.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:15:41Z",
+      "observed_bps": 465.28,
+      "kept_bps": 46.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:30:41Z",
+      "observed_bps": 464.96,
+      "kept_bps": 46.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T02:45:41Z",
+      "observed_bps": 464.92,
+      "kept_bps": 46.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:00:41Z",
+      "observed_bps": 464.87,
+      "kept_bps": 46.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:15:41Z",
+      "observed_bps": 465.38,
+      "kept_bps": 46.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:30:41Z",
+      "observed_bps": 465.64,
+      "kept_bps": 46.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T03:45:41Z",
+      "observed_bps": 463.81,
+      "kept_bps": 45.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:00:41Z",
+      "observed_bps": 462.87,
+      "kept_bps": 44.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:15:41Z",
+      "observed_bps": 462.88,
+      "kept_bps": 44.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:30:41Z",
+      "observed_bps": 462.91,
+      "kept_bps": 44.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T04:45:41Z",
+      "observed_bps": 463.08,
+      "kept_bps": 44.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:00:41Z",
+      "observed_bps": 461.86,
+      "kept_bps": 43.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:15:41Z",
+      "observed_bps": 462.06,
+      "kept_bps": 43.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:30:41Z",
+      "observed_bps": 462.12,
+      "kept_bps": 43.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T05:45:41Z",
+      "observed_bps": 462.02,
+      "kept_bps": 43.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:00:41Z",
+      "observed_bps": 461.87,
+      "kept_bps": 43.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:15:41Z",
+      "observed_bps": 458.38,
+      "kept_bps": 39.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:30:41Z",
+      "observed_bps": 455.9,
+      "kept_bps": 37.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T06:45:41Z",
+      "observed_bps": 454.5,
+      "kept_bps": 36.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:00:41Z",
+      "observed_bps": 455.48,
+      "kept_bps": 37.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:15:41Z",
+      "observed_bps": 454.63,
+      "kept_bps": 36.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:30:41Z",
+      "observed_bps": 453.75,
+      "kept_bps": 35.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T07:45:41Z",
+      "observed_bps": 458.22,
+      "kept_bps": 39.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:00:41Z",
+      "observed_bps": 457.09,
+      "kept_bps": 38.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:15:41Z",
+      "observed_bps": 457.51,
+      "kept_bps": 39.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:30:41Z",
+      "observed_bps": 457.27,
+      "kept_bps": 38.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T08:45:41Z",
+      "observed_bps": 457.99,
+      "kept_bps": 39.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:00:41Z",
+      "observed_bps": 458.31,
+      "kept_bps": 39.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:15:41Z",
+      "observed_bps": 459.17,
+      "kept_bps": 40.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:30:41Z",
+      "observed_bps": 458.97,
+      "kept_bps": 40.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T09:45:41Z",
+      "observed_bps": 459.2,
+      "kept_bps": 40.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:00:41Z",
+      "observed_bps": 457.92,
+      "kept_bps": 39.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:15:41Z",
+      "observed_bps": 456.56,
+      "kept_bps": 38.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:30:41Z",
+      "observed_bps": 457.81,
+      "kept_bps": 39.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T10:45:41Z",
+      "observed_bps": 457.5,
+      "kept_bps": 39.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:00:41Z",
+      "observed_bps": 455.94,
+      "kept_bps": 37.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:15:41Z",
+      "observed_bps": 453.24,
+      "kept_bps": 35.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:30:41Z",
+      "observed_bps": 450.73,
+      "kept_bps": 32.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T11:45:41Z",
+      "observed_bps": 450.53,
+      "kept_bps": 32.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:00:41Z",
+      "observed_bps": 451,
+      "kept_bps": 32.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:15:41Z",
+      "observed_bps": 451.95,
+      "kept_bps": 33.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:30:41Z",
+      "observed_bps": 451.16,
+      "kept_bps": 33.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T12:45:41Z",
+      "observed_bps": 449.19,
+      "kept_bps": 31.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:00:41Z",
+      "observed_bps": 449.86,
+      "kept_bps": 31.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:15:41Z",
+      "observed_bps": 448.58,
+      "kept_bps": 30.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:30:41Z",
+      "observed_bps": 448.34,
+      "kept_bps": 30.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T13:45:41Z",
+      "observed_bps": 448.76,
+      "kept_bps": 30.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:00:41Z",
+      "observed_bps": 448.37,
+      "kept_bps": 30.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:15:41Z",
+      "observed_bps": 452.22,
+      "kept_bps": 34.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:30:41Z",
+      "observed_bps": 451.54,
+      "kept_bps": 33.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T14:45:41Z",
+      "observed_bps": 463.44,
+      "kept_bps": 44.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:00:41Z",
+      "observed_bps": 463.85,
+      "kept_bps": 45.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:15:41Z",
+      "observed_bps": 459.16,
+      "kept_bps": 40.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:30:41Z",
+      "observed_bps": 459.64,
+      "kept_bps": 41.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T15:45:41Z",
+      "observed_bps": 460.28,
+      "kept_bps": 41.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:00:41Z",
+      "observed_bps": 459.88,
+      "kept_bps": 41.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:15:41Z",
+      "observed_bps": 450.79,
+      "kept_bps": 32.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:30:41Z",
+      "observed_bps": 450.85,
+      "kept_bps": 32.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T16:45:41Z",
+      "observed_bps": 450.31,
+      "kept_bps": 32.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:00:41Z",
+      "observed_bps": 449.18,
+      "kept_bps": 31.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:15:41Z",
+      "observed_bps": 449.43,
+      "kept_bps": 31.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:30:41Z",
+      "observed_bps": 448.97,
+      "kept_bps": 30.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T17:45:41Z",
+      "observed_bps": 449.17,
+      "kept_bps": 31.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:00:41Z",
+      "observed_bps": 449.28,
+      "kept_bps": 31.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:15:41Z",
+      "observed_bps": 448.76,
+      "kept_bps": 30.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:30:41Z",
+      "observed_bps": 448.66,
+      "kept_bps": 30.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T18:45:41Z",
+      "observed_bps": 448.48,
+      "kept_bps": 30.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:00:41Z",
+      "observed_bps": 448.53,
+      "kept_bps": 30.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:15:41Z",
+      "observed_bps": 448.54,
+      "kept_bps": 30.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:30:41Z",
+      "observed_bps": 448.26,
+      "kept_bps": 30.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T19:45:41Z",
+      "observed_bps": 447.49,
+      "kept_bps": 29.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:00:41Z",
+      "observed_bps": 449.97,
+      "kept_bps": 31.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:15:41Z",
+      "observed_bps": 449.36,
+      "kept_bps": 31.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:30:41Z",
+      "observed_bps": 450.04,
+      "kept_bps": 31.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T20:45:41Z",
+      "observed_bps": 449.14,
+      "kept_bps": 31.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-18T21:00:41Z",
+      "observed_bps": 450.82,
+      "kept_bps": 32.7,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:15:41Z",
+      "observed_bps": 451.14,
+      "kept_bps": 33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:30:41Z",
+      "observed_bps": 451.02,
+      "kept_bps": 32.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T21:45:41Z",
+      "observed_bps": 450.73,
+      "kept_bps": 32.61,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:00:41Z",
+      "observed_bps": 450.97,
+      "kept_bps": 32.84,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:15:41Z",
+      "observed_bps": 451.6,
+      "kept_bps": 33.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:30:41Z",
+      "observed_bps": 451.64,
+      "kept_bps": 33.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T22:45:41Z",
+      "observed_bps": 451.69,
+      "kept_bps": 33.53,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:00:41Z",
+      "observed_bps": 451.69,
+      "kept_bps": 33.53,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:15:41Z",
+      "observed_bps": 451.76,
+      "kept_bps": 33.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:30:41Z",
+      "observed_bps": 452.19,
+      "kept_bps": 34.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-18T23:45:41Z",
+      "observed_bps": 452.27,
+      "kept_bps": 34.08,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:00:41Z",
+      "observed_bps": 451.5,
+      "kept_bps": 33.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:15:41Z",
+      "observed_bps": 452.12,
+      "kept_bps": 33.94,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:30:41Z",
+      "observed_bps": 451.69,
+      "kept_bps": 33.53,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T00:45:41Z",
+      "observed_bps": 452.08,
+      "kept_bps": 33.9,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:00:41Z",
+      "observed_bps": 451.9,
+      "kept_bps": 33.73,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:15:41Z",
+      "observed_bps": 452.55,
+      "kept_bps": 34.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:30:41Z",
+      "observed_bps": 452.66,
+      "kept_bps": 34.46,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T01:45:41Z",
+      "observed_bps": 452.53,
+      "kept_bps": 34.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:00:41Z",
+      "observed_bps": 452.55,
+      "kept_bps": 34.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:15:41Z",
+      "observed_bps": 449.56,
+      "kept_bps": 31.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:30:41Z",
+      "observed_bps": 453.19,
+      "kept_bps": 34.97,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T02:45:41Z",
+      "observed_bps": 452.93,
+      "kept_bps": 34.73,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:00:41Z",
+      "observed_bps": 452.74,
+      "kept_bps": 34.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:15:41Z",
+      "observed_bps": 452.53,
+      "kept_bps": 34.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:30:41Z",
+      "observed_bps": 452.46,
+      "kept_bps": 34.27,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T03:45:41Z",
+      "observed_bps": 452.6,
+      "kept_bps": 34.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:00:41Z",
+      "observed_bps": 452.27,
+      "kept_bps": 34.08,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:15:41Z",
+      "observed_bps": 451.56,
+      "kept_bps": 33.41,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:30:41Z",
+      "observed_bps": 452.54,
+      "kept_bps": 34.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T04:45:41Z",
+      "observed_bps": 452.53,
+      "kept_bps": 34.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:00:41Z",
+      "observed_bps": 449.29,
+      "kept_bps": 31.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:15:41Z",
+      "observed_bps": 449.16,
+      "kept_bps": 31.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:30:41Z",
+      "observed_bps": 449.1,
+      "kept_bps": 31.04,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T05:45:41Z",
+      "observed_bps": 449.15,
+      "kept_bps": 31.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:00:41Z",
+      "observed_bps": 452.4,
+      "kept_bps": 34.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:15:41Z",
+      "observed_bps": 452.5,
+      "kept_bps": 34.31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:30:41Z",
+      "observed_bps": 452.6,
+      "kept_bps": 34.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T06:45:41Z",
+      "observed_bps": 452.32,
+      "kept_bps": 34.13,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:00:41Z",
+      "observed_bps": 448.68,
+      "kept_bps": 30.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:15:41Z",
+      "observed_bps": 451.83,
+      "kept_bps": 33.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:30:41Z",
+      "observed_bps": 451.8,
+      "kept_bps": 33.63,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T07:45:41Z",
+      "observed_bps": 451.58,
+      "kept_bps": 33.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:00:41Z",
+      "observed_bps": 447.99,
+      "kept_bps": 29.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:15:41Z",
+      "observed_bps": 448.02,
+      "kept_bps": 30.01,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:30:41Z",
+      "observed_bps": 450.81,
+      "kept_bps": 32.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T08:45:41Z",
+      "observed_bps": 448,
+      "kept_bps": 29.99,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:00:41Z",
+      "observed_bps": 448.46,
+      "kept_bps": 30.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:15:41Z",
+      "observed_bps": 450.56,
+      "kept_bps": 32.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:30:41Z",
+      "observed_bps": 451.17,
+      "kept_bps": 33.03,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T09:45:41Z",
+      "observed_bps": 450.4,
+      "kept_bps": 32.29,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:00:41Z",
+      "observed_bps": 448.47,
+      "kept_bps": 30.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:15:41Z",
+      "observed_bps": 448.65,
+      "kept_bps": 30.61,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:30:41Z",
+      "observed_bps": 448.38,
+      "kept_bps": 30.35,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T10:45:41Z",
+      "observed_bps": 448.27,
+      "kept_bps": 30.25,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:00:41Z",
+      "observed_bps": 448.63,
+      "kept_bps": 30.59,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:15:41Z",
+      "observed_bps": 448.2,
+      "kept_bps": 30.18,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:30:41Z",
+      "observed_bps": 451.8,
+      "kept_bps": 33.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T11:45:41Z",
+      "observed_bps": 448.51,
+      "kept_bps": 30.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:00:41Z",
+      "observed_bps": 451.45,
+      "kept_bps": 33.3,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:15:41Z",
+      "observed_bps": 448.47,
+      "kept_bps": 30.44,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:30:41Z",
+      "observed_bps": 451.22,
+      "kept_bps": 33.08,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T12:45:41Z",
+      "observed_bps": 448.44,
+      "kept_bps": 30.41,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:00:41Z",
+      "observed_bps": 451.05,
+      "kept_bps": 32.92,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:15:41Z",
+      "observed_bps": 450.84,
+      "kept_bps": 32.72,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:30:41Z",
+      "observed_bps": 448.31,
+      "kept_bps": 30.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T13:45:41Z",
+      "observed_bps": 447.98,
+      "kept_bps": 29.97,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:00:41Z",
+      "observed_bps": 450.53,
+      "kept_bps": 32.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:15:41Z",
+      "observed_bps": 451.11,
+      "kept_bps": 32.97,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:30:41Z",
+      "observed_bps": 448.57,
+      "kept_bps": 30.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T14:45:41Z",
+      "observed_bps": 451.04,
+      "kept_bps": 32.9,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:00:41Z",
+      "observed_bps": 448.63,
+      "kept_bps": 30.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:15:41Z",
+      "observed_bps": 451.01,
+      "kept_bps": 32.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:30:41Z",
+      "observed_bps": 449.45,
+      "kept_bps": 31.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T15:45:41Z",
+      "observed_bps": 452.32,
+      "kept_bps": 34.13,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:00:41Z",
+      "observed_bps": 449.48,
+      "kept_bps": 31.41,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:15:41Z",
+      "observed_bps": 449.5,
+      "kept_bps": 31.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:30:41Z",
+      "observed_bps": 449.64,
+      "kept_bps": 31.56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T16:45:41Z",
+      "observed_bps": 449.38,
+      "kept_bps": 31.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:00:41Z",
+      "observed_bps": 449.7,
+      "kept_bps": 31.62,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:15:41Z",
+      "observed_bps": 449.72,
+      "kept_bps": 31.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:30:41Z",
+      "observed_bps": 449.77,
+      "kept_bps": 31.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T17:45:41Z",
+      "observed_bps": 449.46,
+      "kept_bps": 31.39,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:00:41Z",
+      "observed_bps": 449.32,
+      "kept_bps": 31.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:15:41Z",
+      "observed_bps": 449.18,
+      "kept_bps": 31.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:30:41Z",
+      "observed_bps": 449.12,
+      "kept_bps": 31.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T18:45:41Z",
+      "observed_bps": 449.11,
+      "kept_bps": 31.05,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:00:41Z",
+      "observed_bps": 451.65,
+      "kept_bps": 33.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:15:41Z",
+      "observed_bps": 451.65,
+      "kept_bps": 33.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:30:41Z",
+      "observed_bps": 451.93,
+      "kept_bps": 33.76,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T19:45:41Z",
+      "observed_bps": 452.05,
+      "kept_bps": 33.88,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:00:41Z",
+      "observed_bps": 451.95,
+      "kept_bps": 33.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:15:41Z",
+      "observed_bps": 451.75,
+      "kept_bps": 33.59,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:30:41Z",
+      "observed_bps": 451.7,
+      "kept_bps": 33.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T20:45:41Z",
+      "observed_bps": 449.14,
+      "kept_bps": 31.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:00:41Z",
+      "observed_bps": 449.27,
+      "kept_bps": 31.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:15:41Z",
+      "observed_bps": 451.74,
+      "kept_bps": 33.58,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:30:41Z",
+      "observed_bps": 451.3,
+      "kept_bps": 33.15,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T21:45:41Z",
+      "observed_bps": 450.99,
+      "kept_bps": 32.86,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:00:41Z",
+      "observed_bps": 450.76,
+      "kept_bps": 32.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:15:41Z",
+      "observed_bps": 448.6,
+      "kept_bps": 30.56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:30:41Z",
+      "observed_bps": 449.12,
+      "kept_bps": 31.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T22:45:41Z",
+      "observed_bps": 451.07,
+      "kept_bps": 32.93,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:00:41Z",
+      "observed_bps": 451.35,
+      "kept_bps": 33.2,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:15:41Z",
+      "observed_bps": 451.83,
+      "kept_bps": 33.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:30:41Z",
+      "observed_bps": 449.49,
+      "kept_bps": 31.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-19T23:45:41Z",
+      "observed_bps": 449.44,
+      "kept_bps": 31.37,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:00:41Z",
+      "observed_bps": 449.32,
+      "kept_bps": 31.25,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:15:41Z",
+      "observed_bps": 451.85,
+      "kept_bps": 33.68,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:30:41Z",
+      "observed_bps": 449.56,
+      "kept_bps": 31.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T00:45:41Z",
+      "observed_bps": 452.28,
+      "kept_bps": 34.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:00:41Z",
+      "observed_bps": 449.66,
+      "kept_bps": 31.58,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:15:41Z",
+      "observed_bps": 449.56,
+      "kept_bps": 31.48,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:30:41Z",
+      "observed_bps": 449.62,
+      "kept_bps": 31.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T01:45:41Z",
+      "observed_bps": 449.52,
+      "kept_bps": 31.45,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:00:41Z",
+      "observed_bps": 452.02,
+      "kept_bps": 33.84,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:15:41Z",
+      "observed_bps": 449.56,
+      "kept_bps": 31.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:30:41Z",
+      "observed_bps": 452.24,
+      "kept_bps": 34.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T02:45:41Z",
+      "observed_bps": 449.66,
+      "kept_bps": 31.58,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:00:41Z",
+      "observed_bps": 449.45,
+      "kept_bps": 31.38,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:15:41Z",
+      "observed_bps": 452.21,
+      "kept_bps": 34.03,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:30:41Z",
+      "observed_bps": 451.87,
+      "kept_bps": 33.7,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T03:45:41Z",
+      "observed_bps": 449.35,
+      "kept_bps": 31.28,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:00:41Z",
+      "observed_bps": 449.25,
+      "kept_bps": 31.19,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:15:41Z",
+      "observed_bps": 451.93,
+      "kept_bps": 33.76,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:30:41Z",
+      "observed_bps": 449.28,
+      "kept_bps": 31.21,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T04:45:41Z",
+      "observed_bps": 451.97,
+      "kept_bps": 33.8,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:00:41Z",
+      "observed_bps": 449.13,
+      "kept_bps": 31.07,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:15:41Z",
+      "observed_bps": 452.15,
+      "kept_bps": 33.97,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:30:41Z",
+      "observed_bps": 452.32,
+      "kept_bps": 34.13,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T05:45:41Z",
+      "observed_bps": 452.4,
+      "kept_bps": 34.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:00:41Z",
+      "observed_bps": 452.12,
+      "kept_bps": 33.94,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:15:41Z",
+      "observed_bps": 452.41,
+      "kept_bps": 34.22,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:30:41Z",
+      "observed_bps": 449.1,
+      "kept_bps": 31.04,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T06:45:41Z",
+      "observed_bps": 449.15,
+      "kept_bps": 31.09,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:00:41Z",
+      "observed_bps": 451.82,
+      "kept_bps": 33.66,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:15:41Z",
+      "observed_bps": 451.85,
+      "kept_bps": 33.68,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:30:41Z",
+      "observed_bps": 451.97,
+      "kept_bps": 33.8,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T07:45:41Z",
+      "observed_bps": 451.87,
+      "kept_bps": 33.7,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:00:41Z",
+      "observed_bps": 448.94,
+      "kept_bps": 30.89,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:15:41Z",
+      "observed_bps": 448.91,
+      "kept_bps": 30.86,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:30:41Z",
+      "observed_bps": 451.85,
+      "kept_bps": 33.68,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T08:45:41Z",
+      "observed_bps": 448.79,
+      "kept_bps": 30.75,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:00:41Z",
+      "observed_bps": 448.67,
+      "kept_bps": 30.64,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:15:41Z",
+      "observed_bps": 451.86,
+      "kept_bps": 33.69,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:30:41Z",
+      "observed_bps": 451.77,
+      "kept_bps": 33.61,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T09:45:41Z",
+      "observed_bps": 448.39,
+      "kept_bps": 30.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:00:41Z",
+      "observed_bps": 448.35,
+      "kept_bps": 30.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:15:41Z",
+      "observed_bps": 451.46,
+      "kept_bps": 33.31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:30:41Z",
+      "observed_bps": 451.69,
+      "kept_bps": 33.53,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T10:45:41Z",
+      "observed_bps": 448.46,
+      "kept_bps": 30.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:00:41Z",
+      "observed_bps": 451.72,
+      "kept_bps": 33.56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:15:41Z",
+      "observed_bps": 451.51,
+      "kept_bps": 33.36,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:30:41Z",
+      "observed_bps": 451.39,
+      "kept_bps": 33.24,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T11:45:41Z",
+      "observed_bps": 451.58,
+      "kept_bps": 33.42,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:00:41Z",
+      "observed_bps": 451.7,
+      "kept_bps": 33.54,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:15:41Z",
+      "observed_bps": 451.75,
+      "kept_bps": 33.58,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:30:41Z",
+      "observed_bps": 448.43,
+      "kept_bps": 30.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T12:45:41Z",
+      "observed_bps": 448.35,
+      "kept_bps": 30.33,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:00:41Z",
+      "observed_bps": 448.53,
+      "kept_bps": 30.49,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:15:41Z",
+      "observed_bps": 451.77,
+      "kept_bps": 33.61,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:30:41Z",
+      "observed_bps": 448.76,
+      "kept_bps": 30.72,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T13:45:41Z",
+      "observed_bps": 448.82,
+      "kept_bps": 30.78,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:00:41Z",
+      "observed_bps": 448.35,
+      "kept_bps": 30.32,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:15:41Z",
+      "observed_bps": 452.18,
+      "kept_bps": 34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:30:41Z",
+      "observed_bps": 448.76,
+      "kept_bps": 30.71,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T14:45:41Z",
+      "observed_bps": 452.16,
+      "kept_bps": 33.98,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:00:41Z",
+      "observed_bps": 451.76,
+      "kept_bps": 33.6,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:15:41Z",
+      "observed_bps": 451.98,
+      "kept_bps": 33.81,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:30:41Z",
+      "observed_bps": 452.42,
+      "kept_bps": 34.23,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T15:45:41Z",
+      "observed_bps": 452.65,
+      "kept_bps": 34.46,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:00:41Z",
+      "observed_bps": 452.18,
+      "kept_bps": 34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:15:41Z",
+      "observed_bps": 452.45,
+      "kept_bps": 34.26,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:30:41Z",
+      "observed_bps": 452.24,
+      "kept_bps": 34.06,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T16:45:41Z",
+      "observed_bps": 452.36,
+      "kept_bps": 34.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:00:41Z",
+      "observed_bps": 452.38,
+      "kept_bps": 34.19,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:15:41Z",
+      "observed_bps": 452.35,
+      "kept_bps": 34.17,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:30:41Z",
+      "observed_bps": 452.32,
+      "kept_bps": 34.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T17:45:41Z",
+      "observed_bps": 449.2,
+      "kept_bps": 31.14,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:00:41Z",
+      "observed_bps": 449.38,
+      "kept_bps": 31.31,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:15:41Z",
+      "observed_bps": 452.75,
+      "kept_bps": 34.55,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:30:41Z",
+      "observed_bps": 449.18,
+      "kept_bps": 31.12,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T18:45:41Z",
+      "observed_bps": 452.35,
+      "kept_bps": 34.16,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:00:41Z",
+      "observed_bps": 449.16,
+      "kept_bps": 31.1,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:15:41Z",
+      "observed_bps": 452.25,
+      "kept_bps": 34.07,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:30:41Z",
+      "observed_bps": 453.33,
+      "kept_bps": 35.11,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T19:45:41Z",
+      "observed_bps": 453.93,
+      "kept_bps": 35.68,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:00:41Z",
+      "observed_bps": 453.8,
+      "kept_bps": 35.56,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:15:41Z",
+      "observed_bps": 453.58,
+      "kept_bps": 35.34,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:30:41Z",
+      "observed_bps": 453.64,
+      "kept_bps": 35.4,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T20:45:41Z",
+      "observed_bps": 453.67,
+      "kept_bps": 35.43,
+      "band_bps": 100
+    },
+    {
+      "t": "2026-12-20T21:00:41Z",
+      "observed_bps": 453.69,
+      "kept_bps": 35.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:15:41Z",
+      "observed_bps": 453.53,
+      "kept_bps": 35.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:30:41Z",
+      "observed_bps": 453.8,
+      "kept_bps": 35.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T21:45:41Z",
+      "observed_bps": 450.52,
+      "kept_bps": 32.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:00:41Z",
+      "observed_bps": 454.85,
+      "kept_bps": 36.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:15:41Z",
+      "observed_bps": 453.81,
+      "kept_bps": 35.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:30:41Z",
+      "observed_bps": 453.36,
+      "kept_bps": 35.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T22:45:41Z",
+      "observed_bps": 454.26,
+      "kept_bps": 35.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:00:41Z",
+      "observed_bps": 454.05,
+      "kept_bps": 35.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:15:41Z",
+      "observed_bps": 454.12,
+      "kept_bps": 35.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:30:41Z",
+      "observed_bps": 452.79,
+      "kept_bps": 34.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-20T23:45:41Z",
+      "observed_bps": 450.59,
+      "kept_bps": 32.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:00:41Z",
+      "observed_bps": 449.83,
+      "kept_bps": 31.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:15:41Z",
+      "observed_bps": 446.21,
+      "kept_bps": 28.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:30:41Z",
+      "observed_bps": 445.56,
+      "kept_bps": 27.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T00:45:41Z",
+      "observed_bps": 447.25,
+      "kept_bps": 29.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:00:41Z",
+      "observed_bps": 447.33,
+      "kept_bps": 29.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:15:41Z",
+      "observed_bps": 448.32,
+      "kept_bps": 30.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:30:41Z",
+      "observed_bps": 447.86,
+      "kept_bps": 29.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T01:45:41Z",
+      "observed_bps": 447.47,
+      "kept_bps": 29.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:00:41Z",
+      "observed_bps": 446.73,
+      "kept_bps": 28.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:15:41Z",
+      "observed_bps": 447.92,
+      "kept_bps": 29.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:30:41Z",
+      "observed_bps": 447.78,
+      "kept_bps": 29.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T02:45:41Z",
+      "observed_bps": 448.57,
+      "kept_bps": 30.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:00:41Z",
+      "observed_bps": 450.27,
+      "kept_bps": 32.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:15:41Z",
+      "observed_bps": 451.07,
+      "kept_bps": 32.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:30:41Z",
+      "observed_bps": 450.64,
+      "kept_bps": 32.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T03:45:41Z",
+      "observed_bps": 450.65,
+      "kept_bps": 32.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:00:41Z",
+      "observed_bps": 447.2,
+      "kept_bps": 29.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:15:41Z",
+      "observed_bps": 446.35,
+      "kept_bps": 28.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:30:41Z",
+      "observed_bps": 450.95,
+      "kept_bps": 32.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T04:45:41Z",
+      "observed_bps": 450.24,
+      "kept_bps": 32.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:00:41Z",
+      "observed_bps": 450.32,
+      "kept_bps": 32.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:15:41Z",
+      "observed_bps": 448.24,
+      "kept_bps": 30.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:30:41Z",
+      "observed_bps": 448.05,
+      "kept_bps": 30.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T05:45:41Z",
+      "observed_bps": 452.32,
+      "kept_bps": 34.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:00:41Z",
+      "observed_bps": 447.89,
+      "kept_bps": 29.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:15:41Z",
+      "observed_bps": 451.24,
+      "kept_bps": 33.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:30:41Z",
+      "observed_bps": 451.43,
+      "kept_bps": 33.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T06:45:41Z",
+      "observed_bps": 451.91,
+      "kept_bps": 33.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:00:41Z",
+      "observed_bps": 450.77,
+      "kept_bps": 32.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:15:41Z",
+      "observed_bps": 452.61,
+      "kept_bps": 34.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:30:41Z",
+      "observed_bps": 452.85,
+      "kept_bps": 34.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T07:45:41Z",
+      "observed_bps": 453.19,
+      "kept_bps": 34.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:00:41Z",
+      "observed_bps": 452.76,
+      "kept_bps": 34.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:15:41Z",
+      "observed_bps": 453.85,
+      "kept_bps": 35.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:30:41Z",
+      "observed_bps": 456.79,
+      "kept_bps": 38.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T08:45:41Z",
+      "observed_bps": 456.11,
+      "kept_bps": 37.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:00:41Z",
+      "observed_bps": 454.27,
+      "kept_bps": 36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:15:41Z",
+      "observed_bps": 453.83,
+      "kept_bps": 35.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:30:41Z",
+      "observed_bps": 453.23,
+      "kept_bps": 35.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T09:45:41Z",
+      "observed_bps": 451.75,
+      "kept_bps": 33.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:00:41Z",
+      "observed_bps": 451.49,
+      "kept_bps": 33.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:15:41Z",
+      "observed_bps": 452.36,
+      "kept_bps": 34.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:30:41Z",
+      "observed_bps": 450.79,
+      "kept_bps": 32.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T10:45:41Z",
+      "observed_bps": 449.25,
+      "kept_bps": 31.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:00:41Z",
+      "observed_bps": 448.18,
+      "kept_bps": 30.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:15:41Z",
+      "observed_bps": 452.22,
+      "kept_bps": 34.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:30:41Z",
+      "observed_bps": 452.71,
+      "kept_bps": 34.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T11:45:41Z",
+      "observed_bps": 455.36,
+      "kept_bps": 37.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:00:41Z",
+      "observed_bps": 452.93,
+      "kept_bps": 34.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:15:41Z",
+      "observed_bps": 449.43,
+      "kept_bps": 31.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:30:41Z",
+      "observed_bps": 445.83,
+      "kept_bps": 27.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T12:45:41Z",
+      "observed_bps": 453.1,
+      "kept_bps": 34.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:00:41Z",
+      "observed_bps": 455.48,
+      "kept_bps": 37.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:15:41Z",
+      "observed_bps": 444.36,
+      "kept_bps": 26.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:30:41Z",
+      "observed_bps": 446.11,
+      "kept_bps": 28.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T13:45:41Z",
+      "observed_bps": 445.02,
+      "kept_bps": 27.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:00:41Z",
+      "observed_bps": 438.13,
+      "kept_bps": 20.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:15:41Z",
+      "observed_bps": 439.51,
+      "kept_bps": 21.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:30:41Z",
+      "observed_bps": 440.68,
+      "kept_bps": 22.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T14:45:41Z",
+      "observed_bps": 438.61,
+      "kept_bps": 20.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:00:41Z",
+      "observed_bps": 436.72,
+      "kept_bps": 19.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:15:41Z",
+      "observed_bps": 441.43,
+      "kept_bps": 23.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:30:41Z",
+      "observed_bps": 442.73,
+      "kept_bps": 24.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T15:45:41Z",
+      "observed_bps": 450.14,
+      "kept_bps": 32.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:00:41Z",
+      "observed_bps": 450.62,
+      "kept_bps": 32.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:15:41Z",
+      "observed_bps": 448.57,
+      "kept_bps": 30.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:30:41Z",
+      "observed_bps": 446.3,
+      "kept_bps": 28.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T16:45:41Z",
+      "observed_bps": 450.19,
+      "kept_bps": 32.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:00:41Z",
+      "observed_bps": 451.84,
+      "kept_bps": 33.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:15:41Z",
+      "observed_bps": 452.23,
+      "kept_bps": 34.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:30:41Z",
+      "observed_bps": 452.01,
+      "kept_bps": 33.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T17:45:41Z",
+      "observed_bps": 451.75,
+      "kept_bps": 33.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:00:41Z",
+      "observed_bps": 451.99,
+      "kept_bps": 33.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:15:41Z",
+      "observed_bps": 452.01,
+      "kept_bps": 33.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:30:41Z",
+      "observed_bps": 451.17,
+      "kept_bps": 33.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T18:45:41Z",
+      "observed_bps": 448.96,
+      "kept_bps": 30.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:00:41Z",
+      "observed_bps": 450.5,
+      "kept_bps": 32.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:15:41Z",
+      "observed_bps": 449.17,
+      "kept_bps": 31.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:30:41Z",
+      "observed_bps": 451.82,
+      "kept_bps": 33.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T19:45:41Z",
+      "observed_bps": 451.21,
+      "kept_bps": 33.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:00:41Z",
+      "observed_bps": 447.83,
+      "kept_bps": 29.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:15:41Z",
+      "observed_bps": 450.57,
+      "kept_bps": 32.45,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:30:41Z",
+      "observed_bps": 451.2,
+      "kept_bps": 33.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T20:45:41Z",
+      "observed_bps": 450.77,
+      "kept_bps": 32.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:00:41Z",
+      "observed_bps": 452.82,
+      "kept_bps": 34.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:15:41Z",
+      "observed_bps": 455.59,
+      "kept_bps": 37.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:30:41Z",
+      "observed_bps": 454.75,
+      "kept_bps": 36.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T21:45:41Z",
+      "observed_bps": 454.53,
+      "kept_bps": 36.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:00:41Z",
+      "observed_bps": 454.44,
+      "kept_bps": 36.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:15:41Z",
+      "observed_bps": 452.03,
+      "kept_bps": 33.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:30:41Z",
+      "observed_bps": 451.95,
+      "kept_bps": 33.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T22:45:41Z",
+      "observed_bps": 452.17,
+      "kept_bps": 33.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:00:41Z",
+      "observed_bps": 454.71,
+      "kept_bps": 36.43,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:15:41Z",
+      "observed_bps": 453.56,
+      "kept_bps": 35.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:30:41Z",
+      "observed_bps": 451.07,
+      "kept_bps": 32.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-21T23:45:41Z",
+      "observed_bps": 449.7,
+      "kept_bps": 31.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:00:41Z",
+      "observed_bps": 450.42,
+      "kept_bps": 32.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:15:41Z",
+      "observed_bps": 455.05,
+      "kept_bps": 36.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:30:41Z",
+      "observed_bps": 455.15,
+      "kept_bps": 36.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T00:45:41Z",
+      "observed_bps": 454.49,
+      "kept_bps": 36.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:00:41Z",
+      "observed_bps": 452.17,
+      "kept_bps": 33.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:15:41Z",
+      "observed_bps": 453.68,
+      "kept_bps": 35.44,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:30:41Z",
+      "observed_bps": 453.06,
+      "kept_bps": 34.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T01:45:41Z",
+      "observed_bps": 455.21,
+      "kept_bps": 36.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:00:41Z",
+      "observed_bps": 458.72,
+      "kept_bps": 40.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:15:41Z",
+      "observed_bps": 458.58,
+      "kept_bps": 40.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:30:41Z",
+      "observed_bps": 456.39,
+      "kept_bps": 38.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T02:45:41Z",
+      "observed_bps": 457,
+      "kept_bps": 38.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:00:41Z",
+      "observed_bps": 458.17,
+      "kept_bps": 39.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:15:41Z",
+      "observed_bps": 456.63,
+      "kept_bps": 38.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:30:41Z",
+      "observed_bps": 456.5,
+      "kept_bps": 38.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T03:45:41Z",
+      "observed_bps": 458.97,
+      "kept_bps": 40.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:00:41Z",
+      "observed_bps": 456.65,
+      "kept_bps": 38.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:15:41Z",
+      "observed_bps": 455.99,
+      "kept_bps": 37.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:30:41Z",
+      "observed_bps": 457.72,
+      "kept_bps": 39.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T04:45:41Z",
+      "observed_bps": 456.55,
+      "kept_bps": 38.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:00:41Z",
+      "observed_bps": 457.65,
+      "kept_bps": 39.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:15:41Z",
+      "observed_bps": 457.09,
+      "kept_bps": 38.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:30:41Z",
+      "observed_bps": 457.12,
+      "kept_bps": 38.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T05:45:41Z",
+      "observed_bps": 456.65,
+      "kept_bps": 38.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:00:41Z",
+      "observed_bps": 456.88,
+      "kept_bps": 38.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:15:41Z",
+      "observed_bps": 456.25,
+      "kept_bps": 37.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:30:41Z",
+      "observed_bps": 461.05,
+      "kept_bps": 42.52,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T06:45:41Z",
+      "observed_bps": 460.24,
+      "kept_bps": 41.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:00:41Z",
+      "observed_bps": 463.94,
+      "kept_bps": 45.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:15:41Z",
+      "observed_bps": 464.41,
+      "kept_bps": 45.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:30:41Z",
+      "observed_bps": 466.49,
+      "kept_bps": 47.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T07:45:41Z",
+      "observed_bps": 468.01,
+      "kept_bps": 49.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:00:41Z",
+      "observed_bps": 468.11,
+      "kept_bps": 49.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:15:41Z",
+      "observed_bps": 459.84,
+      "kept_bps": 41.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:30:41Z",
+      "observed_bps": 448.29,
+      "kept_bps": 30.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T08:45:41Z",
+      "observed_bps": 455.25,
+      "kept_bps": 36.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:00:41Z",
+      "observed_bps": 453.03,
+      "kept_bps": 34.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:15:41Z",
+      "observed_bps": 449.98,
+      "kept_bps": 31.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:30:41Z",
+      "observed_bps": 452.04,
+      "kept_bps": 33.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T09:45:41Z",
+      "observed_bps": 452.19,
+      "kept_bps": 34.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:00:41Z",
+      "observed_bps": 446.34,
+      "kept_bps": 28.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:15:41Z",
+      "observed_bps": 443.45,
+      "kept_bps": 25.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:30:41Z",
+      "observed_bps": 449.43,
+      "kept_bps": 31.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T10:45:41Z",
+      "observed_bps": 445.87,
+      "kept_bps": 27.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:00:41Z",
+      "observed_bps": 448.96,
+      "kept_bps": 30.91,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:15:41Z",
+      "observed_bps": 449.09,
+      "kept_bps": 31.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:30:41Z",
+      "observed_bps": 447,
+      "kept_bps": 29.02,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T11:45:41Z",
+      "observed_bps": 444.59,
+      "kept_bps": 26.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:00:41Z",
+      "observed_bps": 444.23,
+      "kept_bps": 26.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:15:41Z",
+      "observed_bps": 442.76,
+      "kept_bps": 24.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:30:41Z",
+      "observed_bps": 442.2,
+      "kept_bps": 24.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T12:45:41Z",
+      "observed_bps": 444.78,
+      "kept_bps": 26.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:00:41Z",
+      "observed_bps": 443.51,
+      "kept_bps": 25.68,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:15:41Z",
+      "observed_bps": 445.54,
+      "kept_bps": 27.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:30:41Z",
+      "observed_bps": 442.36,
+      "kept_bps": 24.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T13:45:41Z",
+      "observed_bps": 439.77,
+      "kept_bps": 22.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:00:41Z",
+      "observed_bps": 440.09,
+      "kept_bps": 22.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:15:41Z",
+      "observed_bps": 437.66,
+      "kept_bps": 20.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:30:41Z",
+      "observed_bps": 438.21,
+      "kept_bps": 20.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T14:45:41Z",
+      "observed_bps": 438.75,
+      "kept_bps": 21.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:00:41Z",
+      "observed_bps": 439.67,
+      "kept_bps": 21.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:15:41Z",
+      "observed_bps": 439.85,
+      "kept_bps": 22.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:30:41Z",
+      "observed_bps": 439.89,
+      "kept_bps": 22.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T15:45:41Z",
+      "observed_bps": 442.68,
+      "kept_bps": 24.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:00:41Z",
+      "observed_bps": 441.37,
+      "kept_bps": 23.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:15:41Z",
+      "observed_bps": 441.98,
+      "kept_bps": 24.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:30:41Z",
+      "observed_bps": 443.93,
+      "kept_bps": 26.08,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T16:45:41Z",
+      "observed_bps": 444.27,
+      "kept_bps": 26.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:00:41Z",
+      "observed_bps": 443.86,
+      "kept_bps": 26.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:15:41Z",
+      "observed_bps": 445.19,
+      "kept_bps": 27.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:30:41Z",
+      "observed_bps": 444.81,
+      "kept_bps": 26.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T17:45:41Z",
+      "observed_bps": 445.09,
+      "kept_bps": 27.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:00:41Z",
+      "observed_bps": 443.32,
+      "kept_bps": 25.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:15:41Z",
+      "observed_bps": 443.42,
+      "kept_bps": 25.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:30:41Z",
+      "observed_bps": 442.69,
+      "kept_bps": 24.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T18:45:41Z",
+      "observed_bps": 442.6,
+      "kept_bps": 24.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:00:41Z",
+      "observed_bps": 441.03,
+      "kept_bps": 23.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:15:41Z",
+      "observed_bps": 441.59,
+      "kept_bps": 23.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:30:41Z",
+      "observed_bps": 440.6,
+      "kept_bps": 22.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T19:45:41Z",
+      "observed_bps": 440.75,
+      "kept_bps": 23.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:00:41Z",
+      "observed_bps": 441.65,
+      "kept_bps": 23.9,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:15:41Z",
+      "observed_bps": 441.46,
+      "kept_bps": 23.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:30:41Z",
+      "observed_bps": 440.55,
+      "kept_bps": 22.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T20:45:41Z",
+      "observed_bps": 441.13,
+      "kept_bps": 23.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:00:41Z",
+      "observed_bps": 441.3,
+      "kept_bps": 23.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:15:41Z",
+      "observed_bps": 440.97,
+      "kept_bps": 23.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:30:41Z",
+      "observed_bps": 441.08,
+      "kept_bps": 23.34,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T21:45:41Z",
+      "observed_bps": 440.75,
+      "kept_bps": 23.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:00:41Z",
+      "observed_bps": 439.22,
+      "kept_bps": 21.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:15:41Z",
+      "observed_bps": 440.92,
+      "kept_bps": 23.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:30:41Z",
+      "observed_bps": 441.69,
+      "kept_bps": 23.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T22:45:41Z",
+      "observed_bps": 441.46,
+      "kept_bps": 23.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:00:41Z",
+      "observed_bps": 441.82,
+      "kept_bps": 24.05,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:15:41Z",
+      "observed_bps": 441.14,
+      "kept_bps": 23.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:30:41Z",
+      "observed_bps": 440.5,
+      "kept_bps": 22.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-22T23:45:41Z",
+      "observed_bps": 440.16,
+      "kept_bps": 22.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:00:41Z",
+      "observed_bps": 439.82,
+      "kept_bps": 22.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:15:41Z",
+      "observed_bps": 440.56,
+      "kept_bps": 22.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:30:41Z",
+      "observed_bps": 442.64,
+      "kept_bps": 24.84,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T00:45:41Z",
+      "observed_bps": 442.68,
+      "kept_bps": 24.88,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:00:41Z",
+      "observed_bps": 440.54,
+      "kept_bps": 22.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:15:41Z",
+      "observed_bps": 445.07,
+      "kept_bps": 27.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:30:41Z",
+      "observed_bps": 444.49,
+      "kept_bps": 26.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T01:45:41Z",
+      "observed_bps": 444.83,
+      "kept_bps": 26.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:00:41Z",
+      "observed_bps": 442.38,
+      "kept_bps": 24.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:15:41Z",
+      "observed_bps": 442.08,
+      "kept_bps": 24.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:30:41Z",
+      "observed_bps": 442.62,
+      "kept_bps": 24.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T02:45:41Z",
+      "observed_bps": 445.18,
+      "kept_bps": 27.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:00:41Z",
+      "observed_bps": 445.48,
+      "kept_bps": 27.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:15:41Z",
+      "observed_bps": 445.12,
+      "kept_bps": 27.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:30:41Z",
+      "observed_bps": 443,
+      "kept_bps": 25.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T03:45:41Z",
+      "observed_bps": 443.88,
+      "kept_bps": 26.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:00:41Z",
+      "observed_bps": 444.64,
+      "kept_bps": 26.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:15:41Z",
+      "observed_bps": 447.87,
+      "kept_bps": 29.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:30:41Z",
+      "observed_bps": 448.08,
+      "kept_bps": 30.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T04:45:41Z",
+      "observed_bps": 449.65,
+      "kept_bps": 31.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:00:41Z",
+      "observed_bps": 449.29,
+      "kept_bps": 31.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:15:41Z",
+      "observed_bps": 450.29,
+      "kept_bps": 32.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:30:41Z",
+      "observed_bps": 450.75,
+      "kept_bps": 32.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T05:45:41Z",
+      "observed_bps": 451.75,
+      "kept_bps": 33.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:00:41Z",
+      "observed_bps": 451.72,
+      "kept_bps": 33.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:15:41Z",
+      "observed_bps": 455.44,
+      "kept_bps": 37.13,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:30:41Z",
+      "observed_bps": 455.74,
+      "kept_bps": 37.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T06:45:41Z",
+      "observed_bps": 455.41,
+      "kept_bps": 37.1,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:00:41Z",
+      "observed_bps": 456.65,
+      "kept_bps": 38.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:15:41Z",
+      "observed_bps": 455.19,
+      "kept_bps": 36.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:30:41Z",
+      "observed_bps": 454.67,
+      "kept_bps": 36.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T07:45:41Z",
+      "observed_bps": 455.94,
+      "kept_bps": 37.61,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:00:41Z",
+      "observed_bps": 455.08,
+      "kept_bps": 36.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:15:41Z",
+      "observed_bps": 456.38,
+      "kept_bps": 38.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:30:41Z",
+      "observed_bps": 455.22,
+      "kept_bps": 36.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T08:45:41Z",
+      "observed_bps": 455.45,
+      "kept_bps": 37.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:00:41Z",
+      "observed_bps": 450.08,
+      "kept_bps": 31.98,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:15:41Z",
+      "observed_bps": 442.32,
+      "kept_bps": 24.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:30:41Z",
+      "observed_bps": 446.61,
+      "kept_bps": 28.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T09:45:41Z",
+      "observed_bps": 449.73,
+      "kept_bps": 31.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:00:41Z",
+      "observed_bps": 450.77,
+      "kept_bps": 32.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:15:41Z",
+      "observed_bps": 452.57,
+      "kept_bps": 34.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:30:41Z",
+      "observed_bps": 452.64,
+      "kept_bps": 34.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T10:45:41Z",
+      "observed_bps": 452.28,
+      "kept_bps": 34.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:00:41Z",
+      "observed_bps": 453.49,
+      "kept_bps": 35.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:15:41Z",
+      "observed_bps": 457.13,
+      "kept_bps": 38.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:30:41Z",
+      "observed_bps": 457.5,
+      "kept_bps": 39.12,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T11:45:41Z",
+      "observed_bps": 458.81,
+      "kept_bps": 40.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:00:41Z",
+      "observed_bps": 460.66,
+      "kept_bps": 42.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:15:41Z",
+      "observed_bps": 460.45,
+      "kept_bps": 41.96,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:30:41Z",
+      "observed_bps": 460.6,
+      "kept_bps": 42.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T12:45:41Z",
+      "observed_bps": 460.34,
+      "kept_bps": 41.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:00:41Z",
+      "observed_bps": 461.26,
+      "kept_bps": 42.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:15:41Z",
+      "observed_bps": 459.47,
+      "kept_bps": 41.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:30:41Z",
+      "observed_bps": 460.49,
+      "kept_bps": 42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T13:45:41Z",
+      "observed_bps": 461.63,
+      "kept_bps": 43.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:00:41Z",
+      "observed_bps": 464.46,
+      "kept_bps": 45.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:15:41Z",
+      "observed_bps": 465.63,
+      "kept_bps": 46.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:30:41Z",
+      "observed_bps": 466.73,
+      "kept_bps": 47.99,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T14:45:41Z",
+      "observed_bps": 466.12,
+      "kept_bps": 47.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:00:41Z",
+      "observed_bps": 469.31,
+      "kept_bps": 50.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:15:41Z",
+      "observed_bps": 467.47,
+      "kept_bps": 48.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:30:41Z",
+      "observed_bps": 472.48,
+      "kept_bps": 53.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T15:45:41Z",
+      "observed_bps": 471.49,
+      "kept_bps": 52.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:00:41Z",
+      "observed_bps": 471.78,
+      "kept_bps": 52.83,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:15:41Z",
+      "observed_bps": 473.89,
+      "kept_bps": 54.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:30:41Z",
+      "observed_bps": 473.2,
+      "kept_bps": 54.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T16:45:41Z",
+      "observed_bps": 471.26,
+      "kept_bps": 52.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:00:41Z",
+      "observed_bps": 472.13,
+      "kept_bps": 53.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:15:41Z",
+      "observed_bps": 471.29,
+      "kept_bps": 52.37,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:30:41Z",
+      "observed_bps": 473.14,
+      "kept_bps": 54.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T17:45:41Z",
+      "observed_bps": 470.35,
+      "kept_bps": 51.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:00:41Z",
+      "observed_bps": 469.74,
+      "kept_bps": 50.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:15:41Z",
+      "observed_bps": 468.47,
+      "kept_bps": 49.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:30:41Z",
+      "observed_bps": 468.1,
+      "kept_bps": 49.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T18:45:41Z",
+      "observed_bps": 468.4,
+      "kept_bps": 49.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:00:41Z",
+      "observed_bps": 469.65,
+      "kept_bps": 50.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:15:41Z",
+      "observed_bps": 469.14,
+      "kept_bps": 50.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:30:41Z",
+      "observed_bps": 468.68,
+      "kept_bps": 49.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T19:45:41Z",
+      "observed_bps": 469.9,
+      "kept_bps": 51.03,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:00:41Z",
+      "observed_bps": 471.14,
+      "kept_bps": 52.22,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:15:41Z",
+      "observed_bps": 472.15,
+      "kept_bps": 53.19,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:30:41Z",
+      "observed_bps": 470.02,
+      "kept_bps": 51.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T20:45:41Z",
+      "observed_bps": 469.15,
+      "kept_bps": 50.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:00:41Z",
+      "observed_bps": 468.58,
+      "kept_bps": 49.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:15:41Z",
+      "observed_bps": 468.2,
+      "kept_bps": 49.39,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:30:41Z",
+      "observed_bps": 467.7,
+      "kept_bps": 48.92,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T21:45:41Z",
+      "observed_bps": 467.91,
+      "kept_bps": 49.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:00:41Z",
+      "observed_bps": 467.94,
+      "kept_bps": 49.14,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:15:41Z",
+      "observed_bps": 468.26,
+      "kept_bps": 49.46,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:30:41Z",
+      "observed_bps": 467.11,
+      "kept_bps": 48.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T22:45:41Z",
+      "observed_bps": 467.27,
+      "kept_bps": 48.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:00:41Z",
+      "observed_bps": 467.48,
+      "kept_bps": 48.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:15:41Z",
+      "observed_bps": 468.52,
+      "kept_bps": 49.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:30:41Z",
+      "observed_bps": 468.92,
+      "kept_bps": 50.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-23T23:45:41Z",
+      "observed_bps": 469.92,
+      "kept_bps": 51.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:00:41Z",
+      "observed_bps": 470.09,
+      "kept_bps": 51.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:15:41Z",
+      "observed_bps": 469.91,
+      "kept_bps": 51.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:30:41Z",
+      "observed_bps": 470.13,
+      "kept_bps": 51.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T00:45:41Z",
+      "observed_bps": 469.36,
+      "kept_bps": 50.51,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:00:41Z",
+      "observed_bps": 469.59,
+      "kept_bps": 50.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:15:41Z",
+      "observed_bps": 467.04,
+      "kept_bps": 48.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:30:41Z",
+      "observed_bps": 468.92,
+      "kept_bps": 50.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T01:45:41Z",
+      "observed_bps": 462.98,
+      "kept_bps": 44.38,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:00:41Z",
+      "observed_bps": 457.62,
+      "kept_bps": 39.24,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:15:41Z",
+      "observed_bps": 458.22,
+      "kept_bps": 39.81,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:30:41Z",
+      "observed_bps": 456.99,
+      "kept_bps": 38.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T02:45:41Z",
+      "observed_bps": 457.41,
+      "kept_bps": 39.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:00:41Z",
+      "observed_bps": 457.31,
+      "kept_bps": 38.94,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:15:41Z",
+      "observed_bps": 458.93,
+      "kept_bps": 40.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:30:41Z",
+      "observed_bps": 457.7,
+      "kept_bps": 39.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T03:45:41Z",
+      "observed_bps": 457.31,
+      "kept_bps": 38.95,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:00:41Z",
+      "observed_bps": 457.07,
+      "kept_bps": 38.72,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:15:41Z",
+      "observed_bps": 457.34,
+      "kept_bps": 38.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:30:41Z",
+      "observed_bps": 457.53,
+      "kept_bps": 39.16,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T04:45:41Z",
+      "observed_bps": 457.03,
+      "kept_bps": 38.67,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:00:41Z",
+      "observed_bps": 457.23,
+      "kept_bps": 38.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:15:41Z",
+      "observed_bps": 457.41,
+      "kept_bps": 39.04,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:30:41Z",
+      "observed_bps": 457.02,
+      "kept_bps": 38.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T05:45:41Z",
+      "observed_bps": 457.18,
+      "kept_bps": 38.82,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:00:41Z",
+      "observed_bps": 457,
+      "kept_bps": 38.64,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:15:41Z",
+      "observed_bps": 457.06,
+      "kept_bps": 38.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:30:41Z",
+      "observed_bps": 457.09,
+      "kept_bps": 38.73,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T06:45:41Z",
+      "observed_bps": 458.73,
+      "kept_bps": 40.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:00:41Z",
+      "observed_bps": 457.58,
+      "kept_bps": 39.2,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:15:41Z",
+      "observed_bps": 457.23,
+      "kept_bps": 38.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:30:41Z",
+      "observed_bps": 457.13,
+      "kept_bps": 38.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T07:45:41Z",
+      "observed_bps": 457.1,
+      "kept_bps": 38.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:00:41Z",
+      "observed_bps": 457.11,
+      "kept_bps": 38.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:15:41Z",
+      "observed_bps": 457.61,
+      "kept_bps": 39.23,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:30:41Z",
+      "observed_bps": 458.98,
+      "kept_bps": 40.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T08:45:41Z",
+      "observed_bps": 461.6,
+      "kept_bps": 43.06,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:00:41Z",
+      "observed_bps": 462.44,
+      "kept_bps": 43.86,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:15:41Z",
+      "observed_bps": 463.09,
+      "kept_bps": 44.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:30:41Z",
+      "observed_bps": 462.09,
+      "kept_bps": 43.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T09:45:41Z",
+      "observed_bps": 462.94,
+      "kept_bps": 44.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:00:41Z",
+      "observed_bps": 457.74,
+      "kept_bps": 39.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:15:41Z",
+      "observed_bps": 457.14,
+      "kept_bps": 38.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:30:41Z",
+      "observed_bps": 457.14,
+      "kept_bps": 38.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T10:45:41Z",
+      "observed_bps": 456.92,
+      "kept_bps": 38.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:00:41Z",
+      "observed_bps": 456.99,
+      "kept_bps": 38.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:15:41Z",
+      "observed_bps": 456.6,
+      "kept_bps": 38.26,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:30:41Z",
+      "observed_bps": 455.61,
+      "kept_bps": 37.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T11:45:41Z",
+      "observed_bps": 454.84,
+      "kept_bps": 36.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:00:41Z",
+      "observed_bps": 453.99,
+      "kept_bps": 35.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:15:41Z",
+      "observed_bps": 452.5,
+      "kept_bps": 34.33,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:30:41Z",
+      "observed_bps": 451.31,
+      "kept_bps": 33.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T12:45:41Z",
+      "observed_bps": 451.13,
+      "kept_bps": 33.01,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:00:41Z",
+      "observed_bps": 450.58,
+      "kept_bps": 32.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:15:41Z",
+      "observed_bps": 452.79,
+      "kept_bps": 34.6,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:30:41Z",
+      "observed_bps": 450.64,
+      "kept_bps": 32.53,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T13:45:41Z",
+      "observed_bps": 453.13,
+      "kept_bps": 34.93,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:00:41Z",
+      "observed_bps": 452.9,
+      "kept_bps": 34.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:15:41Z",
+      "observed_bps": 451.91,
+      "kept_bps": 33.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:30:41Z",
+      "observed_bps": 449.36,
+      "kept_bps": 31.31,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T14:45:41Z",
+      "observed_bps": 449.01,
+      "kept_bps": 30.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:00:41Z",
+      "observed_bps": 446.49,
+      "kept_bps": 28.56,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:15:41Z",
+      "observed_bps": 445.16,
+      "kept_bps": 27.28,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:30:41Z",
+      "observed_bps": 442,
+      "kept_bps": 24.25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T15:45:41Z",
+      "observed_bps": 441.43,
+      "kept_bps": 23.7,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:00:41Z",
+      "observed_bps": 442.79,
+      "kept_bps": 25,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:15:41Z",
+      "observed_bps": 443.47,
+      "kept_bps": 25.66,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:30:41Z",
+      "observed_bps": 442.31,
+      "kept_bps": 24.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T16:45:41Z",
+      "observed_bps": 441.38,
+      "kept_bps": 23.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:00:41Z",
+      "observed_bps": 442.86,
+      "kept_bps": 25.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:15:41Z",
+      "observed_bps": 442.86,
+      "kept_bps": 25.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:30:41Z",
+      "observed_bps": 442.26,
+      "kept_bps": 24.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T17:45:41Z",
+      "observed_bps": 441.61,
+      "kept_bps": 23.87,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:00:41Z",
+      "observed_bps": 444.14,
+      "kept_bps": 26.3,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:15:41Z",
+      "observed_bps": 442.97,
+      "kept_bps": 25.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:30:41Z",
+      "observed_bps": 440.25,
+      "kept_bps": 22.57,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T18:45:41Z",
+      "observed_bps": 440.24,
+      "kept_bps": 22.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:00:41Z",
+      "observed_bps": 441.28,
+      "kept_bps": 23.55,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:15:41Z",
+      "observed_bps": 441.32,
+      "kept_bps": 23.59,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:30:41Z",
+      "observed_bps": 441.48,
+      "kept_bps": 23.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T19:45:41Z",
+      "observed_bps": 440.99,
+      "kept_bps": 23.27,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:00:41Z",
+      "observed_bps": 439.14,
+      "kept_bps": 21.5,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:15:41Z",
+      "observed_bps": 439.77,
+      "kept_bps": 22.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:30:41Z",
+      "observed_bps": 439.4,
+      "kept_bps": 21.75,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T20:45:41Z",
+      "observed_bps": 441.31,
+      "kept_bps": 23.58,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:00:41Z",
+      "observed_bps": 441.42,
+      "kept_bps": 23.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:15:41Z",
+      "observed_bps": 441.12,
+      "kept_bps": 23.4,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:30:41Z",
+      "observed_bps": 441.63,
+      "kept_bps": 23.89,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T21:45:41Z",
+      "observed_bps": 441.5,
+      "kept_bps": 23.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:00:41Z",
+      "observed_bps": 441.5,
+      "kept_bps": 23.77,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:15:41Z",
+      "observed_bps": 440.45,
+      "kept_bps": 22.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:30:41Z",
+      "observed_bps": 441.48,
+      "kept_bps": 23.74,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T22:45:41Z",
+      "observed_bps": 442.57,
+      "kept_bps": 24.79,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:00:41Z",
+      "observed_bps": 442.12,
+      "kept_bps": 24.36,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:15:41Z",
+      "observed_bps": 443.92,
+      "kept_bps": 26.09,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:30:41Z",
+      "observed_bps": 352.1,
+      "kept_bps": 8.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-24T23:45:41Z",
+      "observed_bps": 353.27,
+      "kept_bps": 9.78,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "observed_bps": 353.99,
+      "kept_bps": 10.47,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:15:41Z",
+      "observed_bps": 354.54,
+      "kept_bps": 11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:30:41Z",
+      "observed_bps": 353.99,
+      "kept_bps": 10.48,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T00:45:41Z",
+      "observed_bps": 354.15,
+      "kept_bps": 10.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:00:41Z",
+      "observed_bps": 357.28,
+      "kept_bps": 13.65,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:15:41Z",
+      "observed_bps": 354.9,
+      "kept_bps": 11.35,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:30:41Z",
+      "observed_bps": 353.94,
+      "kept_bps": 10.42,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T01:45:41Z",
+      "observed_bps": 352.26,
+      "kept_bps": 8.8,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:00:41Z",
+      "observed_bps": 352.66,
+      "kept_bps": 9.18,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:15:41Z",
+      "observed_bps": 413.19,
+      "kept_bps": 52.29,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:30:41Z",
+      "observed_bps": 414.09,
+      "kept_bps": 53.15,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T02:45:41Z",
+      "observed_bps": 414.49,
+      "kept_bps": 53.54,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:00:41Z",
+      "observed_bps": 414.81,
+      "kept_bps": 53.85,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:15:41Z",
+      "observed_bps": 414.65,
+      "kept_bps": 53.69,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:30:41Z",
+      "observed_bps": 415.08,
+      "kept_bps": 54.11,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T03:45:41Z",
+      "observed_bps": 415.3,
+      "kept_bps": 54.32,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:00:41Z",
+      "observed_bps": 418.5,
+      "kept_bps": 57.41,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:15:41Z",
+      "observed_bps": 416.74,
+      "kept_bps": 55.71,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:30:41Z",
+      "observed_bps": 418.72,
+      "kept_bps": 57.63,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T04:45:41Z",
+      "observed_bps": 417.54,
+      "kept_bps": 56.49,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:00:41Z",
+      "observed_bps": 416.08,
+      "kept_bps": 55.07,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:15:41Z",
+      "observed_bps": 415.19,
+      "kept_bps": 54.21,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:30:41Z",
+      "observed_bps": 414.58,
+      "kept_bps": 53.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T05:45:41Z",
+      "observed_bps": 416.18,
+      "kept_bps": 55.17,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:00:41Z",
+      "observed_bps": 415.61,
+      "kept_bps": 54.62,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:15:41Z",
+      "observed_bps": 415.76,
+      "kept_bps": 54.76,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:30:41Z",
+      "observed_bps": 417,
+      "kept_bps": 55.97,
+      "band_bps": 50
+    },
+    {
+      "t": "2026-12-25T06:40:22Z",
+      "observed_bps": 416.86,
+      "kept_bps": 55.83,
+      "band_bps": 50
+    }
+  ],
+  "interventions": [
+    {
+      "t": "2026-12-12T17:45:41Z",
+      "ledger": 65961252,
+      "trigger": "start",
+      "side": "sell",
+      "amount_in": 0.3117971,
+      "amount_out": 0.4097681,
+      "notional_quote": 0.4036206,
+      "notional_usd": 0.403743,
+      "avg_price": 1.31421395516507,
+      "fair": 1.29449740407936,
+      "band_bps": 100,
+      "s0_bps": 317.18,
+      "s1_bps": 10.01,
+      "edge_quote": 0.0061475,
+      "edge_usd": 0.006149,
+      "bounty_quote": 0.0006147,
+      "bounty_usd": 0.000615,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "3117971",
+        "amount_out": "4097681",
+        "fair_lo": "129449740407936",
+        "fair_hi": "129449740407937",
+        "edge": "61475",
+        "bounty_quote": "6147",
+        "bounty_paid": "6147"
+      }
+    },
+    {
+      "t": "2026-12-14T13:20:24Z",
+      "ledger": 65992626,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0021,
+      "amount_out": 0.0027181,
+      "notional_quote": 0.0027046,
+      "notional_usd": 0.002706,
+      "avg_price": 1.29433333333333,
+      "fair": 1.28788639534996,
+      "band_bps": 50,
+      "s0_bps": 61.39,
+      "s1_bps": 59.36,
+      "edge_quote": 0.0000135,
+      "edge_usd": 0.000014,
+      "bounty_quote": 0.0000013,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "21000",
+        "amount_out": "27181",
+        "fair_lo": "128788639534996",
+        "fair_hi": "128788639534997",
+        "edge": "135",
+        "bounty_quote": "13",
+        "bounty_paid": "13"
+      }
+    },
+    {
+      "t": "2026-12-14T15:15:24Z",
+      "ledger": 65994006,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0084998,
+      "amount_out": 0.0109962,
+      "notional_quote": 0.0109415,
+      "notional_usd": 0.010946,
+      "avg_price": 1.29370102825948,
+      "fair": 1.28726191467004,
+      "band_bps": 50,
+      "s0_bps": 64.24,
+      "s1_bps": 56.02,
+      "edge_quote": 0.0000547,
+      "edge_usd": 0.000055,
+      "bounty_quote": 0.0000054,
+      "bounty_usd": 0.000005,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "84998",
+        "amount_out": "109962",
+        "fair_lo": "128726191467004",
+        "fair_hi": "128726191467005",
+        "edge": "547",
+        "bounty_quote": "54",
+        "bounty_paid": "54"
+      }
+    },
+    {
+      "t": "2026-12-14T16:55:45Z",
+      "ledger": 65995210,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0011964,
+      "amount_out": 0.001547,
+      "notional_quote": 0.0015393,
+      "notional_usd": 0.00154,
+      "avg_price": 1.2930458040789,
+      "fair": 1.28660264601279,
+      "band_bps": 50,
+      "s0_bps": 61.17,
+      "s1_bps": 60.01,
+      "edge_quote": 0.0000077,
+      "edge_usd": 0.000008,
+      "bounty_quote": 7e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "11964",
+        "amount_out": "15470",
+        "fair_lo": "128660264601279",
+        "fair_hi": "128660264601280",
+        "edge": "77",
+        "bounty_quote": "7",
+        "bounty_paid": "7"
+      }
+    },
+    {
+      "t": "2026-12-14T17:15:25Z",
+      "ledger": 65995446,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0026,
+      "amount_out": 0.0033614,
+      "notional_quote": 0.0033447,
+      "notional_usd": 0.003347,
+      "avg_price": 1.29284615384615,
+      "fair": 1.28640794617878,
+      "band_bps": 50,
+      "s0_bps": 61.53,
+      "s1_bps": 59.02,
+      "edge_quote": 0.0000167,
+      "edge_usd": 0.000017,
+      "bounty_quote": 0.0000016,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "26000",
+        "amount_out": "33614",
+        "fair_lo": "128640794617878",
+        "fair_hi": "128640794617879",
+        "edge": "167",
+        "bounty_quote": "16",
+        "bounty_paid": "16"
+      }
+    },
+    {
+      "t": "2026-12-14T18:20:25Z",
+      "ledger": 65996226,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0010725,
+      "amount_out": 0.0013863,
+      "notional_quote": 0.0013794,
+      "notional_usd": 0.00138,
+      "avg_price": 1.29258741258741,
+      "fair": 1.28614299480779,
+      "band_bps": 50,
+      "s0_bps": 61.09,
+      "s1_bps": 60.05,
+      "edge_quote": 0.0000069,
+      "edge_usd": 0.000007,
+      "bounty_quote": 6e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "10725",
+        "amount_out": "13863",
+        "fair_lo": "128614299480779",
+        "fair_hi": "128614299480780",
+        "edge": "69",
+        "bounty_quote": "6",
+        "bounty_paid": "6"
+      }
+    },
+    {
+      "t": "2026-12-14T20:00:21Z",
+      "ledger": 65997425,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0008996,
+      "amount_out": 0.0011627,
+      "notional_quote": 0.001157,
+      "notional_usd": 0.001158,
+      "avg_price": 1.29246331702979,
+      "fair": 1.28603236862361,
+      "band_bps": 50,
+      "s0_bps": 60.92,
+      "s1_bps": 60.05,
+      "edge_quote": 0.0000057,
+      "edge_usd": 0.000006,
+      "bounty_quote": 5e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "8996",
+        "amount_out": "11627",
+        "fair_lo": "128603236862361",
+        "fair_hi": "128603236862362",
+        "edge": "57",
+        "bounty_quote": "5",
+        "bounty_paid": "5"
+      }
+    },
+    {
+      "t": "2026-12-14T21:30:21Z",
+      "ledger": 65998505,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0008893,
+      "amount_out": 0.0011493,
+      "notional_quote": 0.0011436,
+      "notional_usd": 0.001144,
+      "avg_price": 1.29236478128865,
+      "fair": 1.28592181367806,
+      "band_bps": 50,
+      "s0_bps": 60.92,
+      "s1_bps": 60.05,
+      "edge_quote": 0.0000057,
+      "edge_usd": 0.000006,
+      "bounty_quote": 5e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "8893",
+        "amount_out": "11493",
+        "fair_lo": "128592181367806",
+        "fair_hi": "128592181367807",
+        "edge": "57",
+        "bounty_quote": "5",
+        "bounty_paid": "5"
+      }
+    },
+    {
+      "t": "2026-12-14T22:15:21Z",
+      "ledger": 65999045,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0008999,
+      "amount_out": 0.0011629,
+      "notional_quote": 0.0011572,
+      "notional_usd": 0.001158,
+      "avg_price": 1.2922546949661,
+      "fair": 1.28580999625723,
+      "band_bps": 50,
+      "s0_bps": 60.93,
+      "s1_bps": 60.06,
+      "edge_quote": 0.0000057,
+      "edge_usd": 0.000006,
+      "bounty_quote": 5e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "8999",
+        "amount_out": "11629",
+        "fair_lo": "128580999625723",
+        "fair_hi": "128580999625724",
+        "edge": "57",
+        "bounty_quote": "5",
+        "bounty_paid": "5"
+      }
+    },
+    {
+      "t": "2026-12-15T01:10:42Z",
+      "ledger": 66001149,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0027995,
+      "amount_out": 0.0036171,
+      "notional_quote": 0.0035991,
+      "notional_usd": 0.003602,
+      "avg_price": 1.29205215217003,
+      "fair": 1.28561498151865,
+      "band_bps": 50,
+      "s0_bps": 61.59,
+      "s1_bps": 58.88,
+      "edge_quote": 0.000018,
+      "edge_usd": 0.000018,
+      "bounty_quote": 0.0000018,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "27995",
+        "amount_out": "36171",
+        "fair_lo": "128561498151865",
+        "fair_hi": "128561498151866",
+        "edge": "180",
+        "bounty_quote": "18",
+        "bounty_paid": "18"
+      }
+    },
+    {
+      "t": "2026-12-15T03:55:23Z",
+      "ledger": 66003125,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0011,
+      "amount_out": 0.001421,
+      "notional_quote": 0.0014139,
+      "notional_usd": 0.001415,
+      "avg_price": 1.29181818181818,
+      "fair": 1.28533039407699,
+      "band_bps": 50,
+      "s0_bps": 61.11,
+      "s1_bps": 60.04,
+      "edge_quote": 0.0000071,
+      "edge_usd": 0.000007,
+      "bounty_quote": 7e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "11000",
+        "amount_out": "14210",
+        "fair_lo": "128533039407699",
+        "fair_hi": "128533039407700",
+        "edge": "71",
+        "bounty_quote": "7",
+        "bounty_paid": "7"
+      }
+    },
+    {
+      "t": "2026-12-15T06:35:24Z",
+      "ledger": 66005045,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0019842,
+      "amount_out": 0.0025628,
+      "notional_quote": 0.0025501,
+      "notional_usd": 0.002552,
+      "avg_price": 1.29160366898498,
+      "fair": 1.2851681177462,
+      "band_bps": 50,
+      "s0_bps": 61.31,
+      "s1_bps": 59.39,
+      "edge_quote": 0.0000127,
+      "edge_usd": 0.000013,
+      "bounty_quote": 0.0000012,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "19842",
+        "amount_out": "25628",
+        "fair_lo": "128516811774620",
+        "fair_hi": "128516811774621",
+        "edge": "127",
+        "bounty_quote": "12",
+        "bounty_paid": "12"
+      }
+    },
+    {
+      "t": "2026-12-15T07:15:24Z",
+      "ledger": 66005525,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0026523,
+      "amount_out": 0.0034249,
+      "notional_quote": 0.0034079,
+      "notional_usd": 0.00341,
+      "avg_price": 1.29129434830147,
+      "fair": 1.28486850017687,
+      "band_bps": 50,
+      "s0_bps": 61.74,
+      "s1_bps": 59.18,
+      "edge_quote": 0.000017,
+      "edge_usd": 0.000017,
+      "bounty_quote": 0.0000017,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "26523",
+        "amount_out": "34249",
+        "fair_lo": "128486850017687",
+        "fair_hi": "128486850017688",
+        "edge": "170",
+        "bounty_quote": "17",
+        "bounty_paid": "17"
+      }
+    },
+    {
+      "t": "2026-12-15T09:50:44Z",
+      "ledger": 66007389,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0008994,
+      "amount_out": 0.0011612,
+      "notional_quote": 0.0011555,
+      "notional_usd": 0.001156,
+      "avg_price": 1.29108294418501,
+      "fair": 1.28464542709189,
+      "band_bps": 50,
+      "s0_bps": 60.92,
+      "s1_bps": 60.05,
+      "edge_quote": 0.0000057,
+      "edge_usd": 0.000006,
+      "bounty_quote": 5e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "8994",
+        "amount_out": "11612",
+        "fair_lo": "128464542709189",
+        "fair_hi": "128464542709190",
+        "edge": "57",
+        "bounty_quote": "5",
+        "bounty_paid": "5"
+      }
+    },
+    {
+      "t": "2026-12-15T11:05:25Z",
+      "ledger": 66008285,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0212269,
+      "amount_out": 0.0273773,
+      "notional_quote": 0.0272411,
+      "notional_usd": 0.027261,
+      "avg_price": 1.28974555870145,
+      "fair": 1.28332829276736,
+      "band_bps": 50,
+      "s0_bps": 70.38,
+      "s1_bps": 49.87,
+      "edge_quote": 0.0001362,
+      "edge_usd": 0.000136,
+      "bounty_quote": 0.0000136,
+      "bounty_usd": 0.000014,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "212269",
+        "amount_out": "273773",
+        "fair_lo": "128332829276736",
+        "fair_hi": "128332829276737",
+        "edge": "1362",
+        "bounty_quote": "136",
+        "bounty_paid": "136"
+      }
+    },
+    {
+      "t": "2026-12-15T15:15:26Z",
+      "ledger": 66011285,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0005702,
+      "amount_out": 0.0007346,
+      "notional_quote": 0.000731,
+      "notional_usd": 0.000732,
+      "avg_price": 1.28831988775868,
+      "fair": 1.28188816880735,
+      "band_bps": 50,
+      "s0_bps": 61.16,
+      "s1_bps": 60.61,
+      "edge_quote": 0.0000036,
+      "edge_usd": 0.000004,
+      "bounty_quote": 3e-7,
+      "bounty_usd": 0,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "5702",
+        "amount_out": "7346",
+        "fair_lo": "128188816880735",
+        "fair_hi": "128188816880736",
+        "edge": "36",
+        "bounty_quote": "3",
+        "bounty_paid": "3"
+      }
+    },
+    {
+      "t": "2026-12-15T15:25:21Z",
+      "ledger": 66011404,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0015001,
+      "amount_out": 0.0019324,
+      "notional_quote": 0.0019228,
+      "notional_usd": 0.001925,
+      "avg_price": 1.28818078794747,
+      "fair": 1.28177014258688,
+      "band_bps": 50,
+      "s0_bps": 61.54,
+      "s1_bps": 60.09,
+      "edge_quote": 0.0000096,
+      "edge_usd": 0.00001,
+      "bounty_quote": 9e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "15001",
+        "amount_out": "19324",
+        "fair_lo": "128177014258688",
+        "fair_hi": "128177014258689",
+        "edge": "96",
+        "bounty_quote": "9",
+        "bounty_paid": "9"
+      }
+    },
+    {
+      "t": "2026-12-16T02:10:26Z",
+      "ledger": 66019144,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0068522,
+      "amount_out": 0.0088239,
+      "notional_quote": 0.00878,
+      "notional_usd": 0.008791,
+      "avg_price": 1.28774700096319,
+      "fair": 1.28133894406564,
+      "band_bps": 50,
+      "s0_bps": 63.47,
+      "s1_bps": 56.86,
+      "edge_quote": 0.0000439,
+      "edge_usd": 0.000044,
+      "bounty_quote": 0.0000043,
+      "bounty_usd": 0.000004,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "68522",
+        "amount_out": "88239",
+        "fair_lo": "128133894406564",
+        "fair_hi": "128133894406565",
+        "edge": "439",
+        "bounty_quote": "43",
+        "bounty_paid": "43"
+      }
+    },
+    {
+      "t": "2026-12-16T07:40:23Z",
+      "ledger": 66023103,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0026,
+      "amount_out": 0.0033466,
+      "notional_quote": 0.0033299,
+      "notional_usd": 0.003334,
+      "avg_price": 1.28715384615384,
+      "fair": 1.2807293386754,
+      "band_bps": 50,
+      "s0_bps": 61.65,
+      "s1_bps": 59.14,
+      "edge_quote": 0.0000167,
+      "edge_usd": 0.000017,
+      "bounty_quote": 0.0000016,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "26000",
+        "amount_out": "33466",
+        "fair_lo": "128072933867540",
+        "fair_hi": "128072933867541",
+        "edge": "167",
+        "bounty_quote": "16",
+        "bounty_paid": "16"
+      }
+    },
+    {
+      "t": "2026-12-16T08:05:24Z",
+      "ledger": 66023403,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0037,
+      "amount_out": 0.0047611,
+      "notional_quote": 0.0047374,
+      "notional_usd": 0.004743,
+      "avg_price": 1.28678378378378,
+      "fair": 1.28035264148812,
+      "band_bps": 50,
+      "s0_bps": 62.1,
+      "s1_bps": 58.53,
+      "edge_quote": 0.0000237,
+      "edge_usd": 0.000024,
+      "bounty_quote": 0.0000023,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "37000",
+        "amount_out": "47611",
+        "fair_lo": "128035264148812",
+        "fair_hi": "128035264148813",
+        "edge": "237",
+        "bounty_quote": "23",
+        "bounty_paid": "23"
+      }
+    },
+    {
+      "t": "2026-12-16T08:25:44Z",
+      "ledger": 66023647,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0020211,
+      "amount_out": 0.0025999,
+      "notional_quote": 0.002587,
+      "notional_usd": 0.00259,
+      "avg_price": 1.28637870466577,
+      "fair": 1.27997500929823,
+      "band_bps": 50,
+      "s0_bps": 61.49,
+      "s1_bps": 59.54,
+      "edge_quote": 0.0000129,
+      "edge_usd": 0.000013,
+      "bounty_quote": 0.0000012,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "20211",
+        "amount_out": "25999",
+        "fair_lo": "127997500929823",
+        "fair_hi": "127997500929824",
+        "edge": "129",
+        "bounty_quote": "12",
+        "bounty_paid": "12"
+      }
+    },
+    {
+      "t": "2026-12-16T11:05:25Z",
+      "ledger": 66025563,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0327031,
+      "amount_out": 0.0420003,
+      "notional_quote": 0.0417914,
+      "notional_usd": 0.041836,
+      "avg_price": 1.2842910916702,
+      "fair": 1.27790084446041,
+      "band_bps": 50,
+      "s0_bps": 75.87,
+      "s1_bps": 44.34,
+      "edge_quote": 0.0002089,
+      "edge_usd": 0.000209,
+      "bounty_quote": 0.0000208,
+      "bounty_usd": 0.000021,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "327031",
+        "amount_out": "420003",
+        "fair_lo": "127790084446041",
+        "fair_hi": "127790084446042",
+        "edge": "2089",
+        "bounty_quote": "208",
+        "bounty_paid": "208"
+      }
+    },
+    {
+      "t": "2026-12-16T15:30:45Z",
+      "ledger": 66028746,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0022,
+      "amount_out": 0.0028207,
+      "notional_quote": 0.0028067,
+      "notional_usd": 0.002809,
+      "avg_price": 1.28213636363636,
+      "fair": 1.27573518041628,
+      "band_bps": 50,
+      "s0_bps": 61.39,
+      "s1_bps": 59.27,
+      "edge_quote": 0.000014,
+      "edge_usd": 0.000014,
+      "bounty_quote": 0.0000014,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "22000",
+        "amount_out": "28207",
+        "fair_lo": "127573518041628",
+        "fair_hi": "127573518041629",
+        "edge": "140",
+        "bounty_quote": "14",
+        "bounty_paid": "14"
+      }
+    },
+    {
+      "t": "2026-12-16T15:55:45Z",
+      "ledger": 66029046,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0005637,
+      "amount_out": 0.0007226,
+      "notional_quote": 0.000719,
+      "notional_usd": 0.00072,
+      "avg_price": 1.28188752882739,
+      "fair": 1.27549792274955,
+      "band_bps": 50,
+      "s0_bps": 61.15,
+      "s1_bps": 60.6,
+      "edge_quote": 0.0000036,
+      "edge_usd": 0.000004,
+      "bounty_quote": 3e-7,
+      "bounty_usd": 0,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "5637",
+        "amount_out": "7226",
+        "fair_lo": "127549792274955",
+        "fair_hi": "127549792274956",
+        "edge": "36",
+        "bounty_quote": "3",
+        "bounty_paid": "3"
+      }
+    },
+    {
+      "t": "2026-12-16T16:05:40Z",
+      "ledger": 66029165,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0011997,
+      "amount_out": 0.0015378,
+      "notional_quote": 0.0015302,
+      "notional_usd": 0.001532,
+      "avg_price": 1.28182045511377,
+      "fair": 1.27542508628959,
+      "band_bps": 50,
+      "s0_bps": 61.18,
+      "s1_bps": 60.02,
+      "edge_quote": 0.0000076,
+      "edge_usd": 0.000008,
+      "bounty_quote": 7e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "11997",
+        "amount_out": "15378",
+        "fair_lo": "127542508628959",
+        "fair_hi": "127542508628960",
+        "edge": "76",
+        "bounty_quote": "7",
+        "bounty_paid": "7"
+      }
+    },
+    {
+      "t": "2026-12-16T16:15:40Z",
+      "ledger": 66029285,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0031,
+      "amount_out": 0.0039729,
+      "notional_quote": 0.0039532,
+      "notional_usd": 0.003957,
+      "avg_price": 1.28158064516129,
+      "fair": 1.27519557004106,
+      "band_bps": 50,
+      "s0_bps": 61.83,
+      "s1_bps": 58.85,
+      "edge_quote": 0.0000197,
+      "edge_usd": 0.00002,
+      "bounty_quote": 0.0000019,
+      "bounty_usd": 0.000002,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "31000",
+        "amount_out": "39729",
+        "fair_lo": "127519557004106",
+        "fair_hi": "127519557004107",
+        "edge": "197",
+        "bounty_quote": "19",
+        "bounty_paid": "19"
+      }
+    },
+    {
+      "t": "2026-12-16T16:35:45Z",
+      "ledger": 66029526,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0014,
+      "amount_out": 0.0017938,
+      "notional_quote": 0.0017849,
+      "notional_usd": 0.001787,
+      "avg_price": 1.28128571428571,
+      "fair": 1.27490132062192,
+      "band_bps": 50,
+      "s0_bps": 61.17,
+      "s1_bps": 59.82,
+      "edge_quote": 0.0000089,
+      "edge_usd": 0.000009,
+      "bounty_quote": 8e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "14000",
+        "amount_out": "17938",
+        "fair_lo": "127490132062192",
+        "fair_hi": "127490132062193",
+        "edge": "89",
+        "bounty_quote": "8",
+        "bounty_paid": "8"
+      }
+    },
+    {
+      "t": "2026-12-16T16:55:46Z",
+      "ledger": 66029766,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.002,
+      "amount_out": 0.0025622,
+      "notional_quote": 0.0025494,
+      "notional_usd": 0.002553,
+      "avg_price": 1.2811,
+      "fair": 1.27467506422383,
+      "band_bps": 50,
+      "s0_bps": 61.61,
+      "s1_bps": 59.68,
+      "edge_quote": 0.0000128,
+      "edge_usd": 0.000013,
+      "bounty_quote": 0.0000012,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "20000",
+        "amount_out": "25622",
+        "fair_lo": "127467506422383",
+        "fair_hi": "127467506422384",
+        "edge": "128",
+        "bounty_quote": "12",
+        "bounty_paid": "12"
+      }
+    },
+    {
+      "t": "2026-12-16T22:05:43Z",
+      "ledger": 66033485,
+      "trigger": "oracle",
+      "side": "sell",
+      "amount_in": 0.0012999,
+      "amount_out": 0.001665,
+      "notional_quote": 0.0016567,
+      "notional_usd": 0.001659,
+      "avg_price": 1.28086775905838,
+      "fair": 1.27447454649052,
+      "band_bps": 50,
+      "s0_bps": 61.26,
+      "s1_bps": 60.01,
+      "edge_quote": 0.0000083,
+      "edge_usd": 0.000008,
+      "bounty_quote": 8e-7,
+      "bounty_usd": 0.000001,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "12999",
+        "amount_out": "16650",
+        "fair_lo": "127447454649052",
+        "fair_hi": "127447454649053",
+        "edge": "83",
+        "bounty_quote": "8",
+        "bounty_paid": "8"
+      }
+    },
+    {
+      "t": "2026-12-24T23:15:42Z",
+      "ledger": 66172542,
+      "trigger": "trade",
+      "side": "sell",
+      "amount_in": 0.768724,
+      "amount_out": 1.0204849,
+      "notional_quote": 0.9829529,
+      "notional_usd": 0.982623,
+      "avg_price": 1.32750493024804,
+      "fair": 1.27868105766546,
+      "band_bps": 50,
+      "s0_bps": 788.83,
+      "s1_bps": 10.01,
+      "edge_quote": 0.037532,
+      "edge_usd": 0.037519,
+      "bounty_quote": 0.0037532,
+      "bounty_usd": 0.003752,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "7687240",
+        "amount_out": "10204849",
+        "fair_lo": "127868105766546",
+        "fair_hi": "127868105766547",
+        "edge": "375320",
+        "bounty_quote": "37532",
+        "bounty_paid": "37532"
+      }
+    },
+    {
+      "t": "2026-12-24T23:15:47Z",
+      "ledger": 66172543,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.8932457,
+      "amount_out": 0.7227225,
+      "notional_quote": 0.8932457,
+      "notional_usd": 0.892946,
+      "avg_price": 1.23594560844584,
+      "fair": 1.27868105766546,
+      "band_bps": 50,
+      "s0_bps": -666.45,
+      "s1_bps": -10,
+      "edge_quote": 0.0308858,
+      "edge_usd": 0.030875,
+      "bounty_quote": 0.0030885,
+      "bounty_usd": 0.003087,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "8932457",
+        "amount_out": "7227225",
+        "fair_lo": "127868105766546",
+        "fair_hi": "127868105766547",
+        "edge": "308858",
+        "bounty_quote": "30885",
+        "bounty_paid": "24153"
+      }
+    },
+    {
+      "t": "2026-12-24T23:15:57Z",
+      "ledger": 66172545,
+      "trigger": "trade",
+      "side": "buy",
+      "amount_in": 0.7721736,
+      "amount_out": 0.6218488,
+      "notional_quote": 0.7721736,
+      "notional_usd": 0.771914,
+      "avg_price": 1.24173850620922,
+      "fair": 1.27868105766546,
+      "band_bps": 50,
+      "s0_bps": -578.77,
+      "s1_bps": -10,
+      "edge_quote": 0.0229726,
+      "edge_usd": 0.022965,
+      "bounty_quote": 0.0022972,
+      "bounty_usd": 0.002296,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "7721736",
+        "amount_out": "6218488",
+        "fair_lo": "127868105766546",
+        "fair_hi": "127868105766547",
+        "edge": "229726",
+        "bounty_quote": "22972",
+        "bounty_paid": "17965"
+      }
+    },
+    {
+      "t": "2026-12-24T23:16:02Z",
+      "ledger": 66172546,
+      "trigger": "trade",
+      "side": "sell",
+      "amount_in": 0.5247962,
+      "amount_out": 0.6883289,
+      "notional_quote": 0.671047,
+      "notional_usd": 0.670822,
+      "avg_price": 1.31161182188438,
+      "fair": 1.27868105766546,
+      "band_bps": 50,
+      "s0_bps": 532.11,
+      "s1_bps": 10.01,
+      "edge_quote": 0.0172819,
+      "edge_usd": 0.017276,
+      "bounty_quote": 0.0017281,
+      "bounty_usd": 0.001728,
+      "limited_by": "fair",
+      "raw": {
+        "amount_in": "5247962",
+        "amount_out": "6883289",
+        "fair_lo": "127868105766546",
+        "fair_hi": "127868105766547",
+        "edge": "172819",
+        "bounty_quote": "17281",
+        "bounty_paid": "17281"
+      }
+    },
+    {
+      "t": "2026-12-25T02:01:54Z",
+      "ledger": 66174536,
+      "trigger": "trade",
+      "side": "sell",
+      "amount_in": 0.0170127,
+      "amount_out": 0.0218644,
+      "notional_quote": 0.0217557,
+      "notional_usd": 0.021747,
+      "avg_price": 1.28518107061195,
+      "fair": 1.27878658996353,
+      "band_bps": 50,
+      "s0_bps": 68.34,
+      "s1_bps": 51.93,
+      "edge_quote": 0.0001087,
+      "edge_usd": 0.000109,
+      "bounty_quote": 0.0000108,
+      "bounty_usd": 0.000011,
+      "limited_by": "band_price",
+      "raw": {
+        "amount_in": "170127",
+        "amount_out": "218644",
+        "fair_lo": "127878658996353",
+        "fair_hi": "127878658996354",
+        "edge": "1087",
+        "bounty_quote": "108",
+        "bounty_paid": "108"
+      }
+    }
+  ],
+  "checks": {
+    "reserve_read": {
+      "ledger": 66082268,
+      "read": [
+        "204606456",
+        "273263562"
+      ],
+      "reconstructed": [
+        "204606456",
+        "273263562"
+      ],
+      "matches": true
+    }
+  },
+  "notes": [
+    "GBPC is a mirror asset (mirrasets.com).",
+    "Classic Stellar markets traded GBPC (mirrasets.com)/USDC (circle.com) 422.79 bps from the Reflector fair price over the window (1891 trades), so most of this gap is in the coin's own price, not in this pool. A pool kept at fair would draw arbitrage flow from those markets that the replay does not model."
+  ]
+}

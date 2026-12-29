@@ -1,0 +1,67 @@
+{
+  "aqua-ngnc-usdc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-xlm-ngnc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-aqua-ngnc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-usdc-eurc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-usdc-eurc-conc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-usdc-susd-eurc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-mykobo-eurc-susd": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "aqua-gbpc-usdc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "soroswap-usdc-eurc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "soroswap-ngnc-usdc": {
+    "firstLedger": 65961184,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "soroswap-ngnc-xlm": {
+    "firstLedger": 65961235,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "reflector-fx": {
+    "firstLedger": 65961235,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  },
+  "reflector-cex": {
+    "firstLedger": 65961235,
+    "lastLedger": 66254455,
+    "cursor": "0284560721734270975-4294967295"
+  }
+}

@@ -1,0 +1,1064 @@
+{
+  "generated_at": "2026-12-19T17:51:59.841Z",
+  "network": "mainnet",
+  "rpc": "https://soroban-rpc.mainnet.stellar.gateway.fm",
+  "horizon": "https://horizon.stellar.org",
+  "ledger": 66082268,
+  "all_verified": true,
+  "flags": [
+    "AQUA has no Reflector CEX price (lastprice returns null), so Aquarius AQUA/NGNC has no fair price.",
+    "sUSD (synt.tech) has no Reflector feed; the desk values it at 1 USD. Aquarius stable pool quotes 1 sUSD at about 0.99 USDC.",
+    "GBPC is issued by mirrasets.com (a mirror asset), not a fiat issuer; its Aquarius pool emitted no events in the backfill window.",
+    "Soroswap NGNC/XLM (CDDEKHF7...) is not in the plan; found with factory get_pair(NGNC, XLM) and added.",
+    "Aquarius concentrated and stable pools are priced by two-sided estimate_swap quotes and are never traded by Keel."
+  ],
+  "reflector": {
+    "fx": {
+      "feed": "fx",
+      "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+      "verified": true,
+      "reads": [
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "decimals",
+          "args": [],
+          "result": 14
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "resolution",
+          "args": [],
+          "result": 300
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "base",
+          "args": [],
+          "result": ["Other", "USD"]
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "assets",
+          "args": [],
+          "result": [
+            ["Other", "EUR"],
+            ["Other", "GBP"],
+            ["Other", "CAD"],
+            ["Other", "BRL"],
+            ["Other", "JPY"],
+            ["Other", "CNY"],
+            ["Other", "MXN"],
+            ["Other", "KRW"],
+            ["Other", "TRY"],
+            ["Other", "ARS"],
+            ["Other", "PEN"],
+            ["Other", "VES"],
+            ["Other", "CLP"],
+            ["Other", "CRC"],
+            ["Other", "CDF"],
+            ["Other", "COP"],
+            ["Other", "HKD"],
+            ["Other", "INR"],
+            ["Other", "NGN"],
+            ["Other", "PHP"],
+            ["Other", "RUB"],
+            ["Other", "ZAR"],
+            ["Other", "XAU"],
+            ["Other", "KES"]
+          ]
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "lastprice",
+          "args": [["Other", "NGN"]],
+          "result": {
+            "price": "72585253268",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "lastprice",
+          "args": [["Other", "EUR"]],
+          "result": {
+            "price": "106972193336454",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "lastprice",
+          "args": [["Other", "GBP"]],
+          "result": {
+            "price": "127859767651608",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "lastprice",
+          "args": [["Other", "BRL"]],
+          "result": {
+            "price": "17625584367775",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "method": "lastprice",
+          "args": [["Other", "MXN"]],
+          "result": {
+            "price": "4994482859666",
+            "timestamp": "1797702600"
+          }
+        }
+      ]
+    },
+    "cex": {
+      "feed": "cex",
+      "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+      "verified": true,
+      "reads": [
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "decimals",
+          "args": [],
+          "result": 14
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "resolution",
+          "args": [],
+          "result": 300
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "base",
+          "args": [],
+          "result": ["Other", "USD"]
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "assets",
+          "args": [],
+          "result": [
+            ["Other", "BTC"],
+            ["Other", "ETH"],
+            ["Other", "USDT"],
+            ["Other", "XRP"],
+            ["Other", "SOL"],
+            ["Other", "USDC"],
+            ["Other", "ADA"],
+            ["Other", "AVAX"],
+            ["Other", "DOT"],
+            ["Other", "MATIC"],
+            ["Other", "LINK"],
+            ["Other", "DAI"],
+            ["Other", "ATOM"],
+            ["Other", "XLM"],
+            ["Other", "UNI"],
+            ["Other", "EURC"]
+          ]
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "lastprice",
+          "args": [["Other", "USDC"]],
+          "result": {
+            "price": "100035689507241",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "lastprice",
+          "args": [["Other", "EURC"]],
+          "result": {
+            "price": "106754304165577",
+            "timestamp": "1797702600"
+          }
+        },
+        {
+          "contract": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+          "method": "lastprice",
+          "args": [["Other", "XLM"]],
+          "result": {
+            "price": "11866693406273",
+            "timestamp": "1797702600"
+          }
+        }
+      ]
+    }
+  },
+  "soroswap_factory": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+  "tokens": [
+    {
+      "key": "NGNC",
+      "code": "NGNC",
+      "issuer": "GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
+      "contract": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+      "decimals": 7,
+      "issuer_home_domain": "ngnc.online",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+          "method": "name",
+          "args": [],
+          "result": "NGNC:GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6"
+        },
+        {
+          "contract": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+          "method": "symbol",
+          "args": [],
+          "result": "NGNC"
+        },
+        {
+          "contract": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "USDC",
+      "code": "USDC",
+      "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+      "contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "decimals": 7,
+      "issuer_home_domain": "circle.com",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "method": "name",
+          "args": [],
+          "result": "USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+        },
+        {
+          "contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "method": "symbol",
+          "args": [],
+          "result": "USDC"
+        },
+        {
+          "contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "EURC",
+      "code": "EURC",
+      "issuer": "GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+      "contract": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+      "decimals": 7,
+      "issuer_home_domain": "circle.com",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "method": "name",
+          "args": [],
+          "result": "EURC:GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2"
+        },
+        {
+          "contract": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "method": "symbol",
+          "args": [],
+          "result": "EURC"
+        },
+        {
+          "contract": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "MYKOBO_EURC",
+      "code": "EURC",
+      "issuer": "GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
+      "contract": "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+      "decimals": 7,
+      "issuer_home_domain": "mykobo.co",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+          "method": "name",
+          "args": [],
+          "result": "EURC:GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM"
+        },
+        {
+          "contract": "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+          "method": "symbol",
+          "args": [],
+          "result": "EURC"
+        },
+        {
+          "contract": "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "GBPC",
+      "code": "GBPC",
+      "issuer": "GDXF6SYWIQOKOZ7BACXHBFBLQZEIH25KOTTLWQK35GO3JKRNIFHHGBPC",
+      "contract": "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+      "decimals": 7,
+      "issuer_home_domain": "mirrasets.com",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+          "method": "name",
+          "args": [],
+          "result": "GBPC:GDXF6SYWIQOKOZ7BACXHBFBLQZEIH25KOTTLWQK35GO3JKRNIFHHGBPC"
+        },
+        {
+          "contract": "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+          "method": "symbol",
+          "args": [],
+          "result": "GBPC"
+        },
+        {
+          "contract": "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "SUSD",
+      "code": "sUSD",
+      "issuer": "GCHW7CWI7GMIYQYFXMFJNJX5645XGWIINIAEQK3SABQO6CAYL5T7JYIH",
+      "contract": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+      "decimals": 7,
+      "issuer_home_domain": "synt.tech",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+          "method": "name",
+          "args": [],
+          "result": "sUSD:GCHW7CWI7GMIYQYFXMFJNJX5645XGWIINIAEQK3SABQO6CAYL5T7JYIH"
+        },
+        {
+          "contract": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+          "method": "symbol",
+          "args": [],
+          "result": "sUSD"
+        },
+        {
+          "contract": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "XLM",
+      "code": "XLM",
+      "issuer": null,
+      "contract": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+      "decimals": 7,
+      "issuer_home_domain": null,
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "method": "name",
+          "args": [],
+          "result": "native"
+        },
+        {
+          "contract": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "method": "symbol",
+          "args": [],
+          "result": "native"
+        },
+        {
+          "contract": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    },
+    {
+      "key": "AQUA",
+      "code": "AQUA",
+      "issuer": "GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+      "contract": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+      "decimals": 7,
+      "issuer_home_domain": "aqua.network",
+      "verified": true,
+      "checks": {
+        "sac_contract_from_asset": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+        "sac_matches": true,
+        "home_domain_matches": true
+      },
+      "reads": [
+        {
+          "contract": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "method": "name",
+          "args": [],
+          "result": "AQUA:GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA"
+        },
+        {
+          "contract": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "method": "symbol",
+          "args": [],
+          "result": "AQUA"
+        },
+        {
+          "contract": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "method": "decimals",
+          "args": [],
+          "result": 7
+        }
+      ]
+    }
+  ],
+  "venues": [
+    {
+      "id": "aqua-ngnc-usdc",
+      "label": "Aquarius NGNC/USDC",
+      "kind": "aquarius-cp",
+      "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+      "verified": true,
+      "coin": "NGNC",
+      "quote": "USDC",
+      "token_order": ["NGNC", "USDC"],
+      "token_contracts": [
+        "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+      ],
+      "fee_bps": 10,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+          ]
+        },
+        {
+          "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["111260106577", "71975928"]
+        },
+        {
+          "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 10,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 10
+        },
+        {
+          "contract": "CBTGLCDJ2DFOZF7C73ITBACMNX2MFCT3ETJALUSYFACKQBTKIOLXXUQK",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-xlm-ngnc",
+      "label": "Aquarius XLM/NGNC",
+      "kind": "aquarius-cp",
+      "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+      "verified": true,
+      "coin": "NGNC",
+      "quote": "XLM",
+      "token_order": ["XLM", "NGNC"],
+      "token_contracts": [
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+        "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+      ],
+      "fee_bps": 10,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+          ]
+        },
+        {
+          "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["337335024", "62546879047"]
+        },
+        {
+          "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 10,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 10
+        },
+        {
+          "contract": "CA4EA5ARJZUSDDU2A6VHOEMFUYQOZQABIT7BCBS63BC64WDLB5GFT3RW",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-aqua-ngnc",
+      "label": "Aquarius AQUA/NGNC",
+      "kind": "aquarius-cp",
+      "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+      "verified": true,
+      "coin": "NGNC",
+      "quote": "AQUA",
+      "token_order": ["AQUA", "NGNC"],
+      "token_contracts": [
+        "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+        "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+      ],
+      "fee_bps": 10,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+            "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+          ]
+        },
+        {
+          "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["152070654091", "45803031003"]
+        },
+        {
+          "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 10,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 10
+        },
+        {
+          "contract": "CBPDULTUWWPFOOJAVJIIZIZH5PRSIEPWHYDW23RM72SSINADWYO6DJE5",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-usdc-eurc",
+      "label": "Aquarius USDC/EURC",
+      "kind": "aquarius-cp",
+      "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+      "verified": true,
+      "coin": "EURC",
+      "quote": "USDC",
+      "token_order": ["USDC", "EURC"],
+      "token_contracts": [
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+          ]
+        },
+        {
+          "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["4459114195", "4214722392"]
+        },
+        {
+          "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 30,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 30
+        },
+        {
+          "contract": "CB37QM6EHVBDDNK7MAVQESV7WPLKV6G36TR7MHAOYWPZXLPQUWSDOK4E",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-usdc-eurc-conc",
+      "label": "Aquarius USDC/EURC concentrated",
+      "kind": "aquarius-concentrated",
+      "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+      "verified": true,
+      "coin": "EURC",
+      "quote": "USDC",
+      "token_order": ["USDC", "EURC"],
+      "token_contracts": [
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "concentrated",
+      "traded_by_keel": false,
+      "reads": [
+        {
+          "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+          ]
+        },
+        {
+          "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["21752597283", "248182903189"]
+        },
+        {
+          "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 30,
+            "pool_type": "concentrated",
+            "tick_spacing": 60
+          }
+        },
+        {
+          "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 30
+        },
+        {
+          "contract": "CDTSE6RLRI7ZO25JSER6E4SQR4PHJJNONEGS5HDJ3Y6LAKECRZKYN5CA",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-usdc-susd-eurc",
+      "label": "Aquarius USDC/sUSD/EURC stable",
+      "kind": "aquarius-stable",
+      "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+      "verified": true,
+      "coin": "EURC",
+      "quote": "USDC",
+      "token_order": ["USDC", "sUSD", "EURC"],
+      "token_contracts": [
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+      ],
+      "fee_bps": 1,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "stable",
+      "traded_by_keel": false,
+      "reads": [
+        {
+          "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG",
+            "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+          ]
+        },
+        {
+          "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["1849997646", "15443077919", "284771444"]
+        },
+        {
+          "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "a": "6750",
+            "fee": 1,
+            "n_tokens": 3,
+            "pool_type": "stable"
+          }
+        },
+        {
+          "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 1
+        },
+        {
+          "contract": "CAJAQRYP5NQKLK6DJNTI4AVH3MXL3GYU7LYKT7JWMMRD7PFNF64RV6BM",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-mykobo-eurc-susd",
+      "label": "Aquarius Mykobo EURC/sUSD",
+      "kind": "aquarius-cp",
+      "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+      "verified": true,
+      "coin": "EURC",
+      "quote": "sUSD",
+      "token_order": ["EURC", "sUSD"],
+      "token_contracts": [
+        "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+        "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CBVDRT5474OBUEXF5MJB3UGQ5CG7CKGCAH5M4RV5NBCDJUBZ5OXHJLOU",
+            "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG"
+          ]
+        },
+        {
+          "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["61736001561", "29968601219"]
+        },
+        {
+          "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 30,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 30
+        },
+        {
+          "contract": "CB7NBRNRMSZW576ABOBGCZCPC6RB6FCFNJTABLVI7FRTIBWFE3MKPBEK",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "aqua-gbpc-usdc",
+      "label": "Aquarius GBPC/USDC",
+      "kind": "aquarius-cp",
+      "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+      "verified": true,
+      "coin": "GBPC",
+      "quote": "USDC",
+      "token_order": ["GBPC", "USDC"],
+      "token_contracts": [
+        "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+      ],
+      "fee_bps": 10,
+      "protocol_fee_share_bps": 5000,
+      "pool_type": "constant_product",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+          "method": "get_tokens",
+          "args": [],
+          "result": [
+            "CCHBWUYVW4QAXQ2KVKSCXT37SWLQOCTAYG2QRQDMLAZXVJJPUO2ZAGXS",
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+          ]
+        },
+        {
+          "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["204606456", "273263562"]
+        },
+        {
+          "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+          "method": "get_info",
+          "args": [],
+          "result": {
+            "fee": 10,
+            "pool_type": "constant_product"
+          }
+        },
+        {
+          "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+          "method": "get_fee_fraction",
+          "args": [],
+          "result": 10
+        },
+        {
+          "contract": "CB4FDVJZEL4KE4ZEY2BSQ5VTOXZDPV34ZT3YO2AMW7PPOTH5ONF2GXHD",
+          "method": "get_protocol_fee_fraction",
+          "args": [],
+          "result": 5000
+        }
+      ]
+    },
+    {
+      "id": "soroswap-usdc-eurc",
+      "label": "Soroswap USDC/EURC",
+      "kind": "soroswap",
+      "contract": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC",
+      "verified": true,
+      "coin": "EURC",
+      "quote": "USDC",
+      "token_order": ["USDC", "EURC"],
+      "token_contracts": [
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 0,
+      "pool_type": "soroswap_pair",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC",
+          "method": "token_0",
+          "args": [],
+          "result": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+        },
+        {
+          "contract": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC",
+          "method": "token_1",
+          "args": [],
+          "result": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+        },
+        {
+          "contract": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["2700521816318", "2536359703927"]
+        },
+        {
+          "contract": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+          "method": "get_pair",
+          "args": [
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+            "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV"
+          ],
+          "result": "CC7CDFY2VGDODJ7WPO3JIK2MXLOAXL4LRQCC43UJDBAIJ4SVFO3HNPOC"
+        }
+      ]
+    },
+    {
+      "id": "soroswap-ngnc-usdc",
+      "label": "Soroswap NGNC/USDC",
+      "kind": "soroswap",
+      "contract": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+      "verified": true,
+      "coin": "NGNC",
+      "quote": "USDC",
+      "token_order": ["NGNC", "USDC"],
+      "token_contracts": [
+        "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+        "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 0,
+      "pool_type": "soroswap_pair",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+          "method": "token_0",
+          "args": [],
+          "result": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+        },
+        {
+          "contract": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+          "method": "token_1",
+          "args": [],
+          "result": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+        },
+        {
+          "contract": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["81923204430", "53688445"]
+        },
+        {
+          "contract": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+          "method": "get_pair",
+          "args": [
+            "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG",
+            "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+          ],
+          "result": "CBLUZUK66IKB6MT6T65PJTAT5KTII3QUTXP2Y4JPP4HEM6RYGDJ24U4B"
+        }
+      ]
+    },
+    {
+      "id": "soroswap-ngnc-xlm",
+      "label": "Soroswap NGNC/XLM",
+      "kind": "soroswap",
+      "contract": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7",
+      "verified": true,
+      "coin": "NGNC",
+      "quote": "XLM",
+      "token_order": ["XLM", "NGNC"],
+      "token_contracts": [
+        "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+        "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+      ],
+      "fee_bps": 30,
+      "protocol_fee_share_bps": 0,
+      "pool_type": "soroswap_pair",
+      "traded_by_keel": true,
+      "reads": [
+        {
+          "contract": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7",
+          "method": "token_0",
+          "args": [],
+          "result": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA"
+        },
+        {
+          "contract": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7",
+          "method": "token_1",
+          "args": [],
+          "result": "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+        },
+        {
+          "contract": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7",
+          "method": "get_reserves",
+          "args": [],
+          "result": ["15913647", "2679860260"]
+        },
+        {
+          "contract": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+          "method": "get_pair",
+          "args": [
+            "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+            "CBYFV4W2LTMXYZ3XWFX5BK2BY255DU2DSXNAE4FJ5A5VYUWGIBJDOIGG"
+          ],
+          "result": "CDDEKHF7HRD3JSTIK2BQ4IHJQI64V3SO3HPR2DZBP3OBDBQBKOJNNQU7"
+        }
+      ]
+    }
+  ]
+}
