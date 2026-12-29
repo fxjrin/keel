@@ -1,0 +1,792 @@
+{
+  "about": "Shared test vectors for keel math. Amounts are raw 7-decimal token units and prices carry 14 decimals, all as decimal strings. Each rebalance case gives a pool and a mandate and the trade a keeper sizes for it: the largest trade that still earns at the margin, clipped by the execution rule, the caps and the inventory. Mirror a case by seeding the venue, setting the oracle prices at the ledger timestamp, and calling rebalance with amountIn and amountOut as min_out; the receipt must match.",
+  "fair": [
+    {
+      "fxPrice": "107040000000000",
+      "quotePrice": "100000000000000",
+      "lo": "107040000000000",
+      "hi": "107040000000000"
+    },
+    {
+      "fxPrice": "107040000000000",
+      "quotePrice": "99986175027429",
+      "lo": "107054800296776",
+      "hi": "107054800296777"
+    },
+    {
+      "fxPrice": "17631994248855",
+      "quotePrice": "99981962060007",
+      "lo": "17635175271188",
+      "hi": "17635175271189"
+    },
+    {
+      "fxPrice": "72585253157",
+      "quotePrice": "100038875474580",
+      "lo": "72557046260",
+      "hi": "72557046261"
+    }
+  ],
+  "deviation": [
+    {
+      "reserveCoin": "10000000",
+      "reserveQuote": "10511328",
+      "fair": "107040000000000",
+      "bps": "-180"
+    },
+    {
+      "reserveCoin": "10000000",
+      "reserveQuote": "10704000",
+      "fair": "107040000000000",
+      "bps": "0"
+    },
+    {
+      "reserveCoin": "10000000",
+      "reserveQuote": "10705060",
+      "fair": "107040000000000",
+      "bps": "0"
+    },
+    {
+      "reserveCoin": "10000000",
+      "reserveQuote": "10702940",
+      "fair": "107040000000000",
+      "bps": "0"
+    },
+    {
+      "reserveCoin": "10000000",
+      "reserveQuote": "10757520",
+      "fair": "107040000000000",
+      "bps": "50"
+    },
+    {
+      "reserveCoin": "111260106577",
+      "reserveQuote": "71975928",
+      "fair": "72557046260",
+      "bps": "-1084"
+    }
+  ],
+  "weekend": [
+    {
+      "timestamp": 0,
+      "weekend": false
+    },
+    {
+      "timestamp": 1797627599,
+      "weekend": false
+    },
+    {
+      "timestamp": 1797627600,
+      "weekend": true
+    },
+    {
+      "timestamp": 1797714000,
+      "weekend": true
+    },
+    {
+      "timestamp": 1797804000,
+      "weekend": true
+    },
+    {
+      "timestamp": 1797807599,
+      "weekend": true
+    },
+    {
+      "timestamp": 1797807600,
+      "weekend": false
+    },
+    {
+      "timestamp": 1797422400,
+      "weekend": false
+    },
+    {
+      "timestamp": 1797681600,
+      "weekend": true
+    }
+  ],
+  "swap": [
+    {
+      "venue": {
+        "kind": "aquarius",
+        "feeBps": 30
+      },
+      "reserveIn": "27216841011900",
+      "reserveOut": "17622791887791",
+      "amountIn": "10000000",
+      "amountOut": "6455531",
+      "reserveInAfter": "27216850996900",
+      "reserveOutAfter": "17622785432260"
+    },
+    {
+      "venue": {
+        "kind": "aquarius",
+        "feeBps": 10
+      },
+      "reserveIn": "21410960",
+      "reserveOut": "20000000",
+      "amountIn": "1000000",
+      "amountOut": "891567",
+      "reserveInAfter": "22410460",
+      "reserveOutAfter": "19108433"
+    },
+    {
+      "venue": {
+        "kind": "soroswap"
+      },
+      "reserveIn": "1000000",
+      "reserveOut": "1000000",
+      "amountIn": "1001",
+      "amountOut": "996",
+      "reserveInAfter": "1001001",
+      "reserveOutAfter": "999004"
+    },
+    {
+      "venue": {
+        "kind": "soroswap"
+      },
+      "reserveIn": "25977769337",
+      "reserveOut": "83796998",
+      "amountIn": "1000000000",
+      "amountOut": "3097175",
+      "reserveInAfter": "26977769337",
+      "reserveOutAfter": "80699823"
+    },
+    {
+      "venue": {
+        "kind": "soroswap"
+      },
+      "reserveIn": "83796998",
+      "reserveOut": "25977769337",
+      "amountIn": "10000000",
+      "amountOut": "2762148365",
+      "reserveInAfter": "93796998",
+      "reserveOutAfter": "23215620972"
+    }
+  ],
+  "rebalance": [
+    {
+      "name": "tbrl soroswap buy from -180 bps lands at fair minus the fee",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "19639999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "-180",
+        "action": "buy",
+        "limit": "fair",
+        "amountIn": "149656009",
+        "amountOut": "855088642",
+        "notional": "149656009",
+        "reserveCoinAfter": "112554614933",
+        "reserveQuoteAfter": "19789656008",
+        "s1Bps": "-30",
+        "edge": "1140371",
+        "bountyQuote": "228074",
+        "bounty": "1293290"
+      }
+    },
+    {
+      "name": "tbrl aquarius 0.30% sell from +220 bps",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 30
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "20439999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "219",
+        "action": "sell",
+        "limit": "fair",
+        "amountIn": "1071024900",
+        "amountOut": "190658170",
+        "notional": "188877119",
+        "reserveCoinAfter": "114479121938",
+        "reserveQuoteAfter": "20249341829",
+        "s1Bps": "30",
+        "edge": "1781051",
+        "bountyQuote": "356210",
+        "bounty": "356210"
+      }
+    },
+    {
+      "name": "eurc micro aquarius 0.10% buy from -180 bps, fair rounds two ways",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "20000000",
+        "reserveQuote": "21025562",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "100000000",
+        "dailyCapQuote": "500000000",
+        "keeperShareBps": 1000,
+        "keeperCapQuote": "10000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "-180",
+        "action": "buy",
+        "limit": "fair",
+        "amountIn": "181349",
+        "amountOut": "170858",
+        "notional": "181349",
+        "reserveCoinAfter": "19829142",
+        "reserveQuoteAfter": "21206820",
+        "s1Bps": "-10",
+        "edge": "1562",
+        "bountyQuote": "156",
+        "bounty": "145"
+      }
+    },
+    {
+      "name": "public soroswap circle pair 310 usdc per eurc, sell capped per trade",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "83796998",
+        "reserveQuote": "25977769337",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "100000000",
+        "dailyCapQuote": "500000000",
+        "keeperShareBps": 1000,
+        "keeperCapQuote": "10000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "2885791",
+        "action": "sell",
+        "limit": "trade-cap",
+        "amountIn": "93410103",
+        "amountOut": "13674046984",
+        "notional": "100000000",
+        "reserveCoinAfter": "177207101",
+        "reserveQuoteAfter": "12303722353",
+        "s1Bps": "638558",
+        "edge": "13574046984",
+        "bountyQuote": "10000000",
+        "bounty": "10000000"
+      }
+    },
+    {
+      "name": "aquarius 0.10% sell capped per trade at fair hi",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "5000000000",
+        "reserveQuote": "5566849615",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "30000000",
+        "dailyCapQuote": "500000000",
+        "keeperShareBps": 1000,
+        "keeperCapQuote": "10000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "399",
+        "action": "sell",
+        "limit": "trade-cap",
+        "amountIn": "28023031",
+        "amountOut": "30995256",
+        "notional": "30000000",
+        "reserveCoinAfter": "5028009019",
+        "reserveQuoteAfter": "5535854359",
+        "s1Bps": "284",
+        "edge": "995256",
+        "bountyQuote": "99525",
+        "bounty": "99525"
+      }
+    },
+    {
+      "name": "daily cap below the trade cap binds the buy",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "100000000000",
+        "reserveQuote": "103843156287",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "250000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "-300",
+        "action": "buy",
+        "limit": "daily-cap",
+        "amountIn": "250000000",
+        "amountOut": "239929894",
+        "notional": "250000000",
+        "reserveCoinAfter": "99760070106",
+        "reserveQuoteAfter": "104093031287",
+        "s1Bps": "-253",
+        "edge": "6856468",
+        "bountyQuote": "1371293",
+        "bounty": "1280926"
+      }
+    },
+    {
+      "name": "inventory binds the buy",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "18999999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": "12345678"
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "-500",
+        "action": "buy",
+        "limit": "inventory",
+        "amountIn": "12345678",
+        "amountOut": "73421867",
+        "notional": "12345678",
+        "reserveCoinAfter": "113336281708",
+        "reserveQuoteAfter": "19012345677",
+        "s1Bps": "-487",
+        "edge": "602396",
+        "bountyQuote": "120479",
+        "bounty": "683174"
+      }
+    },
+    {
+      "name": "execution rule binds a buy just past the band edge",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "1000000000000",
+        "reserveQuote": "1063589440948",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "-65",
+        "action": "buy",
+        "limit": "execution",
+        "amountIn": "541165811",
+        "amountOut": "508043765",
+        "notional": "541165811",
+        "reserveCoinAfter": "999491956235",
+        "reserveQuoteAfter": "1064130336176",
+        "s1Bps": "-54",
+        "edge": "2719427",
+        "bountyQuote": "543885",
+        "bounty": "508043"
+      }
+    },
+    {
+      "name": "execution rule binds a soroswap sell at +90 bps",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "20179999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "89",
+        "action": "sell",
+        "limit": "execution",
+        "amountIn": "110126983",
+        "amountOut": "19518192",
+        "notional": "19421087",
+        "reserveCoinAfter": "113519830558",
+        "reserveQuoteAfter": "20160481807",
+        "s1Bps": "70",
+        "edge": "97105",
+        "bountyQuote": "19421",
+        "bounty": "19421"
+      }
+    },
+    {
+      "name": "keeper cap limits the bounty",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 30
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "19199999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "1000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "-400",
+        "action": "buy",
+        "limit": "fair",
+        "amountIn": "367328478",
+        "amountOut": "2122720899",
+        "notional": "367328478",
+        "reserveCoinAfter": "111286982676",
+        "reserveQuoteAfter": "19566777484",
+        "s1Bps": "-30",
+        "edge": "7017073",
+        "bountyQuote": "1000",
+        "bounty": "5670"
+      }
+    },
+    {
+      "name": "zero keeper share pays no bounty",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "113409703575",
+        "reserveQuote": "20599999999",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 0,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "299",
+        "action": "sell",
+        "limit": "fair",
+        "amountIn": "1518074862",
+        "amountOut": "271298732",
+        "notional": "267715163",
+        "reserveCoinAfter": "114927778437",
+        "reserveQuoteAfter": "20328701267",
+        "s1Bps": "30",
+        "edge": "3583569",
+        "bountyQuote": "0",
+        "bounty": "0"
+      }
+    },
+    {
+      "name": "ngnc-like low price coin on aquarius 0.30% at -1084 bps",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 30
+        },
+        "fxPrice": "72585253157",
+        "quotePrice": "100038875474580",
+        "reserveCoin": "111260106577",
+        "reserveQuote": "71975928",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "72557046260",
+        "fairHi": "72557046261",
+        "activeBandBps": 50,
+        "buyLimit": "72194261028",
+        "sellLimit": "72919831493",
+        "s0Bps": "-1084",
+        "action": "buy",
+        "limit": "fair",
+        "amountIn": "4144980",
+        "amountOut": "6041211694",
+        "notional": "4144980",
+        "reserveCoinAfter": "105218894883",
+        "reserveQuoteAfter": "76114691",
+        "s1Bps": "-30",
+        "edge": "238344",
+        "bountyQuote": "47668",
+        "bounty": "65697271"
+      }
+    },
+    {
+      "name": "weekday band 50 bps trades a pool at -140 bps",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "10000000000",
+        "reserveQuote": "10555603309",
+        "bandBps": 50,
+        "weekendBandBps": 150,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "-140",
+        "action": "buy",
+        "limit": "fair",
+        "amountIn": "69409813",
+        "amountOut": "65261901",
+        "notional": "69409813",
+        "reserveCoinAfter": "9934738099",
+        "reserveQuoteAfter": "10624978417",
+        "s1Bps": "-10",
+        "edge": "456184",
+        "bountyQuote": "91236",
+        "bounty": "85223"
+      }
+    },
+    {
+      "name": "weekend band 150 bps leaves the same pool inside",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "10000000000",
+        "reserveQuote": "10555603309",
+        "bandBps": 50,
+        "weekendBandBps": 150,
+        "timestamp": 1797681600,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 150,
+        "buyLimit": "105448978292324",
+        "sellLimit": "108660622301229",
+        "s0Bps": "-140",
+        "action": "skip",
+        "reason": "inside-band",
+        "side": null
+      }
+    },
+    {
+      "name": "one unit inside the buy edge",
+      "input": {
+        "venue": {
+          "kind": "soroswap"
+        },
+        "fxPrice": "17631994248855",
+        "quotePrice": "99981962060007",
+        "reserveCoin": "10000000000",
+        "reserveQuote": "1754699940",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "17635175271188",
+        "fairHi": "17635175271189",
+        "activeBandBps": 50,
+        "buyLimit": "17546999394832",
+        "sellLimit": "17723351147545",
+        "s0Bps": "-49",
+        "action": "skip",
+        "reason": "inside-band",
+        "side": null
+      }
+    },
+    {
+      "name": "no size passes the execution rule at -52 bps",
+      "input": {
+        "venue": {
+          "kind": "aquarius",
+          "feeBps": 10
+        },
+        "fxPrice": "107040000000000",
+        "quotePrice": "99986175027429",
+        "reserveCoin": "1000000000000",
+        "reserveQuote": "1064981153352",
+        "bandBps": 50,
+        "weekendBandBps": 100,
+        "timestamp": 1797422400,
+        "maxTradeQuote": "10000000000000",
+        "dailyCapQuote": "100000000000000",
+        "keeperShareBps": 2000,
+        "keeperCapQuote": "10000000000",
+        "spentToday": "0",
+        "available": null
+      },
+      "expected": {
+        "fairLo": "107054800296776",
+        "fairHi": "107054800296777",
+        "activeBandBps": 50,
+        "buyLimit": "106519526295292",
+        "sellLimit": "107590074298261",
+        "s0Bps": "-52",
+        "action": "skip",
+        "reason": "execution",
+        "side": "buy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+/** Error codes of the keel contract, by number, as they surface in simulation and tx results. */
+export const KEEL_ERRORS: Readonly<Record<number, string>> = {
+  1201: 'NotFound',
+  1202: 'InvalidMandate',
+  1203: 'InvalidVenue',
+  1204: 'Paused',
+  1205: 'UnknownVenue',
+  1206: 'InvalidAmount',
+  1207: 'PriceUnavailable',
+  1208: 'StaleOracle',
+  1209: 'QuoteDepeg',
+  1210: 'SourceGap',
+  1211: 'EmptyVenue',
+  1212: 'InsideBand',
+  1213: 'WrongSide',
+  1214: 'TradeCapExceeded',
+  1215: 'DailyCapExceeded',
+  1216: 'ShortOutput',
+  1217: 'Overshoot',
+  1218: 'ExecutionOutsideBand',
+  1219: 'Overflow',
+  1220: 'InputNotSpent',
+}
