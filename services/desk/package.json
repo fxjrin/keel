@@ -1,0 +1,25 @@
+{
+  "name": "@keel/desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "demo": "tsx src/main.ts",
+    "sample": "tsx src/sample.ts",
+    "backfill": "tsx src/backfill.ts",
+    "verify": "tsx src/verify.ts",
+    "replay": "tsx src/replay-export.ts",
+    "replay:check": "tsx src/replay-check.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.13",
+    "@stellar/stellar-sdk": "17.4.0",
+    "hono": "5.0.3"
+  },
+  "devDependencies": {
+    "tsx": "4.23.16"
+  }
+}
